@@ -23,7 +23,7 @@ spotlight:
   charts:
     - title: "Quarterly revenue"
       unit: "$bn"
-      caption: "Revenue went from $2.0745 billion to $3.1555 billion in a year. Growth reached 52%, more than doubling the pace, and the company guided the fourth quarter to $3.9 billion. That is 76% above the same quarter a year earlier ($2.2187 billion), in a quarter when data centre revenue is expected to more than double year over year."
+      caption: "Revenue went from $2.0745 billion to $3.1552 billion in a year. Growth reached 52%, more than doubling the pace, and the company guided the fourth quarter to $3.9 billion. That is 76% above the same quarter a year earlier ($2.2187 billion), in a quarter when data centre revenue is expected to more than double year over year."
       rows:
         - { label: "Q3 2025", sub: "reported", value: 2.07, digits: 2, note: "+20%" }
         - { label: "Q4 2025", sub: "reported", value: 2.22, digits: 2, note: "+22%" }
