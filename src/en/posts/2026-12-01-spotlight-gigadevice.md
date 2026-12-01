@@ -41,10 +41,10 @@ spotlight:
       unit: "CNY"
       caption: "Source: 10jqka iFinD and broker reports. Morgan Stanley cut to equal-weight with a CNY 259 target on November 11, while Huatai set CNY 454.70 (18x 2027E), Nomura Orient CNY 489 (20x 2027E) and Huaxing CNY 640 (30x 2027E). A 2.5x spread on the same earnings is a disagreement about when the memory cycle turns and what multiple it deserves then."
       rows:
-        - { label: "Morgan Stanley (equal-weight)", value: 259.00, digits: 2, note: "Nov 11" }
-        - { label: "Huatai (buy)", value: 454.70, digits: 2, note: "Nov 2 · 18x 2027E" }
-        - { label: "Nomura Orient (buy)", value: 489.00, digits: 2, note: "Nov 3 · 20x 2027E" }
-        - { label: "Huaxing (buy)", value: 640.00, digits: 2, note: "Nov 5 · 30x 2027E" }
+        - { label: "Morgan Stanley", value: 259.00, digits: 2, note: "equal-weight · Nov 11" }
+        - { label: "Huatai", value: 454.70, digits: 2, note: "buy · Nov 2 · 18x 2027E" }
+        - { label: "Nomura Orient", value: 489.00, digits: 2, note: "buy · Nov 3 · 20x 2027E" }
+        - { label: "Huaxing", value: 640.00, digits: 2, note: "buy · Nov 5 · 30x 2027E" }
         - { label: "Dec 1 close", value: 242.63, digits: 2, note: "spot", subject: true }
 watchItems:
   - tag: "Earnings"
