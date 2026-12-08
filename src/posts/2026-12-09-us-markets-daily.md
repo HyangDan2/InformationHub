@@ -193,6 +193,8 @@ sources:
     url: "https://tormere.com/charts/heatmap"
   - label: "NewsStocks — S&P 500 heatmap and market breadth, December 8, 2026"
     url: "https://newsstocks.live/markets"
+  - label: "WMTMT — S&P 500 attribution map, December 8, 2026"
+    url: "https://www.wmtmt.com/spx"
   - label: "Vestelio — Market insights, Tuesday, December 8, 2026"
     url: "https://vestelio.com/market"
   - label: "stockanalysis.com — NVIDIA (NVDA) stock price history"
@@ -211,7 +213,7 @@ sources:
 
 S&P 500은 <strong>0.48%(34.54포인트) 오른 7,257.08</strong>, 나스닥종합지수는 <strong>0.84%(200.07포인트) 오른 24,026.10</strong>, 다우는 <strong>0.63%(318.19포인트) 오른 50,738.80</strong>으로 마감했습니다. 다우는 사흘 연속 하락을, S&P 500과 나스닥은 이틀 연속 하락을 끝냈습니다. 나스닥100은 0.90% 오른 26,691.38, 러셀2000은 0.32% 내린 2,716.49입니다. S&P 500은 10월 6일 사상 최고 7,818.93에서 7.2% 내려온 자리에서 하루를 되돌렸습니다.
 
-오늘의 반등은 폭이 아니라 구성의 문제였습니다. S&P 500 구성 종목 가운데 <strong>상승 187개, 하락 241개</strong>로 하락 쪽이 더 많았고, 평균 종목 수익률은 -0.01%였습니다. 그런데 지수는 0.48% 올랐습니다. 11개 업종 가운데 5개가 올랐고, <strong>정보기술이 1.5% 안팎으로 가장 강했고 통신서비스가 뒤를 이었습니다</strong>. 소재가 1% 넘게, 유틸리티가 1% 안팎으로 밀렸습니다. 지수를 끌어올린 것은 소수의 큰 종목이었습니다.
+오늘의 반등은 폭이 아니라 구성의 문제였습니다. S&P 500 구성 503개 가운데 <strong>상승 221개, 하락 282개</strong>로 하락 쪽이 더 많았고, 평균 종목 수익률은 0% 안팎이었습니다. 그런데 지수는 0.48% 올랐습니다. 11개 업종 가운데 5개가 올랐고, <strong>정보기술이 1.5% 안팎으로 가장 강했고 통신서비스가 뒤를 이었습니다</strong>. 소재가 1% 넘게, 유틸리티가 1% 안팎으로 밀렸습니다. 지수를 끌어올린 것은 소수의 큰 종목이었습니다.
 
 그 중심에 마이크로소프트가 있었습니다. <strong>3.99% 오른 476.88달러</strong>로 마감하며 이틀 연속 올랐고, 이날 지수 기여도 1위였습니다. 하루 전 458.57달러까지 밀렸던 종목이 52주 최고 559.15달러(11월 4일)에서 15% 안팎 내려온 자리에서 반등한 것입니다. 재료는 세 갈래였습니다. 브래드 스미스 사장이 12월 8일 백서를 내고 의회에 인공지능 안전 입법을 요구했고, 티그레스파이낸셜이 투자의견을 유지한 채 목표가를 올렸으며, 12월 6일 공시에서 무어캐피털이 마이크로소프트 지분을 710.9% 늘린 것으로 드러났습니다. 여기에 12월 7일 엔비디아·오픈AI·노션과 함께 인공지능 에이전트 간 데이터 이동을 위한 공동 선언에 서명한 사실도 더해졌습니다.
 
@@ -315,6 +317,7 @@ S&P 500은 <strong>0.48%(34.54포인트) 오른 7,257.08</strong>, 나스닥종�
 - [BLS — Productivity and costs, third quarter 2026](https://www.bls.gov/news.release/prod2.nr0.htm)
 - [Tormere — S&P 500 heatmap and sector performance, December 8, 2026](https://tormere.com/charts/heatmap)
 - [NewsStocks — S&P 500 heatmap and market breadth, December 8, 2026](https://newsstocks.live/markets)
+- [WMTMT — S&P 500 attribution map, December 8, 2026](https://www.wmtmt.com/spx)
 - [Vestelio — Market insights, Tuesday, December 8, 2026](https://vestelio.com/market)
 - [stockanalysis.com — NVIDIA (NVDA) stock price history](https://stockanalysis.com/stocks/nvda/history/)
 - [stockanalysis.com — Microsoft (MSFT) stock price history](https://stockanalysis.com/stocks/msft/history/)
