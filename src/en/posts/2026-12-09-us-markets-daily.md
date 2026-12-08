@@ -193,6 +193,8 @@ sources:
     url: "https://tormere.com/charts/heatmap"
   - label: "NewsStocks — S&P 500 heatmap and market breadth, December 8, 2026"
     url: "https://newsstocks.live/markets"
+  - label: "WMTMT — S&P 500 attribution map, December 8, 2026"
+    url: "https://www.wmtmt.com/spx"
   - label: "Vestelio — Market insights, Tuesday, December 8, 2026"
     url: "https://vestelio.com/market"
   - label: "stockanalysis.com — NVIDIA (NVDA) stock price history"
@@ -211,7 +213,7 @@ sources:
 
 The S&P 500 rose <strong>0.48%, or 34.54 points, to 7,257.08</strong>. The Nasdaq Composite gained <strong>0.84%, or 200.07 points, to 24,026.10</strong>, and the Dow added <strong>0.63%, or 318.19 points, to 50,738.80</strong>. The Dow ended a three-day losing streak and the S&P 500 and Nasdaq a two-day one. The Nasdaq 100 rose 0.90% to 26,691.38 and the Russell 2000 fell 0.32% to 2,716.49. The S&P 500 is 7.2% below its October 6 record of 7,818.93 and recovered a fraction of that on Tuesday.
 
-The rebound was about composition, not breadth. <strong>Only 187 S&P 500 members rose against 241 that fell</strong>, and the average stock returned -0.01%. The index still gained 0.48%. Five of eleven sectors advanced, with <strong>information technology up about 1.5% and communication services next</strong>, while materials fell more than 1% and utilities about 1%. A handful of large stocks did the lifting.
+The rebound was about composition, not breadth. <strong>Only 221 of the 503 S&P 500 members rose against 282 that fell</strong>, and the average stock was roughly flat. The index still gained 0.48%. Five of eleven sectors advanced, with <strong>information technology up about 1.5% and communication services next</strong>, while materials fell more than 1% and utilities about 1%. A handful of large stocks did the lifting.
 
 Microsoft was the centre of that. It closed <strong>3.99% higher at $476.88</strong>, its second straight gain, and was the index's largest single contributor. The stock had closed at $458.57 on Monday, about 15% below its November 4 record of $559.15, and bounced from there. The catalysts came in three parts: President Brad Smith published a white paper on December 8 calling on Congress to legislate on AI safety, Tigress Financial kept its rating and raised its target, and a December 6 filing showed Moore Capital had increased its Microsoft stake by 710.9%. A December 7 joint statement with Nvidia, OpenAI and Notion on moving data between AI agents added to the tone.
 
@@ -315,6 +317,7 @@ The laggards were consumer, materials and housing. <strong>Paramount fell 6.79%<
 - [BLS — Productivity and costs, third quarter 2026](https://www.bls.gov/news.release/prod2.nr0.htm)
 - [Tormere — S&P 500 heatmap and sector performance, December 8, 2026](https://tormere.com/charts/heatmap)
 - [NewsStocks — S&P 500 heatmap and market breadth, December 8, 2026](https://newsstocks.live/markets)
+- [WMTMT — S&P 500 attribution map, December 8, 2026](https://www.wmtmt.com/spx)
 - [Vestelio — Market insights, Tuesday, December 8, 2026](https://vestelio.com/market)
 - [stockanalysis.com — NVIDIA (NVDA) stock price history](https://stockanalysis.com/stocks/nvda/history/)
 - [stockanalysis.com — Microsoft (MSFT) stock price history](https://stockanalysis.com/stocks/msft/history/)
