@@ -223,7 +223,7 @@ Korea fell first and harder. The <strong>KOSPI dropped 5.01% (276.72 points) to 
 
 Finally, the price tag. The S&P 500 is 6.67% below its record and has given back the week's gains. With the 10-year at 5.02% and a December hike 94% priced, December 9 puts Broadcom's results and the Fed decision on the same day. Friday's decline came not from bad earnings but from a wobbling premise behind them. What to watch next week is therefore individual numbers rather than index levels: Broadcom's fourth-quarter AI revenue, Oracle's backlog and financing, Nvidia's 10-Q and November CPI.
 
-## US Markets by name
+## US Markets stocks, by name
 
 ### NVDA · Nvidia
 

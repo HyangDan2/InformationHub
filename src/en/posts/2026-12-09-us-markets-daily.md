@@ -237,7 +237,7 @@ Korea rebounded before New York did. The <strong>Kospi rose 2.00%, or 104.47 poi
 
 The week's price tags are crowded. Wednesday brings the Fed decision, Nvidia's 10-Q deadline and Broadcom's fiscal fourth quarter on the same day. Thursday brings November CPI and Nvidia's House Intelligence Committee testimony, and Friday the shutdown deadline. Oracle follows on December 14 and Micron on December 17. Tuesday's gain did not come from risk disappearing; it came from evidence appearing outside semiconductors. What needs checking is therefore not the index level but individual numbers.
 
-## US Markets name-by-name
+## US Markets stocks, name by name
 
 ### NVDA · Nvidia
 
