@@ -229,7 +229,7 @@ Korea wobbled before New York did. <strong>The Kospi fell 1.27% (67.53 points) t
 
 In one line: the market did not settle the rate question on December 9. The index finished flat not because the Fed soothed it but because a separate catalyst arrived in semiconductors. The next checks are individual numbers — November CPI on December 10, Broadcom's call, whether Nvidia's 10-Q appears, and the shutdown deadline at midnight on December 11.
 
-## US Markets name-by-name
+## US Markets stocks, name by name
 
 ### NVDA · Nvidia
 

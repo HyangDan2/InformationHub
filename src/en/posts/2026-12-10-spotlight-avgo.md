@@ -67,6 +67,11 @@ watchItems:
     title: "Secured supply is the next variable — delays move revenue, not demand"
     detail: "The company says it has secured the supply chain needed for the 2027 target. The remaining risk is delivery rather than demand. Advanced packaging, high-bandwidth memory and foundry allocation, if they slip, move revenue between quarters, and the stock reacts to the gap between guidance and the print. In three of the last four reports the company beat on earnings and the stock still fell, mostly on the forward guide and supply commentary."
     when: "Every quarter"
+  - tag: "Costs"
+    tone: "flat"
+    title: "Memory prices cut both ways — accelerator cost and a 66% operating margin"
+    detail: "AI accelerators carry high-bandwidth memory. Micron's 11% jump on December 9 on buyback expectations shows memory sentiment is alive, but rising memory prices also raise accelerator costs. Whether the 66.4% adjusted operating margin from the fourth quarter and the 66% guide for the first quarter hold through this cycle is the answer on profitability."
+    when: "Fiscal Q1 · memory pricing"
   - tag: "Capital"
     tone: "up"
     title: "Free cash flow at 38% and a 11% dividend raise — room in capital allocation"
@@ -77,6 +82,11 @@ watchItems:
     title: "Custom silicon against general-purpose accelerators — a division of labour, not a replacement"
     detail: "This company designs accelerators for specific customers and sells the networking that ties them together. Nvidia leads with general-purpose GPUs and its own networking, while Broadcom builds the chips cloud providers design for their own workloads. AI networking was about 40% of AI revenue in the second quarter. Two things decide the boundary: if cloud providers raise the share of in-house silicon, this company gains; if general-purpose accelerators pull ahead on performance, custom orders slip."
     when: "2027 customer order trends"
+  - tag: "Rates"
+    tone: "next"
+    title: "The multiple — 27 times adjusted earnings, with two more Fed hikes signalled for 2027"
+    detail: "The Fed lifted the policy rate to 4.00-4.25% and signalled two more hikes in 2027. On fiscal 2026 adjusted earnings per share of $11.72 the multiple is about 27 times, and on GAAP trailing twelve-month earnings of $7.88 it is about 40 times; most of the gap is amortisation of acquired intangibles. That is payable while growth holds and hard to keep if growth falls to single digits. The 36% drawdown from the high was multiple compression, not a deterioration in results, and both facts belong in the same picture."
+    when: "2027 rate path"
 sources:
   - label: "Broadcom — Fourth quarter and fiscal year 2026 financial results (PR Newswire)"
     url: "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
@@ -144,17 +154,7 @@ The Fed's decision cut both ways. A policy rate of 4.00-4.25% raises the discoun
 
 ## Checkpoints and risks
 
-The first checkpoint is the <strong>March 2027 fiscal first quarter</strong>. Did the company deliver the $26.0 billion AI guide, and does the second-quarter guide step up again? Fourth-quarter AI revenue of $22.3 billion came in above the $21.7 billion guide, consistent with the observation that the company has guided low for several quarters. If that habit holds, $26.0 billion may be a floor; if supply is constrained, the excess disappears.
-
-The second is <strong>customer concentration</strong>. A large share of revenue comes from the capital plans of four or five companies. Six customers and growing volume at Anthropic and OpenAI is diversification, but delivery timing at any one of them can push revenue across a quarter boundary. How specifically management describes those schedules on the call is the basis for judgement.
-
-The third is <strong>supply</strong>. The company says it has secured what it needs for 2027. Whether advanced packaging, high-bandwidth memory and foundry allocation arrive on plan decides the actual numbers. AI chips have repeatedly been limited by production capacity rather than design, and this company is no exception.
-
-The fourth is <strong>Google dependence</strong>. Tensor processing units are the largest axis of its custom accelerator business. If Google raises the share it designs itself or shifts to another partner, the revenue mix moves. The company says Ironwood volumes continue and the next generation is larger, but a single customer's strategy is outside its control.
-
-The fifth is <strong>memory pricing and input costs</strong>. AI accelerators carry high-bandwidth memory. Micron's 11% jump on December 9 on buyback expectations shows memory sentiment is alive, but rising memory prices also raise accelerator costs. Whether the 66% operating margin holds is the answer this cycle will give.
-
-The sixth is <strong>rates and the multiple</strong>. The Fed lifted the policy rate to 4.00-4.25% and signalled two more hikes in 2027. A multiple of about 27 times adjusted earnings and 40 times GAAP earnings is payable while growth holds and hard to keep if growth falls to single digits. The 36% drawdown from the high is multiple compression, not a deterioration in results — both facts belong in the same picture.
+<!-- 이 목록은 frontmatter의 watchItems에서 카드로 렌더링됩니다. -->
 
 ## Sources
 
