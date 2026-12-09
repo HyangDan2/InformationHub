@@ -146,7 +146,7 @@ watchItems:
   - tag: "Korea"
     tone: "down"
     title: "Kospi at 5,260.88 — December 10 brings the Fed and a futures expiry together"
-    detail: "The Kospi fell 1.27% (67.53 points) to 5,260.88 on December 9, giving back the 5,300 level a day after reclaiming it. Foreigners sold 923.4 billion won and institutions 372.2 billion, while individuals bought 343.9 billion and other corporations 949.1 billion. Foreigners have sold for four straight sessions. December 10 combines a futures and options expiry with the digestion of the Fed decision. Overnight gains in US chips and Micron's 11% jump are supportive for Samsung Electronics and SK Hynix, but the dollar-won rate holding just under 1,320 is a headwind for foreign flows."
+    detail: "The Kospi fell 1.27% (67.53 points) to 5,260.88 on December 9, giving back the 5,300 level a day after reclaiming it. Foreigners sold 923.4 billion won and institutions 372.2 billion, while individuals bought 343.9 billion and other corporations 949.1 billion. Foreigners have sold for four straight sessions. December 10 combines a futures and options expiry with the digestion of the Fed decision. Overnight gains in US chips and Micron's 11% jump set the reference price for Samsung Electronics and SK Hynix at the Korean open, while the dollar-won rate holding just under 1,320 is a condition for foreign flows."
     when: "December 10 Korean session"
 sources:
   - label: "Federal Reserve — FOMC statement, December 9, 2026"
