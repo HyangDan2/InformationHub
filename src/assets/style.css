@@ -663,94 +663,6 @@ body.drawer-open .hd2-share-toggle { opacity: 0; pointer-events: none; }
     --hd2-toggle-shadow: 0 12px 30px rgb(0 0 0 / 52%);
 }
 
-/* ---------- theme toggle in the top bar: sun/moon slide switch ---------- */
-/* The shared button is fixed bottom-right and shows one icon at a time. Here it
-   becomes a 56×30 capsule track: both glyphs stay laid out in the track and a
-   24px thumb slides under the active one (sun = light, moon = dark). The rules
-   below out-specify hd2-theme.css's show-one-icon rules on purpose. */
-.hd2-theme-toggle.hd2-theme-toggle--header {
-    position: relative;
-    right: auto;
-    bottom: auto;
-    display: inline-flex;
-    flex: none;
-    width: 56px;
-    height: 30px;
-    padding: 0;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    background: var(--surface-2);
-    color: var(--text-body);
-    box-shadow: none;
-    backdrop-filter: none;
-}
-.hd2-theme-toggle.hd2-theme-toggle--header:hover {
-    border-color: var(--accent);
-    background: var(--surface-2);
-    color: var(--text-body);
-}
-.hd2-theme-toggle--header .hd2-theme-track {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    padding: 0 3px;
-    border-radius: inherit;
-}
-.hd2-theme-toggle--header .hd2-theme-slot {
-    position: relative;
-    z-index: 1;
-    display: inline-flex;
-    flex: none;
-    align-items: center;
-    justify-content: center;
-    width: 24px;
-    height: 24px;
-}
-html[data-theme] .hd2-theme-toggle--header .hd2-theme-track .hd2-theme-ic {
-    display: block;
-    width: 15px;
-    height: 15px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    transition: color .2s ease;
-}
-.hd2-theme-toggle--header .hd2-theme-ic[data-icon="sun"],
-.hd2-theme-toggle--header .hd2-theme-ic[data-icon="moon"] { color: var(--text-secondary); }
-html[data-theme="light"] .hd2-theme-toggle--header .hd2-theme-ic[data-icon="sun"] { color: var(--accent-hover); }
-html[data-theme="dark"] .hd2-theme-toggle--header .hd2-theme-ic[data-icon="moon"] { color: var(--accent-hover); }
-.hd2-theme-toggle--header .hd2-theme-thumb {
-    position: absolute;
-    z-index: 0;
-    top: 2px;
-    left: 3px;
-    width: 24px;
-    height: 24px;
-    border-radius: 999px;
-    background: var(--surface);
-    box-shadow: inset 0 0 0 1px rgb(29 25 43 / 5%), 0 1px 2px rgb(29 25 43 / 18%), 0 3px 8px rgb(29 25 43 / 10%);
-    transition: transform .26s cubic-bezier(.34, .1, .22, 1), background-color .2s ease, box-shadow .2s ease;
-}
-html[data-theme="dark"] .hd2-theme-toggle--header .hd2-theme-thumb {
-    transform: translateX(24px);
-    background: #3B4A7E;
-    box-shadow: 0 1px 2px rgb(0 0 0 / 48%), 0 0 0 1px rgb(167 139 250 / 22%);
-}
-html[data-theme="dark"] .hd2-theme-toggle.hd2-theme-toggle--header {
-    background: #141C33;
-    border-color: #2C3A63;
-    color: var(--text-body);
-    box-shadow: none;
-}
-html[data-theme="dark"] .hd2-theme-toggle.hd2-theme-toggle--header:hover {
-    border-color: var(--accent);
-    background: #141C33;
-    color: var(--text-body);
-}
-
 /* ---------- floating share button (1안: Soft Iris solid + white node icon) ---------- */
 .hd2-share-toggle {
     position: fixed;
@@ -829,7 +741,6 @@ html[data-theme="dark"] .hd2-share-toggle:hover {
     .hd2-share-toggle,
     .hd2-share-toggle:hover,
     .hd2-share-toggle:active { transition: none; transform: none; }
-    .hd2-theme-toggle--header .hd2-theme-thumb { transition: none; }
     .hd2-toast { transition: none; transform: translate(-50%, 0); }
 }
 
