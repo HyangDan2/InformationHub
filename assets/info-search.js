@@ -22,10 +22,6 @@
     matchOne: form.getAttribute('data-match-one') || '%s% report matches “%s%”',
     matchMany: form.getAttribute('data-match-many') || '%s% reports match “%s%”',
     none: form.getAttribute('data-none') || 'No reports match “%s%”',
-    stocks: form.getAttribute('data-stocks-many') || '%s% stocks',
-    stocksOne: form.getAttribute('data-stocks-one') || '%s% stock',
-    sources: form.getAttribute('data-sources-many') || '%s% sources',
-    sourcesOne: form.getAttribute('data-sources-one') || '%s% source',
   };
 
   /** "리포트 %s%편" + [3] → "리포트 3편"; placeholders fill in argument order. */
@@ -65,26 +61,23 @@
       .replace(/"/g, '&quot;');
   }
 
-  function card(item) {
-    var stocks = (item.tickers || []).length;
-    var sources = item.sources || 0;
+  function row(item) {
+    var kind = escapeHtml(item.kind || 'daily');
     return (
-      '<article class="brief-card" data-briefing>' +
-        '<a class="brief-link" href="' + base + String(item.url).replace(/^\//, '') + '">' +
-          '<span class="brief-meta">' +
-            '<span class="brief-channel">' + escapeHtml(item.channel) + '</span>' +
-            '<span class="kind-badge kind-' + escapeHtml(item.kind || 'daily') + '">' + escapeHtml(item.kindLabel || 'Daily') + '</span>' +
-            '<time datetime="' + escapeHtml(item.date) + '">' + escapeHtml(item.dateLabel) + '</time>' +
+      '<li class="brief-row" data-briefing>' +
+        '<a href="' + base + String(item.url).replace(/^\//, '') + '">' +
+          '<span class="brief-row-time"><time datetime="' + escapeHtml(item.date) + '">' + escapeHtml(item.dateLabel) + '</time></span>' +
+          '<span class="brief-row-body">' +
+            '<span class="brief-row-titlerow">' +
+              '<span class="brief-row-channel">' + escapeHtml(item.channel) + '</span>' +
+              '<span class="kind-badge kind-' + kind + '">' + escapeHtml(item.kindLabel || 'Daily') + '</span>' +
+              '<span class="brief-row-title">' + escapeHtml(item.title) + '</span>' +
+            '</span>' +
+            '<span class="brief-row-summary">' + escapeHtml(item.summary) + '</span>' +
           '</span>' +
-          '<span class="brief-title">' + escapeHtml(item.title) + '</span>' +
-          '<span class="brief-summary">' + escapeHtml(item.summary) + '</span>' +
-          '<span class="brief-foot">' +
-            '<span>' + escapeHtml(fmt(stocks === 1 ? copy.stocksOne : copy.stocks, [stocks])) + '</span>' +
-            '<span>' + escapeHtml(fmt(sources === 1 ? copy.sourcesOne : copy.sources, [sources])) + '</span>' +
-            '<span class="brief-arrow" aria-hidden="true">↗</span>' +
-          '</span>' +
+          '<span class="brief-row-arrow" aria-hidden="true">↗</span>' +
         '</a>' +
-      '</article>'
+      '</li>'
     );
   }
 
@@ -116,8 +109,8 @@
       var found = items.filter(function (item) { return matches(item, tokens); });
       results.hidden = false;
       results.innerHTML = found.length
-        ? found.map(card).join('')
-        : '<p class="empty-state">' + escapeHtml(fmt(copy.noMatch, [query])) + '</p>';
+        ? found.map(row).join('')
+        : '<li class="search-empty">' + escapeHtml(fmt(copy.noMatch, [query])) + '</li>';
       if (status) {
         status.textContent = found.length
           ? fmt(found.length === 1 ? copy.matchOne : copy.matchMany, [found.length, query])

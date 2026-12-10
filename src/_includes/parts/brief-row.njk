@@ -1,0 +1,18 @@
+{%- set t = i18n[lang or 'ko'] -%}
+{%- set kind = post.data.reportKind or "daily" -%}
+{%- set ch = channels | channelOf(post.data.channel) -%}
+{%- set channelName = (ch | pick("name", lang)) or "China AI" -%}
+<li class="brief-row" data-briefing data-kind="{{ kind }}" data-channel="{{ post.data.channel }}">
+    <a href="{{ post.url | url }}">
+        <span class="brief-row-time"><time datetime="{{ post.date | isoDate }}">{{ post.date | shortDate(lang) }}</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">{{ channelName }}</span>
+                <span class="kind-badge kind-{{ kind }}">{% if kind == "spotlight" %}{{ t.kind.spotlight }}{% else %}{{ t.kind.daily }}{% endif %}</span>
+                <span class="brief-row-title">{{ post.data.title }}</span>
+            </span>
+            <span class="brief-row-summary">{{ post.data.summary }}</span>
+        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
+    </a>
+</li>

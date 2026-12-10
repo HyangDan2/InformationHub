@@ -30,7 +30,7 @@
     <script>try{var h=localStorage.getItem('hd2-theme');document.documentElement.setAttribute('data-theme',h==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}</script>
     <link rel="stylesheet" href="/InformationHub/assets/hd2-theme.css?v=20261210-v3">
     <script src="/InformationHub/assets/hd2-theme.js?v=20261210-v3" defer></script>
-    <link rel="stylesheet" href="/InformationHub/assets/style.css?v=20261124-themeshare2">
+    <link rel="stylesheet" href="/InformationHub/assets/style.css?v=20261210-feed">
     <link rel="icon" type="image/svg+xml" href="/InformationHub/assets/favicon.svg?v=20261120-info2">
     <link rel="icon" type="image/png" sizes="32x32" href="/InformationHub/assets/favicon-32x32.png?v=20261120-info2">
     <link rel="apple-touch-icon" sizes="180x180" href="/InformationHub/assets/apple-touch-icon.png?v=20261120-info2">
@@ -511,12 +511,6 @@
     </div>
 
     
-    <div class="kind-filter" data-kind-filter role="group" aria-label="Daily reports.">
-        <button type="button" data-kind="all" aria-pressed="true">All · 30</button>
-        <button type="button" data-kind="daily" aria-pressed="false">Daily report · 15</button>
-        <button type="button" data-kind="spotlight" aria-pressed="false">Spotlight · 15</button>
-        <span class="filter-note">Tue–Sat 06:35 KST · Spotlight features one name</span>
-    </div>
     <div class="archive" data-archive>
         
         
@@ -1238,6 +1232,13 @@
         
     </div>
     <p class="archive-empty" data-kind-empty hidden>No report of this kind yet.</p>
+    <div class="kind-filter kind-filter--bottom" data-kind-filter role="group" aria-label="Daily reports.">
+        <span class="filter-label">Categories</span>
+        <button type="button" data-kind="all" aria-pressed="true">All · 30</button>
+        <button type="button" data-kind="daily" aria-pressed="false">Daily report · 15</button>
+        <button type="button" data-kind="spotlight" aria-pressed="false">Spotlight · 15</button>
+        <span class="filter-note">Tue–Sat 06:35 KST · Spotlight features one name</span>
+    </div>
     
 </section>
 
@@ -1280,8 +1281,7 @@
     <script src="/InformationHub/assets/visit-badge.js?v=20261120-visits" defer></script>
     <script src="/InformationHub/assets/hd2-share.js?v=20261124-themeshare2" defer></script>
     <script>window.INFO_HUB_BASE = "/InformationHub/en/";window.INFO_HUB_LANG = "en";</script>
-    <script src="/InformationHub/assets/info-kinds.js?v=20261120-info2" defer></script>
-    <script src="/InformationHub/assets/info-lang.js?v=20261120-info2" defer></script>
+    <script src="/InformationHub/assets/info-kinds.js?v=20261120-info2" defer></script><script src="/InformationHub/assets/info-lang.js?v=20261120-info2" defer></script>
     <script src="/InformationHub/assets/info-nav.js?v=20261121-nav15" defer></script>
     <script src="https://hyangdan2.github.io/nav-catalog.js?v=20261128" defer></script>
 </body>

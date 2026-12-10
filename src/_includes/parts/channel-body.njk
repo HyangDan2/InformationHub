@@ -128,12 +128,6 @@
     </div>
 
     {% if briefings | length %}
-    <div class="kind-filter" data-kind-filter role="group" aria-label="{{ t.channel.archiveTitle }}">
-        <button type="button" data-kind="all" aria-pressed="true">{{ t.kind.all }} · {{ briefings | length }}</button>
-        <button type="button" data-kind="daily" aria-pressed="false">{{ t.kind.dailyLong }} · {{ dailies | length }}</button>
-        <button type="button" data-kind="spotlight" aria-pressed="false">{{ t.kind.spotlightLong }} · {{ spotlights | length }}</button>
-        <span class="filter-note">{{ t.channel.filterNote }}</span>
-    </div>
     <div class="archive" data-archive>
         {% for day in days %}
         {% set dayPosts = day.posts | ofChannel("china-ai") %}
@@ -168,6 +162,13 @@
         {% endfor %}
     </div>
     <p class="archive-empty" data-kind-empty hidden>{{ t.channel.filterEmpty }}</p>
+    <div class="kind-filter kind-filter--bottom" data-kind-filter role="group" aria-label="{{ t.channel.archiveTitle }}">
+        <span class="filter-label">{{ t.home.catsLabel }}</span>
+        <button type="button" data-kind="all" aria-pressed="true">{{ t.kind.all }} · {{ briefings | length }}</button>
+        <button type="button" data-kind="daily" aria-pressed="false">{{ t.kind.dailyLong }} · {{ dailies | length }}</button>
+        <button type="button" data-kind="spotlight" aria-pressed="false">{{ t.kind.spotlightLong }} · {{ spotlights | length }}</button>
+        <span class="filter-note">{{ t.channel.filterNote }}</span>
+    </div>
     {% else %}
     <p class="empty-state">{{ t.home.feedEmpty }}</p>
     {% endif %}
