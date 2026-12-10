@@ -5,103 +5,35 @@
 {% set koHref = page.url if pageLang == 'ko' else altPath %}
 {% set enHref = altPath if pageLang == 'ko' else page.url %}
 {% import "parts/lang-switch.njk" as langSwitch %}
-{% set channelUrl = (root ~ 'china-ai/') | url %}
-{% set usUrl = (root ~ 'us-markets/') | url %}
-{% if lang == 'en' %}{% set briefings = collections.briefingsEn %}{% else %}{% set briefings = collections.briefingsKo %}{% endif %}
-{% set live = channels | where("status", "live") %}
-{% set latest = briefings[0] or null %}
-{% set latestCh = channels | channelOf(latest.data.channel) if latest else null %}
-{% set recent = briefings | limit(8) %}
+{% if lang == 'en' %}
+{% set briefings = collections.briefingsEn %}
+{% set dailies = collections.dailiesEn %}
+{% set spotlights = collections.spotlightsEn %}
+{% else %}
+{% set briefings = collections.briefingsKo %}
+{% set dailies = collections.dailiesKo %}
+{% set spotlights = collections.spotlightsKo %}
+{% endif %}
 {% set total = briefings | length %}
+{% set recent = briefings | limit(10) %}
+{% set live = channels | where("status", "live") %}
 
 <div class="page-top page-top--home shell">
     <nav class="crumbs" aria-label="현재 위치"><span aria-current="page">InformationHub</span></nav>
     {{ langSwitch.langSwitch(pageLang, koHref, enHref) }}
 </div>
 
-<section class="hero shell" aria-labelledby="hub-title">
-    <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>{{ site.brand }} / InformationHub</p>
-        <h1 id="hub-title">{{ t.home.h1a }}<br><span>{{ t.home.h1b | safe }}</span></h1>
-        <p class="hero-description">{{ t.home.lede | safe }}</p>
-        <div class="hero-actions">
-            <a class="button button-primary" href="#feed">{{ t.home.ctaLatest }}</a>
-            <a class="button button-ghost" href="#channels">{{ t.home.ctaChannel }}</a>
-        </div>
-        <dl class="hero-stats">
-            <div><dt>{{ t.home.statChannels }}</dt><dd>{{ live | length }}</dd></div>
-            <div><dt>{{ t.home.statReports }}</dt><dd>{{ total }}</dd></div>
-            <div><dt>{{ t.home.statUpdate }}</dt><dd>{% if latest %}{{ latest.date | shortDate(lang) }}{% else %}—{% endif %}</dd></div>
-        </dl>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-        <div class="hero-terminal">
-            <span class="terminal-bar"><i></i><i></i><i></i></span>
-            <pre><code><span class="t-dim">$</span> infohub channels
-<span class="t-accent">china-ai</span>   <span class="t-text">{{ t.home.terminalChannels }}</span>
-<span class="t-accent">us-markets</span> <span class="t-text">{{ t.home.terminalUs }}</span>
-
-<span class="t-dim">$</span> infohub latest
-<span class="t-text">{% if latest %}{{ latest.date | isoDate }} · {{ (latestCh | pick("name", lang)) or "China AI" }}{% else %}{{ t.home.noBriefings }}{% endif %}</span>
-<span class="t-dim">$</span> <span class="t-cursor">▌</span></code></pre>
-        </div>
-        <p>{{ t.home.filed | safe }}</p>
-    </div>
-</section>
-
-<section class="channels shell" id="channels" aria-labelledby="channels-title">
-    <div class="section-heading">
-        <div>
-            <p class="eyebrow">{{ t.home.channelsEyebrow }}</p>
-            <h2 id="channels-title">{{ t.home.channelsTitle }}</h2>
-        </div>
-        <p>{{ t.home.channelsLede }}</p>
-    </div>
-    <div class="channel-grid">
-        {% for channel in channels %}
-        {% set chCount = briefings | ofChannel(channel.id) | length %}
-        {% if channel.status == "live" %}
-        <a class="channel-card" href="{{ (root ~ channel.url) | url }}">
-            <span class="card-index">{{ channel.index }} / {{ channel.status | upper }}</span>
-            <span class="channel-head"><span class="channel-flag" aria-hidden="true">{{ channel.flag }}</span><span class="channel-name">{{ channel | pick("name", lang) }}</span></span>
-            <span class="channel-blurb">{{ channel | pick("blurb", lang) }}</span>
-            <span class="channel-meta"><span>{{ channel | pick("cover", lang) }}</span><span>{{ channel | pick("cadence", lang) }}</span></span>
-            <span class="channel-foot">
-                <span class="channel-count">{% if chCount == 1 %}{{ t.home.reportOne | fmt(chCount) }}{% else %}{{ t.home.reportMany | fmt(chCount) }}{% endif %}</span>
-                <span class="channel-open">{{ t.home.openChannel }} <span aria-hidden="true">↗</span></span>
-            </span>
-        </a>
-        {% else %}
-        <div class="channel-card is-planned">
-            <span class="card-index">{{ channel.index }} / {{ channel.status | upper }}</span>
-            <span class="channel-head"><span class="channel-flag" aria-hidden="true">{{ channel.flag }}</span><span class="channel-name">{{ channel | pick("name", lang) }}</span></span>
-            <span class="channel-blurb">{{ channel | pick("blurb", lang) }}</span>
-            <span class="channel-meta"><span>{{ channel | pick("cover", lang) }}</span><span>{{ channel | pick("cadence", lang) }}</span></span>
-            <span class="channel-foot"><span class="channel-count">{% if chCount == 1 %}{{ t.home.reportOne | fmt(chCount) }}{% else %}{{ t.home.reportMany | fmt(chCount) }}{% endif %}</span><span class="channel-open">{{ t.home.reserved }}</span></span>
-        </div>
-        {% endif %}
-        {% endfor %}
-    </div>
-</section>
-
-<section class="recent shell" id="feed" aria-labelledby="feed-title">
-    <div class="section-heading">
-        <div>
-            <p class="eyebrow">{{ t.home.feedEyebrow }}</p>
-            <h2 id="feed-title">{{ t.home.feedTitle }}</h2>
-        </div>
-        <p>{% if total %}{% if total == 1 %}{{ t.home.feedLedeOne | fmt(total) }}{% else %}{{ t.home.feedLedeMany | fmt(total) }}{% endif %}{% else %}{{ t.home.feedLedeNone }}{% endif %}</p>
+<section class="feed shell" id="feed" aria-labelledby="feed-title">
+    <div class="feed-head">
+        <h1 class="feed-title" id="feed-title">{{ t.home.feedTitle }}</h1>
+        <p class="feed-count">{% if total %}{% if total == 1 %}{{ t.home.feedLedeOne | fmt(total) }}{% else %}{{ t.home.feedLedeMany | fmt(total) }}{% endif %}{% else %}{{ t.home.feedLedeNone }}{% endif %}</p>
     </div>
     {% if total %}
     <form class="hub-search" role="search" data-hub-search
           data-no-match="{{ t.home.searchNoMatch }}"
           data-match-one="{{ t.home.searchMatchesOne }}"
           data-match-many="{{ t.home.searchMatchesMany }}"
-          data-none="{{ t.home.searchNone }}"
-          data-stocks-one="{{ t.home.searchStocksOne }}"
-          data-stocks-many="{{ t.home.searchStocksMany }}"
-          data-sources-one="{{ t.home.searchSourcesOne }}"
-          data-sources-many="{{ t.home.searchSourcesMany }}">
+          data-none="{{ t.home.searchNone }}">
         <label class="search-field" for="hub-search-input">
             <span class="search-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
@@ -117,25 +49,25 @@
             <span class="search-scopes"><span class="scope-chip">{{ t.home.searchScope }}</span></span>
         </div>
     </form>
-    <div class="briefing-grid" data-search-results hidden></div>
-    <div class="briefing-grid" data-search-default>
+    <ul class="brief-rows" data-search-results hidden></ul>
+    <ul class="brief-rows brief-rows--feed" data-feed-list data-search-default>
         {% for post in recent %}
-        {% include "parts/brief-card.njk" %}
+        {% include "parts/brief-row.njk" %}
         {% endfor %}
-    </div>
-    <p class="feed-more" data-search-default><a href="{{ channelUrl }}">{{ t.home.archiveChina }} <span aria-hidden="true">↗</span></a><span class="feed-more-sep" aria-hidden="true">·</span><a href="{{ usUrl }}">{{ t.home.archiveUs }} <span aria-hidden="true">↗</span></a></p>
+    </ul>
+    <p class="feed-filter-empty" data-feed-empty hidden>{{ t.home.filterEmpty }}</p>
+    <nav class="feed-cats" data-feed-cats data-search-default aria-label="{{ t.home.catsAria }}">
+        <span class="feed-cats-label">{{ t.home.catsLabel }}</span>
+        {% for channel in live %}
+        {% set chCount = briefings | ofChannel(channel.id) | length %}
+        <a class="cat-chip" href="{{ (root ~ channel.url) | url }}">{{ channel | pick("name", lang) }}<em>{{ chCount }}</em><span class="cat-chip-out" aria-hidden="true">↗</span></a>
+        {% endfor %}
+        <span class="feed-cats-sep" aria-hidden="true"></span>
+        <button type="button" class="cat-chip" data-filter="all" aria-pressed="true">{{ t.kind.all }}</button>
+        <button type="button" class="cat-chip" data-filter="kind:daily" aria-pressed="false">{{ t.kind.dailyLong }}</button>
+        <button type="button" class="cat-chip" data-filter="kind:spotlight" aria-pressed="false">{{ t.kind.spotlightLong }}</button>
+    </nav>
     {% else %}
     <p class="empty-state">{{ t.home.feedEmpty }}</p>
     {% endif %}
-</section>
-
-<section class="cta-band shell">
-    <div>
-        <h2>{{ t.home.ctaTitle1 }}<br><span>{{ t.home.ctaTitle2 }}</span></h2>
-        <p>{{ t.home.ctaLede }}</p>
-    </div>
-    <div class="cta-actions">
-        <a class="button button-ghost" href="{{ channelUrl }}">{{ t.home.ctaChina }} <span aria-hidden="true">↗</span></a>
-        <a class="button button-ghost" href="{{ usUrl }}">{{ t.home.ctaUs }} <span aria-hidden="true">↗</span></a>
-    </div>
 </section>

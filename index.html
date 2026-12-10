@@ -30,7 +30,7 @@
     <script>try{var h=localStorage.getItem('hd2-theme');document.documentElement.setAttribute('data-theme',h==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}</script>
     <link rel="stylesheet" href="/InformationHub/assets/hd2-theme.css?v=20261210-v3">
     <script src="/InformationHub/assets/hd2-theme.js?v=20261210-v3" defer></script>
-    <link rel="stylesheet" href="/InformationHub/assets/style.css?v=20261124-themeshare2">
+    <link rel="stylesheet" href="/InformationHub/assets/style.css?v=20261210-feed">
     <link rel="icon" type="image/svg+xml" href="/InformationHub/assets/favicon.svg?v=20261120-info2">
     <link rel="icon" type="image/png" sizes="32x32" href="/InformationHub/assets/favicon-32x32.png?v=20261120-info2">
     <link rel="apple-touch-icon" sizes="180x180" href="/InformationHub/assets/apple-touch-icon.png?v=20261120-info2">
@@ -237,106 +237,17 @@
 
 </div>
 
-<section class="hero shell" aria-labelledby="hub-title">
-    <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>HD2Lab / InformationHub</p>
-        <h1 id="hub-title">필요한 정보만,<br><span>한눈에<br>모아 봅니다.</span></h1>
-        <p class="hero-description">관심 있는 분야의 주요 정보를<br>정해진 시간에 깔끔하게 정리해 드립니다.</p>
-        <div class="hero-actions">
-            <a class="button button-primary" href="#feed">최신 글 읽기</a>
-            <a class="button button-ghost" href="#channels">채널 둘러보기</a>
-        </div>
-        <dl class="hero-stats">
-            <div><dt>채널</dt><dd>2</dd></div>
-            <div><dt>글</dt><dd>57</dd></div>
-            <div><dt>최근 업데이트</dt><dd>2026. 12. 10.</dd></div>
-        </dl>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-        <div class="hero-terminal">
-            <span class="terminal-bar"><i></i><i></i><i></i></span>
-            <pre><code><span class="t-dim">$</span> infohub channels
-<span class="t-accent">china-ai</span>   <span class="t-text">11종목 · 19:00 KST</span>
-<span class="t-accent">us-markets</span> <span class="t-text">13종목 · 06:35 KST</span>
-
-<span class="t-dim">$</span> infohub latest
-<span class="t-text">2026-12-10 · US Markets</span>
-<span class="t-dim">$</span> <span class="t-cursor">▌</span></code></pre>
-        </div>
-        <p>발행 <span>·</span> 확인 <span>·</span> 기록</p>
-    </div>
-</section>
-
-<section class="channels shell" id="channels" aria-labelledby="channels-title">
-    <div class="section-heading">
-        <div>
-            <p class="eyebrow">채널</p>
-            <h2 id="channels-title">채널별로 모아보기</h2>
-        </div>
-        <p>채널마다 다루는 주제와 발행 주기가 다릅니다. 원하는 채널을 골라 바로 확인해 보세요.</p>
-    </div>
-    <div class="channel-grid">
-        
-        
-        
-        <a class="channel-card" href="/InformationHub/china-ai/">
-            <span class="card-index">01 / LIVE</span>
-            <span class="channel-head"><span class="channel-flag" aria-hidden="true">🇨🇳</span><span class="channel-name">China AI</span></span>
-            <span class="channel-blurb">AI 칩·파운드리·광모듈·메모리 11개 종목을 평일 저녁마다 한 편으로 정리합니다.</span>
-            <span class="channel-meta"><span>11종목 관심목록</span><span>월~금 저녁 19:00 KST 발행</span></span>
-            <span class="channel-foot">
-                <span class="channel-count">글 27편</span>
-                <span class="channel-open">채널 보기 <span aria-hidden="true">↗</span></span>
-            </span>
-        </a>
-        
-        
-        
-        
-        <a class="channel-card" href="/InformationHub/us-markets/">
-            <span class="card-index">02 / LIVE</span>
-            <span class="channel-head"><span class="channel-flag" aria-hidden="true">🇺🇸</span><span class="channel-name">US Markets</span></span>
-            <span class="channel-blurb">미국 정규장이 끝난 직후, 시황과 빅테크·반도체·특징주를 한 편으로 정리합니다.</span>
-            <span class="channel-meta"><span>13종목 관심목록</span><span>화~토 06:35 KST 발행</span></span>
-            <span class="channel-foot">
-                <span class="channel-count">글 30편</span>
-                <span class="channel-open">채널 보기 <span aria-hidden="true">↗</span></span>
-            </span>
-        </a>
-        
-        
-        
-        
-        <div class="channel-card is-planned">
-            <span class="card-index">03 / PLANNED</span>
-            <span class="channel-head"><span class="channel-flag" aria-hidden="true">＋</span><span class="channel-name">다음 채널</span></span>
-            <span class="channel-blurb">새 채널이 준비되는 대로 이 자리에 바로 올라옵니다.</span>
-            <span class="channel-meta"><span>새 채널 자리</span><span>준비 중</span></span>
-            <span class="channel-foot"><span class="channel-count">글 0편</span><span class="channel-open">오픈 예정</span></span>
-        </div>
-        
-        
-    </div>
-</section>
-
-<section class="recent shell" id="feed" aria-labelledby="feed-title">
-    <div class="section-heading">
-        <div>
-            <p class="eyebrow">최신 정보</p>
-            <h2 id="feed-title">최신 정보 모아보기</h2>
-        </div>
-        <p>모든 채널을 합쳐 57편</p>
+<section class="feed shell" id="feed" aria-labelledby="feed-title">
+    <div class="feed-head">
+        <h1 class="feed-title" id="feed-title">최근 리포트</h1>
+        <p class="feed-count">두 채널을 합쳐 57편 · 최근 10편</p>
     </div>
     
     <form class="hub-search" role="search" data-hub-search
           data-no-match="“%s%” 검색 결과가 없습니다. 다른 낱말이나 날짜로 다시 검색해 보세요."
           data-match-one="%s%편 찾았습니다 (“%s%”)"
           data-match-many="%s%편 찾았습니다 (“%s%”)"
-          data-none="“%s%” 검색 결과가 없습니다"
-          data-stocks-one="%s%종목"
-          data-stocks-many="%s%종목"
-          data-sources-one="출처 %s%곳"
-          data-sources-many="출처 %s%곳">
+          data-none="“%s%” 검색 결과가 없습니다">
         <label class="search-field" for="hub-search-input">
             <span class="search-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
@@ -352,183 +263,186 @@
             <span class="search-scopes"><span class="scope-chip">모든 채널</span></span>
         </div>
     </form>
-    <div class="briefing-grid" data-search-results hidden></div>
-    <div class="briefing-grid" data-search-default>
+    <ul class="brief-rows" data-search-results hidden></ul>
+    <ul class="brief-rows brief-rows--feed" data-feed-list data-search-default>
         
-        <article class="brief-card" data-briefing data-kind="spotlight">
-    <a class="brief-link" href="/InformationHub/posts/2026-12-10-spotlight-avgo/">
-        <span class="brief-meta">
-            <span class="brief-channel">US Markets</span>
-            <span class="kind-badge kind-spotlight">스포트라이트</span>
-            <time datetime="2026-12-10">2026. 12. 10.</time>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="us-markets">
+    <a href="/InformationHub/posts/2026-12-10-spotlight-avgo/">
+        <span class="brief-row-time"><time datetime="2026-12-10">2026. 12. 10.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-spotlight">스포트라이트</span>
+                <span class="brief-row-title">US Markets 스포트라이트 · AVGO — 97% 성장한 분기보다 260억 달러라는 다음 칸이 중요했다</span>
+            </span>
+            <span class="brief-row-summary">브로드컴은 12월 9일 장 마감 뒤 회계 4분기(11월 1일 마감) 실적을 발표했습니다. 매출은 354억 4,000만 달러로 1년 전보다 97% 늘었고, 인공지능 반도체 매출이 223억 달러로 245% 증가했습니다. 조정 주당순이익은 3.91달러로 시장 예상 3.81달러를 웃돌았고, 잉여현금흐름은 133억 4,000만 달러로 매출의 38%였습니다. 회사가 제시한 1분기 가이던스는 매출 387억 달러(1년 전보다 100% 증가), 인공지능 반도체 260억 달러입니다. 주가는 정규장에서 1.39% 오른 316.37달러로 마감했고 시간외에서 1.6% 안팎 더 올랐습니다. 52주 최고 495달러에서 36% 내려온 자리이고, 1년 수익률은 -23%입니다. 이 회사의 숫자는 이제 반도체 매출의 63%가 인공지능에서 나온다는 것을 보여줍니다. 그래서 시장이 보는 것은 이번 분기가 아니라 2027회계연도 1,150억 달러 목표를 채우는 분기별 속도입니다.</span>
         </span>
-        <span class="brief-title">US Markets 스포트라이트 · AVGO — 97% 성장한 분기보다 260억 달러라는 다음 칸이 중요했다</span>
-        <span class="brief-summary">브로드컴은 12월 9일 장 마감 뒤 회계 4분기(11월 1일 마감) 실적을 발표했습니다. 매출은 354억 4,000만 달러로 1년 전보다 97% 늘었고, 인공지능 반도체 매출이 223억 달러로 245% 증가했습니다. 조정 주당순이익은 3.91달러로 시장 예상 3.81달러를 웃돌았고, 잉여현금흐름은 133억 4,000만 달러로 매출의 38%였습니다. 회사가 제시한 1분기 가이던스는 매출 387억 달러(1년 전보다 100% 증가), 인공지능 반도체 260억 달러입니다. 주가는 정규장에서 1.39% 오른 316.37달러로 마감했고 시간외에서 1.6% 안팎 더 올랐습니다. 52주 최고 495달러에서 36% 내려온 자리이고, 1년 수익률은 -23%입니다. 이 회사의 숫자는 이제 반도체 매출의 63%가 인공지능에서 나온다는 것을 보여줍니다. 그래서 시장이 보는 것은 이번 분기가 아니라 2027회계연도 1,150억 달러 목표를 채우는 분기별 속도입니다.</span>
-        <span class="brief-foot">
-            
-            
-            <span>14종목</span>
-            <span>출처 14곳</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="daily">
-    <a class="brief-link" href="/InformationHub/posts/2026-12-10-us-markets-daily/">
-        <span class="brief-meta">
-            <span class="brief-channel">US Markets</span>
-            <span class="kind-badge kind-daily">데일리</span>
-            <time datetime="2026-12-10">2026. 12. 10.</time>
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="us-markets">
+    <a href="/InformationHub/posts/2026-12-10-us-markets-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-10">2026. 12. 10.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-daily">데일리</span>
+                <span class="brief-row-title">US Markets 데일리 리포트 · 12월 10일</span>
+            </span>
+            <span class="brief-row-summary">12월 9일 연준은 기준금리를 25bp 올려 4.00~4.25%로 만들었고, 만장일치(12-0)로 결정했습니다. 점도표는 2027년에 두 차례 더 인상하는 경로를 그렸습니다. 발표 직후 S&amp;P 500은 장중 1.4%까지 밀렸다가 낙폭을 전부 되돌려 7,258.07(+0.01%)로 마감했고, 나스닥은 0.16% 오른 24,063.38, 다우는 0.01% 내린 50,735.17이었습니다. 되돌림의 중심은 반도체였습니다. 필라델피아 반도체지수가 3.29% 오른 9,228.14로 네 거래일 만에 반등했고, 30개 구성종목 가운데 29개가 올랐습니다. 마이크론이 칩스법 자사주 매입 제한이 풀리며 11.11% 급등한 739.08달러였고, 엔비디아는 2.28% 오른 132.82달러로 닷새 연속 하락을 끝냈습니다. 반대로 전날 급등했던 소프트웨어는 되돌림이 나와 마이크로소프트가 3.98% 내린 457.89달러, 테슬라는 4.30% 내린 349.02달러였습니다. 10년물은 6.9bp 내린 4.94%, 2년물은 2bp 오른 4.84%로 커브가 평탄해졌고, 변동성지수는 20.77, 서부텍사스중질유는 82.01달러, 원·달러는 1,319.90원이었습니다. 장 마감 뒤 브로드컴은 매출 354억 4,000만 달러(+97%)와 인공지능 반도체 매출 223억 달러(+245%)를 내놓고 1분기 매출 가이던스로 387억 달러를 제시했습니다.</span>
         </span>
-        <span class="brief-title">US Markets 데일리 리포트 · 12월 10일</span>
-        <span class="brief-summary">12월 9일 연준은 기준금리를 25bp 올려 4.00~4.25%로 만들었고, 만장일치(12-0)로 결정했습니다. 점도표는 2027년에 두 차례 더 인상하는 경로를 그렸습니다. 발표 직후 S&amp;P 500은 장중 1.4%까지 밀렸다가 낙폭을 전부 되돌려 7,258.07(+0.01%)로 마감했고, 나스닥은 0.16% 오른 24,063.38, 다우는 0.01% 내린 50,735.17이었습니다. 되돌림의 중심은 반도체였습니다. 필라델피아 반도체지수가 3.29% 오른 9,228.14로 네 거래일 만에 반등했고, 30개 구성종목 가운데 29개가 올랐습니다. 마이크론이 칩스법 자사주 매입 제한이 풀리며 11.11% 급등한 739.08달러였고, 엔비디아는 2.28% 오른 132.82달러로 닷새 연속 하락을 끝냈습니다. 반대로 전날 급등했던 소프트웨어는 되돌림이 나와 마이크로소프트가 3.98% 내린 457.89달러, 테슬라는 4.30% 내린 349.02달러였습니다. 10년물은 6.9bp 내린 4.94%, 2년물은 2bp 오른 4.84%로 커브가 평탄해졌고, 변동성지수는 20.77, 서부텍사스중질유는 82.01달러, 원·달러는 1,319.90원이었습니다. 장 마감 뒤 브로드컴은 매출 354억 4,000만 달러(+97%)와 인공지능 반도체 매출 223억 달러(+245%)를 내놓고 1분기 매출 가이던스로 387억 달러를 제시했습니다.</span>
-        <span class="brief-foot">
-            
-            
-            <span>24종목</span>
-            <span>출처 26곳</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="spotlight">
-    <a class="brief-link" href="/InformationHub/posts/2026-12-09-spotlight-cambricon/">
-        <span class="brief-meta">
-            <span class="brief-channel">China AI</span>
-            <span class="kind-badge kind-spotlight">스포트라이트</span>
-            <time datetime="2026-12-09">2026. 12. 09.</time>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="china-ai">
+    <a href="/InformationHub/posts/2026-12-09-spotlight-cambricon/">
+        <span class="brief-row-time"><time datetime="2026-12-09">2026. 12. 09.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">China AI</span>
+                <span class="kind-badge kind-spotlight">스포트라이트</span>
+                <span class="brief-row-title">China AI 스포트라이트 · 캄브리콘 — 매출은 두 배씩 늘고 재고는 116억, 12월 11일이 첫 번째 관문</span>
+            </span>
+            <span class="brief-row-summary">1~3분기 매출 95.26억 위안(+106.76%), 순이익 37.15억 위안(+131.49%)으로 성장은 여전히 두 배입니다. 3분기 단일 매출 35.31억(+104.47%)·순이익 14.04억(+147.74%)은 분기 기준 사상 최대이고, 매출총이익률도 54.33%(1분기) → 56.10%(2분기) → 58.69%(3분기)로 석 달 연속 올랐습니다. 문제는 대차대조표입니다. 재고가 116.65억 위안으로 2025년 말 49.44억에서 136% 늘었고 선급금은 7.45억에서 30.44억으로 4배가 됐는데, 계약부채는 1.41억 위안뿐입니다. 주문을 받고 쌓은 재고가 아니라 예측으로 쌓은 재고라는 뜻입니다. 12월 9일 주가는 국산 GPU 동반 강세로 3.03% 올라 1,033.99위안, 시가총액 6,502.29억 위안입니다. 12월 11일 장 마감 뒤 중정 A50에 새로 편입되지만, 같은 날 창신메모리가 과창50에 들어오면서 과창50 안의 비중은 기계적으로 줄어듭니다.</span>
         </span>
-        <span class="brief-title">China AI 스포트라이트 · 캄브리콘 — 매출은 두 배씩 늘고 재고는 116억, 12월 11일이 첫 번째 관문</span>
-        <span class="brief-summary">1~3분기 매출 95.26억 위안(+106.76%), 순이익 37.15억 위안(+131.49%)으로 성장은 여전히 두 배입니다. 3분기 단일 매출 35.31억(+104.47%)·순이익 14.04억(+147.74%)은 분기 기준 사상 최대이고, 매출총이익률도 54.33%(1분기) → 56.10%(2분기) → 58.69%(3분기)로 석 달 연속 올랐습니다. 문제는 대차대조표입니다. 재고가 116.65억 위안으로 2025년 말 49.44억에서 136% 늘었고 선급금은 7.45억에서 30.44억으로 4배가 됐는데, 계약부채는 1.41억 위안뿐입니다. 주문을 받고 쌓은 재고가 아니라 예측으로 쌓은 재고라는 뜻입니다. 12월 9일 주가는 국산 GPU 동반 강세로 3.03% 올라 1,033.99위안, 시가총액 6,502.29억 위안입니다. 12월 11일 장 마감 뒤 중정 A50에 새로 편입되지만, 같은 날 창신메모리가 과창50에 들어오면서 과창50 안의 비중은 기계적으로 줄어듭니다.</span>
-        <span class="brief-foot">
-            
-            
-            <span>1종목</span>
-            <span>출처 19곳</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="daily">
-    <a class="brief-link" href="/InformationHub/posts/2026-12-09-chinaai-daily/">
-        <span class="brief-meta">
-            <span class="brief-channel">China AI</span>
-            <span class="kind-badge kind-daily">데일리</span>
-            <time datetime="2026-12-09">2026. 12. 09.</time>
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="china-ai">
+    <a href="/InformationHub/posts/2026-12-09-chinaai-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-09">2026. 12. 09.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">China AI</span>
+                <span class="kind-badge kind-daily">데일리</span>
+                <span class="brief-row-title">China AI 데일리 리포트 · 12월 9일</span>
+            </span>
+            <span class="brief-row-summary">12월 9일 A주는 지수보다 폭이 더 나빴습니다. 상하이종합 3,635.07(-0.12%), 선전성분 10,667.45(-0.94%), 창업판 2,304.29(-1.35%)로 세 지수가 모두 밀렸고, 과창50만 1,381.00(+1.09%)으로 홀로 올랐습니다. 상승 1,024개 대 하락 4,463개, 상한가 53개 대 하한가 7개, 심리 온도는 전일 100°에서 39°(냉각기)로 내려왔습니다. 거래대금은 1조 4,313억 위안으로 1,374억 위안(8.75%) 줄었습니다. 다만 5% 이상 오른 종목이 69개, 5% 이상 내린 종목이 64개로, 하락은 넓지만 얕고 상승은 좁지만 깊었던 하루입니다. 그 좁은 상승이 국산 연산에 몰렸습니다. 하이광 +5.72%, 캄브리콘 +3.03%, 창신메모리 +2.51%, SMIC +1.24%, 몬타지 +0.90%가 올랐고, 광모듈은 반대로 팔렸습니다. 중지이노라이트 -2.99%, 이옵토링크 -4.22%(주력 자금 순매도 1위), 생익과기 -3.03%입니다. 추적 11종목은 5개 상승·5개 하락·1개 보합으로 평균 +0.09%, 거래대금 774.1억 위안으로 전체의 5.41%를 차지했습니다. 같은 11종목 안에서 연산 두 종목의 거래대금이 25.2% 늘고 광모듈 두 종목이 11.7% 줄어든 것이 오늘 자금 이동의 전부였습니다.</span>
         </span>
-        <span class="brief-title">China AI 데일리 리포트 · 12월 9일</span>
-        <span class="brief-summary">12월 9일 A주는 지수보다 폭이 더 나빴습니다. 상하이종합 3,635.07(-0.12%), 선전성분 10,667.45(-0.94%), 창업판 2,304.29(-1.35%)로 세 지수가 모두 밀렸고, 과창50만 1,381.00(+1.09%)으로 홀로 올랐습니다. 상승 1,024개 대 하락 4,463개, 상한가 53개 대 하한가 7개, 심리 온도는 전일 100°에서 39°(냉각기)로 내려왔습니다. 거래대금은 1조 4,313억 위안으로 1,374억 위안(8.75%) 줄었습니다. 다만 5% 이상 오른 종목이 69개, 5% 이상 내린 종목이 64개로, 하락은 넓지만 얕고 상승은 좁지만 깊었던 하루입니다. 그 좁은 상승이 국산 연산에 몰렸습니다. 하이광 +5.72%, 캄브리콘 +3.03%, 창신메모리 +2.51%, SMIC +1.24%, 몬타지 +0.90%가 올랐고, 광모듈은 반대로 팔렸습니다. 중지이노라이트 -2.99%, 이옵토링크 -4.22%(주력 자금 순매도 1위), 생익과기 -3.03%입니다. 추적 11종목은 5개 상승·5개 하락·1개 보합으로 평균 +0.09%, 거래대금 774.1억 위안으로 전체의 5.41%를 차지했습니다. 같은 11종목 안에서 연산 두 종목의 거래대금이 25.2% 늘고 광모듈 두 종목이 11.7% 줄어든 것이 오늘 자금 이동의 전부였습니다.</span>
-        <span class="brief-foot">
-            
-            
-            <span>11종목</span>
-            <span>출처 43곳</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="spotlight">
-    <a class="brief-link" href="/InformationHub/posts/2026-12-09-spotlight-msft/">
-        <span class="brief-meta">
-            <span class="brief-channel">US Markets</span>
-            <span class="kind-badge kind-spotlight">스포트라이트</span>
-            <time datetime="2026-12-09">2026. 12. 09.</time>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="us-markets">
+    <a href="/InformationHub/posts/2026-12-09-spotlight-msft/">
+        <span class="brief-row-time"><time datetime="2026-12-09">2026. 12. 09.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-spotlight">스포트라이트</span>
+                <span class="brief-row-title">US Markets 스포트라이트 · MSFT — 소프트웨어로 돈이 돌아온 날, 마이크로소프트가 규제를 자기 편으로 만들었다</span>
+            </span>
+            <span class="brief-row-summary">마이크로소프트는 12월 8일 3.99% 오른 476.88달러로 마감하며 이틀 연속 상승했고, 이날 S&amp;P 500 지수 기여도 1위였습니다. 11월 4일 52주 최고 559.15달러에서 15% 안팎 내려온 자리에서 나온 반등입니다. 재료는 세 갈래였습니다. 브래드 스미스 사장이 인공지능 안전에 관한 다섯 가지 입법 제안을 담은 백서를 내고 2027년 상반기까지 연방법을 요구했고, 12월 6일 공시에서 무어캐피털이 지분을 710.9% 늘린 것으로 드러났으며, 12월 7일 엔비디아·오픈AI·노션과 에이전트 데이터 이동성 공동 선언에 서명했습니다. 같은 날 유럽연합은 애저를 디지털시장법상 게이트키퍼로 지정했습니다. 회계 1분기(9월 30일 마감) 매출은 922억 8,000만 달러로 19% 늘었고, 애저가 48% 늘어난 331억 7,000만 달러, 마이크로소프트 클라우드가 30% 늘어난 639억 달러였습니다. 상업 잔여수주는 73% 늘어난 6,770억 달러이고, 설비투자는 452억 달러로 1년 전보다 30% 늘었습니다. 시가총액은 3조 5,000억 달러 안팎입니다.</span>
         </span>
-        <span class="brief-title">US Markets 스포트라이트 · MSFT — 소프트웨어로 돈이 돌아온 날, 마이크로소프트가 규제를 자기 편으로 만들었다</span>
-        <span class="brief-summary">마이크로소프트는 12월 8일 3.99% 오른 476.88달러로 마감하며 이틀 연속 상승했고, 이날 S&amp;P 500 지수 기여도 1위였습니다. 11월 4일 52주 최고 559.15달러에서 15% 안팎 내려온 자리에서 나온 반등입니다. 재료는 세 갈래였습니다. 브래드 스미스 사장이 인공지능 안전에 관한 다섯 가지 입법 제안을 담은 백서를 내고 2027년 상반기까지 연방법을 요구했고, 12월 6일 공시에서 무어캐피털이 지분을 710.9% 늘린 것으로 드러났으며, 12월 7일 엔비디아·오픈AI·노션과 에이전트 데이터 이동성 공동 선언에 서명했습니다. 같은 날 유럽연합은 애저를 디지털시장법상 게이트키퍼로 지정했습니다. 회계 1분기(9월 30일 마감) 매출은 922억 8,000만 달러로 19% 늘었고, 애저가 48% 늘어난 331억 7,000만 달러, 마이크로소프트 클라우드가 30% 늘어난 639억 달러였습니다. 상업 잔여수주는 73% 늘어난 6,770억 달러이고, 설비투자는 452억 달러로 1년 전보다 30% 늘었습니다. 시가총액은 3조 5,000억 달러 안팎입니다.</span>
-        <span class="brief-foot">
-            
-            
-            <span>16종목</span>
-            <span>출처 16곳</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="daily">
-    <a class="brief-link" href="/InformationHub/posts/2026-12-09-us-markets-daily/">
-        <span class="brief-meta">
-            <span class="brief-channel">US Markets</span>
-            <span class="kind-badge kind-daily">데일리</span>
-            <time datetime="2026-12-09">2026. 12. 09.</time>
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="us-markets">
+    <a href="/InformationHub/posts/2026-12-09-us-markets-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-09">2026. 12. 09.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-daily">데일리</span>
+                <span class="brief-row-title">US Markets 데일리 리포트 · 12월 9일</span>
+            </span>
+            <span class="brief-row-summary">12월 8일 뉴욕장은 소프트웨어가 지수를 되돌렸습니다. S&amp;P 500이 0.48% 오른 7,257.08, 나스닥이 0.84% 오른 24,026.10, 다우가 0.63% 오른 50,738.80으로 사흘 만에 반등했습니다. 무게를 바꾼 것도 두 종목이었습니다. 마이크로소프트가 3.99% 오른 476.88달러로 이틀 연속 상승하며 지수 기여도 1위에 섰고, 크라우드스트라이크 6%, 포티넷 9.6%, IBM 6.8%, 시스코 5.8%가 뒤를 이었습니다. 반대로 반도체는 필라델피아 반도체지수가 0.65% 내린 8,933.82로 나흘째 약세를 이어갔고, 엔비디아는 0.77% 내린 129.86달러로 10-Q 기한을 하루 앞두고 나흘간 16% 하락을 반영했습니다. 통신은 방향이 갈렸습니다. AT&amp;T가 광섬유 순증 가이던스를 낮추며 3% 빠진 자리에서 차터가 11.48%, 컴캐스트가 8.55% 올랐습니다. 10년물은 4.985%, 변동성지수는 21.74로 6.5% 내렸고, 원·달러는 5.80원 오른 1,320.20원이었습니다. 코스피는 2.00% 오른 5,328.41로 사흘 만에 반등했습니다.</span>
         </span>
-        <span class="brief-title">US Markets 데일리 리포트 · 12월 9일</span>
-        <span class="brief-summary">12월 8일 뉴욕장은 소프트웨어가 지수를 되돌렸습니다. S&amp;P 500이 0.48% 오른 7,257.08, 나스닥이 0.84% 오른 24,026.10, 다우가 0.63% 오른 50,738.80으로 사흘 만에 반등했습니다. 무게를 바꾼 것도 두 종목이었습니다. 마이크로소프트가 3.99% 오른 476.88달러로 이틀 연속 상승하며 지수 기여도 1위에 섰고, 크라우드스트라이크 6%, 포티넷 9.6%, IBM 6.8%, 시스코 5.8%가 뒤를 이었습니다. 반대로 반도체는 필라델피아 반도체지수가 0.65% 내린 8,933.82로 나흘째 약세를 이어갔고, 엔비디아는 0.77% 내린 129.86달러로 10-Q 기한을 하루 앞두고 나흘간 16% 하락을 반영했습니다. 통신은 방향이 갈렸습니다. AT&amp;T가 광섬유 순증 가이던스를 낮추며 3% 빠진 자리에서 차터가 11.48%, 컴캐스트가 8.55% 올랐습니다. 10년물은 4.985%, 변동성지수는 21.74로 6.5% 내렸고, 원·달러는 5.80원 오른 1,320.20원이었습니다. 코스피는 2.00% 오른 5,328.41로 사흘 만에 반등했습니다.</span>
-        <span class="brief-foot">
-            
-            
-            <span>39종목</span>
-            <span>출처 29곳</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="spotlight">
-    <a class="brief-link" href="/InformationHub/posts/2026-12-08-spotlight-hygon/">
-        <span class="brief-meta">
-            <span class="brief-channel">China AI</span>
-            <span class="kind-badge kind-spotlight">스포트라이트</span>
-            <time datetime="2026-12-08">2026. 12. 08.</time>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="china-ai">
+    <a href="/InformationHub/posts/2026-12-08-spotlight-hygon/">
+        <span class="brief-row-time"><time datetime="2026-12-08">2026. 12. 08.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">China AI</span>
+                <span class="kind-badge kind-spotlight">스포트라이트</span>
+                <span class="brief-row-title">China AI 스포트라이트 · 하이광 — 매출은 57% 늘고 현금은 24억 위안 빠졌다, 12월 15일 DCU-4G가 답할 차례</span>
+            </span>
+            <span class="brief-row-summary">1~3분기 매출 149.55억 위안(+57.58%), 순이익 28.47억 위안(+45.12%)으로 표면은 좋습니다. 주식보상비용을 빼면 순이익 35.86억 위안(+76.90%)입니다. 문제는 현금입니다. 같은 기간 영업활동 현금흐름이 -24.43억 위안으로, 매출의 16%가 재고와 선급금으로 묶였습니다. 재고는 89.21억 위안, 선급금은 58.85억 위안으로 늘었고, 회사는 상류 생산능력과 핵심 원자재를 선확보하는 비용이라고 설명합니다. 3분기 단일 매출 58.56억(+45.46%)에 순이익 10.48억(+37.90%)이었고, 매출총이익률은 58.73%로 전분기보다 3.84%포인트 올랐습니다. 12월 8일 주가는 신형 GPU &#39;深算四号&#39;(DCU-4G)가 이달 발표된다는 보도로 5.95% 올라 204.48위안, 시가총액 4,751.74억 위안입니다. 회사는 12월 15일 광합조직 인공지능혁신대회에서 제품을 소개합니다.</span>
         </span>
-        <span class="brief-title">China AI 스포트라이트 · 하이광 — 매출은 57% 늘고 현금은 24억 위안 빠졌다, 12월 15일 DCU-4G가 답할 차례</span>
-        <span class="brief-summary">1~3분기 매출 149.55억 위안(+57.58%), 순이익 28.47억 위안(+45.12%)으로 표면은 좋습니다. 주식보상비용을 빼면 순이익 35.86억 위안(+76.90%)입니다. 문제는 현금입니다. 같은 기간 영업활동 현금흐름이 -24.43억 위안으로, 매출의 16%가 재고와 선급금으로 묶였습니다. 재고는 89.21억 위안, 선급금은 58.85억 위안으로 늘었고, 회사는 상류 생산능력과 핵심 원자재를 선확보하는 비용이라고 설명합니다. 3분기 단일 매출 58.56억(+45.46%)에 순이익 10.48억(+37.90%)이었고, 매출총이익률은 58.73%로 전분기보다 3.84%포인트 올랐습니다. 12월 8일 주가는 신형 GPU &#39;深算四号&#39;(DCU-4G)가 이달 발표된다는 보도로 5.95% 올라 204.48위안, 시가총액 4,751.74억 위안입니다. 회사는 12월 15일 광합조직 인공지능혁신대회에서 제품을 소개합니다.</span>
-        <span class="brief-foot">
-            
-            
-            <span>1종목</span>
-            <span>출처 18곳</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="daily">
-    <a class="brief-link" href="/InformationHub/posts/2026-12-08-chinaai-daily/">
-        <span class="brief-meta">
-            <span class="brief-channel">China AI</span>
-            <span class="kind-badge kind-daily">데일리</span>
-            <time datetime="2026-12-08">2026. 12. 08.</time>
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="china-ai">
+    <a href="/InformationHub/posts/2026-12-08-chinaai-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-08">2026. 12. 08.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">China AI</span>
+                <span class="kind-badge kind-daily">데일리</span>
+                <span class="brief-row-title">China AI 데일리 리포트 · 12월 8일</span>
+            </span>
+            <span class="brief-row-summary">전일 급락을 하루 만에 되돌렸습니다. 상하이가 3,639.59로 1.08% 오르며 3,600선을 다시 뚫었고, 과창50 +2.85%, 창업판 +1.51%, 심지어 북증50이 +3.75%였습니다. 상승 5,235개 대 하락 312개, 상한가 108개에 하한가 4개로 심리 온도는 5°(빙점기)에서 100°(고조기)로 뛰었습니다. 다만 거래대금은 1조 5,686억 위안으로 166억 위안 줄었습니다. 돈이 늘어서 오른 게 아니라, 팔 사람이 줄어서 오른 반등입니다. 추적 11종목은 캄브리콘(-0.14%)만 소폭 밀리고 10종목이 올랐습니다. 하이광이 신형 GPU &#39;深算四号&#39; 발표 보도로 +5.95%, 파이오텍 +4.58%, 몬타지 +4.16%였고, 전일 -8%대였던 이옵토링크(+2.54%)와 중지이노라이트(+1.81%)도 반등했습니다. 11종목 거래대금은 774.8억 위안으로 전일보다 12.7% 줄었습니다.</span>
         </span>
-        <span class="brief-title">China AI 데일리 리포트 · 12월 8일</span>
-        <span class="brief-summary">전일 급락을 하루 만에 되돌렸습니다. 상하이가 3,639.59로 1.08% 오르며 3,600선을 다시 뚫었고, 과창50 +2.85%, 창업판 +1.51%, 심지어 북증50이 +3.75%였습니다. 상승 5,235개 대 하락 312개, 상한가 108개에 하한가 4개로 심리 온도는 5°(빙점기)에서 100°(고조기)로 뛰었습니다. 다만 거래대금은 1조 5,686억 위안으로 166억 위안 줄었습니다. 돈이 늘어서 오른 게 아니라, 팔 사람이 줄어서 오른 반등입니다. 추적 11종목은 캄브리콘(-0.14%)만 소폭 밀리고 10종목이 올랐습니다. 하이광이 신형 GPU &#39;深算四号&#39; 발표 보도로 +5.95%, 파이오텍 +4.58%, 몬타지 +4.16%였고, 전일 -8%대였던 이옵토링크(+2.54%)와 중지이노라이트(+1.81%)도 반등했습니다. 11종목 거래대금은 774.8억 위안으로 전일보다 12.7% 줄었습니다.</span>
-        <span class="brief-foot">
-            
-            
-            <span>11종목</span>
-            <span>출처 42곳</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-    </div>
-    <p class="feed-more" data-search-default><a href="/InformationHub/china-ai/">China AI 채널 보기 <span aria-hidden="true">↗</span></a><span class="feed-more-sep" aria-hidden="true">·</span><a href="/InformationHub/us-markets/">US Markets 채널 보기 <span aria-hidden="true">↗</span></a></p>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="us-markets">
+    <a href="/InformationHub/posts/2026-12-08-spotlight-tsla/">
+        <span class="brief-row-time"><time datetime="2026-12-08">2026. 12. 08.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-spotlight">스포트라이트</span>
+                <span class="brief-row-title">US Markets 스포트라이트 · TSLA — 스페이스X와의 합병이 가격에서 멈췄다, 남은 것은 1조 4,600억 달러의 자체 이야기</span>
+            </span>
+            <span class="brief-row-summary">테슬라는 12월 7일 10.36% 내린 368.12달러로 마감했습니다. 2021년 11월에 처음 닿았던 수준 아래로 내려간 것입니다. 방아쇠는 스페이스X와의 합병 논의가 밸류에이션에서 결렬됐다는 양사 공시였습니다. 6월 상장한 스페이스X가 테슬라를 흡수하는 형태로 논의된 이 조합은 성사됐다면 기업 역사상 최대 규모였고, 금요일 종가 기준 시가총액은 각각 1조 7,900억 달러와 1조 6,200억 달러였습니다. 협상에서는 테슬라 주가에 10~30% 프리미엄을 얹는 안이 논의됐지만 양쪽 특별위원회는 합의에 이르지 못했습니다. 남은 것은 회사 자체의 숫자입니다. 3분기 매출은 280억 5,000만 달러로 전년과 거의 같았고, 인도는 486,532대로 2% 줄었으며, 영업이익은 7억 1,800만 달러로 영업이익률 2.6%까지 내려왔습니다. 대신 자동차 매출총이익률은 규제 크레딧을 빼고 18.1%로 두 분기 연속 개선됐고, 유료 FSD 구독은 174만 건, 로보택시 누적 무인 주행은 약 200만 마일까지 늘었습니다. 시가총액 1조 4,600억 달러는 지난 12개월 매출의 14배, 선행 주당순이익의 173배입니다.</span>
+        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
+    </a>
+</li>
+
+        
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="us-markets">
+    <a href="/InformationHub/posts/2026-12-08-us-markets-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-08">2026. 12. 08.</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-daily">데일리</span>
+                <span class="brief-row-title">US Markets 데일리 리포트 · 12월 8일</span>
+            </span>
+            <span class="brief-row-summary">12월 7일 뉴욕장은 이틀 연속 기술주가 지수를 끌어내렸습니다. S&amp;P 500이 1.02% 내린 7,222.54, 나스닥이 1.49% 내린 23,826.04, 다우가 0.67% 내린 50,420.61로 끝났고, 필라델피아 반도체지수는 3.96% 빠진 8,991.85로 9,000선을 내줬습니다. 무게를 만든 것은 두 종목이었습니다. 엔비디아가 5.72% 내린 130.87달러로 마감하며 내부통제 중대한 결함을 이유로 10-Q 제출을 미뤘고, 기한은 12월 9일입니다. 테슬라는 스페이스X와의 합병 협상이 밸류에이션에서 결렬됐다는 공시로 10.36% 급락한 368.12달러를 기록했습니다. 반대로 M7 가운데 엔비디아와 테슬라를 뺀 다섯 종목은 모두 올랐고, 메타는 3.98% 상승했습니다. 503개 구성 종목 중 135개만 올랐고 업종은 커뮤니케이션서비스 하나만 플러스였습니다. 10년물은 5.00%로 거의 제자리였고, 변동성지수는 23.37로 7.84% 올랐습니다. 원·달러는 8.30원 내린 1,314.40원으로 2년 2개월 만의 최저입니다.</span>
+        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
+    </a>
+</li>
+
+        
+    </ul>
+    <p class="feed-filter-empty" data-feed-empty hidden>이 카테고리에 해당하는 리포트가 아직 없습니다.</p>
+    <nav class="feed-cats" data-feed-cats data-search-default aria-label="카테고리로 걸러 보기">
+        <span class="feed-cats-label">카테고리</span>
+        
+        
+        <a class="cat-chip" href="/InformationHub/china-ai/">China AI<em>27</em><span class="cat-chip-out" aria-hidden="true">↗</span></a>
+        
+        
+        <a class="cat-chip" href="/InformationHub/us-markets/">US Markets<em>30</em><span class="cat-chip-out" aria-hidden="true">↗</span></a>
+        
+        <span class="feed-cats-sep" aria-hidden="true"></span>
+        <button type="button" class="cat-chip" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" class="cat-chip" data-filter="kind:daily" aria-pressed="false">데일리 리포트</button>
+        <button type="button" class="cat-chip" data-filter="kind:spotlight" aria-pressed="false">스포트라이트</button>
+    </nav>
     
-</section>
-
-<section class="cta-band shell">
-    <div>
-        <h2>정해진 시간에 쌓이는<br><span>핵심 정보</span></h2>
-        <p>China AI는 평일 저녁, US Markets는 화~토 새벽에 한 편씩 새 글을 올립니다.</p>
-    </div>
-    <div class="cta-actions">
-        <a class="button button-ghost" href="/InformationHub/china-ai/">China AI 채널 보기 <span aria-hidden="true">↗</span></a>
-        <a class="button button-ghost" href="/InformationHub/us-markets/">US Markets 채널 보기 <span aria-hidden="true">↗</span></a>
-    </div>
 </section>
 
 
@@ -562,8 +476,7 @@
     <script src="/InformationHub/assets/visit-badge.js?v=20261120-visits" defer></script>
     <script src="/InformationHub/assets/hd2-share.js?v=20261124-themeshare2" defer></script>
     <script>window.INFO_HUB_BASE = "/InformationHub/";window.INFO_HUB_LANG = "ko";</script>
-    <script src="/InformationHub/assets/info-search.js?v=20261120-info2" defer></script>
-    <script src="/InformationHub/assets/info-lang.js?v=20261120-info2" defer></script>
+    <script src="/InformationHub/assets/info-search.js?v=20261120-info2" defer></script><script src="/InformationHub/assets/info-feed.js?v=20261210-feed" defer></script><script src="/InformationHub/assets/info-lang.js?v=20261120-info2" defer></script>
     <script src="/InformationHub/assets/info-nav.js?v=20261121-nav15" defer></script>
     <script src="https://hyangdan2.github.io/nav-catalog.js?v=20261128" defer></script>
 </body>

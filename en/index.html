@@ -30,7 +30,7 @@
     <script>try{var h=localStorage.getItem('hd2-theme');document.documentElement.setAttribute('data-theme',h==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}</script>
     <link rel="stylesheet" href="/InformationHub/assets/hd2-theme.css?v=20261210-v3">
     <script src="/InformationHub/assets/hd2-theme.js?v=20261210-v3" defer></script>
-    <link rel="stylesheet" href="/InformationHub/assets/style.css?v=20261124-themeshare2">
+    <link rel="stylesheet" href="/InformationHub/assets/style.css?v=20261210-feed">
     <link rel="icon" type="image/svg+xml" href="/InformationHub/assets/favicon.svg?v=20261120-info2">
     <link rel="icon" type="image/png" sizes="32x32" href="/InformationHub/assets/favicon-32x32.png?v=20261120-info2">
     <link rel="apple-touch-icon" sizes="180x180" href="/InformationHub/assets/apple-touch-icon.png?v=20261120-info2">
@@ -237,106 +237,17 @@
 
 </div>
 
-<section class="hero shell" aria-labelledby="hub-title">
-    <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>HD2Lab / InformationHub</p>
-        <h1 id="hub-title">Read the day.<br><span>Skip the noise.</span></h1>
-        <p class="hero-description">Channel-by-channel reports on the markets worth watching.<br>One report a day, filed after the close —<br>one calm place, no feed to keep up with.</p>
-        <div class="hero-actions">
-            <a class="button button-primary" href="#feed">Read the latest</a>
-            <a class="button button-ghost" href="#channels">Browse the channels</a>
-        </div>
-        <dl class="hero-stats">
-            <div><dt>Channels</dt><dd>2</dd></div>
-            <div><dt>Reports</dt><dd>57</dd></div>
-            <div><dt>Last update</dt><dd>Dec 10, 2026</dd></div>
-        </dl>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-        <div class="hero-terminal">
-            <span class="terminal-bar"><i></i><i></i><i></i></span>
-            <pre><code><span class="t-dim">$</span> infohub channels
-<span class="t-accent">china-ai</span>   <span class="t-text">11 stocks · 19:00 KST</span>
-<span class="t-accent">us-markets</span> <span class="t-text">13 names · 06:35 KST</span>
-
-<span class="t-dim">$</span> infohub latest
-<span class="t-text">2026-12-10 · US Markets</span>
-<span class="t-dim">$</span> <span class="t-cursor">▌</span></code></pre>
-        </div>
-        <p>Filed <span>+</span> Read <span>+</span> Repeat</p>
-    </div>
-</section>
-
-<section class="channels shell" id="channels" aria-labelledby="channels-title">
-    <div class="section-heading">
-        <div>
-            <p class="eyebrow">Channels</p>
-            <h2 id="channels-title">One hub, a shelf of desks.</h2>
-        </div>
-        <p>Each channel keeps its own watchlist, cadence, and archive. Open one to read its reports.</p>
-    </div>
-    <div class="channel-grid">
-        
-        
-        
-        <a class="channel-card" href="/InformationHub/en/china-ai/">
-            <span class="card-index">01 / LIVE</span>
-            <span class="channel-head"><span class="channel-flag" aria-hidden="true">🇨🇳</span><span class="channel-name">China AI</span></span>
-            <span class="channel-blurb">Eleven China AI semiconductor names — chips, foundry, optics, memory — in one report every weekday evening.</span>
-            <span class="channel-meta"><span>11-Stock Watchlist</span><span>Daily 19:00 KST · Mon–Fri</span></span>
-            <span class="channel-foot">
-                <span class="channel-count">27 reports</span>
-                <span class="channel-open">Open channel <span aria-hidden="true">↗</span></span>
-            </span>
-        </a>
-        
-        
-        
-        
-        <a class="channel-card" href="/InformationHub/en/us-markets/">
-            <span class="card-index">02 / LIVE</span>
-            <span class="channel-head"><span class="channel-flag" aria-hidden="true">🇺🇸</span><span class="channel-name">US Markets</span></span>
-            <span class="channel-blurb">The US session, its mega-caps, semis and single-name movers — filed right after the close.</span>
-            <span class="channel-meta"><span>13-Stock Watchlist</span><span>Tue–Sat 06:35 KST · Post-Close</span></span>
-            <span class="channel-foot">
-                <span class="channel-count">30 reports</span>
-                <span class="channel-open">Open channel <span aria-hidden="true">↗</span></span>
-            </span>
-        </a>
-        
-        
-        
-        
-        <div class="channel-card is-planned">
-            <span class="card-index">03 / PLANNED</span>
-            <span class="channel-head"><span class="channel-flag" aria-hidden="true">＋</span><span class="channel-name">Next desk</span></span>
-            <span class="channel-blurb">A third desk is being prepared. The shelf is built to hold it without a redesign.</span>
-            <span class="channel-meta"><span>Open slot</span><span>Being prepared</span></span>
-            <span class="channel-foot"><span class="channel-count">0 reports</span><span class="channel-open">Reserved</span></span>
-        </div>
-        
-        
-    </div>
-</section>
-
-<section class="recent shell" id="feed" aria-labelledby="feed-title">
-    <div class="section-heading">
-        <div>
-            <p class="eyebrow">Latest reports</p>
-            <h2 id="feed-title">Everything, newest first.</h2>
-        </div>
-        <p>57 reports across every channel</p>
+<section class="feed shell" id="feed" aria-labelledby="feed-title">
+    <div class="feed-head">
+        <h1 class="feed-title" id="feed-title">Recent reports.</h1>
+        <p class="feed-count">57 reports across both desks · latest ten</p>
     </div>
     
     <form class="hub-search" role="search" data-hub-search
           data-no-match="No report matches “%s%”. Try a ticker, a company name, or a date."
           data-match-one="%s% report matches “%s%”"
           data-match-many="%s% reports match “%s%”"
-          data-none="No reports match “%s%”"
-          data-stocks-one="%s% stock"
-          data-stocks-many="%s% stocks"
-          data-sources-one="%s% source"
-          data-sources-many="%s% sources">
+          data-none="No reports match “%s%”">
         <label class="search-field" for="hub-search-input">
             <span class="search-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
@@ -352,183 +263,186 @@
             <span class="search-scopes"><span class="scope-chip">All channels</span></span>
         </div>
     </form>
-    <div class="briefing-grid" data-search-results hidden></div>
-    <div class="briefing-grid" data-search-default>
+    <ul class="brief-rows" data-search-results hidden></ul>
+    <ul class="brief-rows brief-rows--feed" data-feed-list data-search-default>
         
-        <article class="brief-card" data-briefing data-kind="spotlight">
-    <a class="brief-link" href="/InformationHub/en/posts/2026-12-10-spotlight-avgo/">
-        <span class="brief-meta">
-            <span class="brief-channel">US Markets</span>
-            <span class="kind-badge kind-spotlight">Spotlight</span>
-            <time datetime="2026-12-10">Dec 10, 2026</time>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="us-markets">
+    <a href="/InformationHub/en/posts/2026-12-10-spotlight-avgo/">
+        <span class="brief-row-time"><time datetime="2026-12-10">Dec 10, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-spotlight">Spotlight</span>
+                <span class="brief-row-title">US Markets Spotlight · AVGO — the $26 billion next step mattered more than a quarter that grew 97%</span>
+            </span>
+            <span class="brief-row-summary">Broadcom reported fiscal fourth-quarter results after the close on December 9 for the period ended November 1. Revenue was $35.44 billion, up 97% from a year earlier, and AI semiconductor revenue was $22.3 billion, up 245%. Adjusted earnings per share of $3.91 beat the $3.81 consensus, and free cash flow was $13.34 billion, or 38% of revenue. The company guided the first quarter to $38.7 billion in revenue, up 100%, with $26.0 billion from AI semiconductors. The stock closed up 1.39% at $316.37 and added about 1.6% after hours. It sits 36% below its 52-week high of $495 and is down 23% over twelve months. The numbers now show that 63% of semiconductor revenue comes from AI, which is why the market watches the quarterly pace toward the $115 billion fiscal 2027 target rather than the quarter itself.</span>
         </span>
-        <span class="brief-title">US Markets Spotlight · AVGO — the $26 billion next step mattered more than a quarter that grew 97%</span>
-        <span class="brief-summary">Broadcom reported fiscal fourth-quarter results after the close on December 9 for the period ended November 1. Revenue was $35.44 billion, up 97% from a year earlier, and AI semiconductor revenue was $22.3 billion, up 245%. Adjusted earnings per share of $3.91 beat the $3.81 consensus, and free cash flow was $13.34 billion, or 38% of revenue. The company guided the first quarter to $38.7 billion in revenue, up 100%, with $26.0 billion from AI semiconductors. The stock closed up 1.39% at $316.37 and added about 1.6% after hours. It sits 36% below its 52-week high of $495 and is down 23% over twelve months. The numbers now show that 63% of semiconductor revenue comes from AI, which is why the market watches the quarterly pace toward the $115 billion fiscal 2027 target rather than the quarter itself.</span>
-        <span class="brief-foot">
-            
-            
-            <span>14 stocks</span>
-            <span>14 sources</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="daily">
-    <a class="brief-link" href="/InformationHub/en/posts/2026-12-10-us-markets-daily/">
-        <span class="brief-meta">
-            <span class="brief-channel">US Markets</span>
-            <span class="kind-badge kind-daily">Daily</span>
-            <time datetime="2026-12-10">Dec 10, 2026</time>
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="us-markets">
+    <a href="/InformationHub/en/posts/2026-12-10-us-markets-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-10">Dec 10, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-daily">Daily</span>
+                <span class="brief-row-title">US Markets Daily Report · December 10</span>
+            </span>
+            <span class="brief-row-summary">The Federal Reserve raised its policy rate by a quarter point to 4.00-4.25% on December 9 in a unanimous 12-0 vote, and its dot plot mapped two more hikes in 2027. The S&amp;P 500 fell as much as 1.4% after the decision, then clawed all of it back to close at 7,258.07 (+0.01%). The Nasdaq added 0.16% to 24,063.38 and the Dow slipped 0.01% to 50,735.17. The reversal came from chips: the PHLX semiconductor index rose 3.29% to 9,228.14, its first gain in four sessions, with 29 of 30 members higher. Micron jumped 11.11% to $739.08 as a CHIPS Act buyback restriction expired, and Nvidia rose 2.28% to $132.82 to end a five-day slide. The software that led Tuesday gave it back: Microsoft fell 3.98% to $457.89 and Tesla 4.30% to $349.02. The 10-year yield fell 6.9bp to 4.94% while the 2-year rose 2bp to 4.84%, flattening the curve. The VIX closed at 20.77, WTI at $82.01 and the dollar-won rate at 1,319.90. After the close, Broadcom reported fourth-quarter revenue of $35.44 billion (+97%) and AI semiconductor revenue of $22.3 billion (+245%), and guided the first quarter to $38.7 billion.</span>
         </span>
-        <span class="brief-title">US Markets Daily Report · December 10</span>
-        <span class="brief-summary">The Federal Reserve raised its policy rate by a quarter point to 4.00-4.25% on December 9 in a unanimous 12-0 vote, and its dot plot mapped two more hikes in 2027. The S&amp;P 500 fell as much as 1.4% after the decision, then clawed all of it back to close at 7,258.07 (+0.01%). The Nasdaq added 0.16% to 24,063.38 and the Dow slipped 0.01% to 50,735.17. The reversal came from chips: the PHLX semiconductor index rose 3.29% to 9,228.14, its first gain in four sessions, with 29 of 30 members higher. Micron jumped 11.11% to $739.08 as a CHIPS Act buyback restriction expired, and Nvidia rose 2.28% to $132.82 to end a five-day slide. The software that led Tuesday gave it back: Microsoft fell 3.98% to $457.89 and Tesla 4.30% to $349.02. The 10-year yield fell 6.9bp to 4.94% while the 2-year rose 2bp to 4.84%, flattening the curve. The VIX closed at 20.77, WTI at $82.01 and the dollar-won rate at 1,319.90. After the close, Broadcom reported fourth-quarter revenue of $35.44 billion (+97%) and AI semiconductor revenue of $22.3 billion (+245%), and guided the first quarter to $38.7 billion.</span>
-        <span class="brief-foot">
-            
-            
-            <span>24 stocks</span>
-            <span>26 sources</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="spotlight">
-    <a class="brief-link" href="/InformationHub/en/posts/2026-12-09-spotlight-cambricon/">
-        <span class="brief-meta">
-            <span class="brief-channel">China AI</span>
-            <span class="kind-badge kind-spotlight">Spotlight</span>
-            <time datetime="2026-12-09">Dec 9, 2026</time>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="china-ai">
+    <a href="/InformationHub/en/posts/2026-12-09-spotlight-cambricon/">
+        <span class="brief-row-time"><time datetime="2026-12-09">Dec 9, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">China AI</span>
+                <span class="kind-badge kind-spotlight">Spotlight</span>
+                <span class="brief-row-title">China AI Spotlight · Cambricon — revenue doubling while inventory hits CNY 11.7bn, with December 11 the first test</span>
+            </span>
+            <span class="brief-row-summary">Nine-month revenue of CNY 9.526bn (+106.76%) and net profit of CNY 3.715bn (+131.49%) keep growth at roughly double. Third-quarter revenue of CNY 3.531bn (+104.47%) and net profit of CNY 1.404bn (+147.74%) were records, and gross margin rose for a third straight quarter, from 54.33% to 56.10% and then 58.69%. The problem is the balance sheet. Inventory reached CNY 11.665bn, up 136% from CNY 4.944bn at the end of 2025, and prepayments went from CNY 745m to CNY 3.044bn, while contract liabilities are only CNY 141m. That is inventory built on forecasts, not on customer deposits. On December 9 the stock rose 3.03% with the domestic GPU complex to CNY 1,033.99, a market value of CNY 650.229bn. After the close on December 11 it joins the CSI A50, but on the same day CXMT enters the STAR 50 and mechanically cuts Cambricon&#39;s weight in that index.</span>
         </span>
-        <span class="brief-title">China AI Spotlight · Cambricon — revenue doubling while inventory hits CNY 11.7bn, with December 11 the first test</span>
-        <span class="brief-summary">Nine-month revenue of CNY 9.526bn (+106.76%) and net profit of CNY 3.715bn (+131.49%) keep growth at roughly double. Third-quarter revenue of CNY 3.531bn (+104.47%) and net profit of CNY 1.404bn (+147.74%) were records, and gross margin rose for a third straight quarter, from 54.33% to 56.10% and then 58.69%. The problem is the balance sheet. Inventory reached CNY 11.665bn, up 136% from CNY 4.944bn at the end of 2025, and prepayments went from CNY 745m to CNY 3.044bn, while contract liabilities are only CNY 141m. That is inventory built on forecasts, not on customer deposits. On December 9 the stock rose 3.03% with the domestic GPU complex to CNY 1,033.99, a market value of CNY 650.229bn. After the close on December 11 it joins the CSI A50, but on the same day CXMT enters the STAR 50 and mechanically cuts Cambricon&#39;s weight in that index.</span>
-        <span class="brief-foot">
-            
-            
-            <span>1 stock</span>
-            <span>19 sources</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="daily">
-    <a class="brief-link" href="/InformationHub/en/posts/2026-12-09-chinaai-daily/">
-        <span class="brief-meta">
-            <span class="brief-channel">China AI</span>
-            <span class="kind-badge kind-daily">Daily</span>
-            <time datetime="2026-12-09">Dec 9, 2026</time>
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="china-ai">
+    <a href="/InformationHub/en/posts/2026-12-09-chinaai-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-09">Dec 9, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">China AI</span>
+                <span class="kind-badge kind-daily">Daily</span>
+                <span class="brief-row-title">China AI Daily Report · December 9</span>
+            </span>
+            <span class="brief-row-summary">On December 9 the A-share tape was worse than the indices. The Shanghai Composite fell 0.12% to 3,635.07, the Shenzhen Component 0.94% to 10,667.45 and ChiNext 1.35% to 2,304.29, while STAR 50 was the only main index in the green at 1,381.00 (+1.09%). Advancers numbered 1,024 against 4,463 decliners, there were 53 limit-ups against 7 limit-downs, and the sentiment gauge fell from 100° to 39° (cooling). Turnover was CNY 1.4313tn, down CNY 137.4bn (8.75%). But 69 stocks rose more than 5% while 64 fell more than 5%: the decline was broad and shallow, the advance narrow and deep. That narrow advance sat in domestic compute: Hygon +5.72%, Cambricon +3.03%, CXMT +2.51%, SMIC +1.24% and Montage +0.90%, while optical modules were sold: Zhongji Innolight -2.99%, Eoptolink -4.22% (the market&#39;s largest main-fund outflow) and Shengyi -3.03%. Our eleven names finished five up, five down and one flat, averaging +0.09% on CNY 77.41bn of turnover, 5.41% of the market. Within those eleven, turnover in the two compute names rose 25.2% while turnover in the two optics names fell 11.7%; that rotation was the whole of today&#39;s money movement.</span>
         </span>
-        <span class="brief-title">China AI Daily Report · December 9</span>
-        <span class="brief-summary">On December 9 the A-share tape was worse than the indices. The Shanghai Composite fell 0.12% to 3,635.07, the Shenzhen Component 0.94% to 10,667.45 and ChiNext 1.35% to 2,304.29, while STAR 50 was the only main index in the green at 1,381.00 (+1.09%). Advancers numbered 1,024 against 4,463 decliners, there were 53 limit-ups against 7 limit-downs, and the sentiment gauge fell from 100° to 39° (cooling). Turnover was CNY 1.4313tn, down CNY 137.4bn (8.75%). But 69 stocks rose more than 5% while 64 fell more than 5%: the decline was broad and shallow, the advance narrow and deep. That narrow advance sat in domestic compute: Hygon +5.72%, Cambricon +3.03%, CXMT +2.51%, SMIC +1.24% and Montage +0.90%, while optical modules were sold: Zhongji Innolight -2.99%, Eoptolink -4.22% (the market&#39;s largest main-fund outflow) and Shengyi -3.03%. Our eleven names finished five up, five down and one flat, averaging +0.09% on CNY 77.41bn of turnover, 5.41% of the market. Within those eleven, turnover in the two compute names rose 25.2% while turnover in the two optics names fell 11.7%; that rotation was the whole of today&#39;s money movement.</span>
-        <span class="brief-foot">
-            
-            
-            <span>11 stocks</span>
-            <span>43 sources</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="spotlight">
-    <a class="brief-link" href="/InformationHub/en/posts/2026-12-09-spotlight-msft/">
-        <span class="brief-meta">
-            <span class="brief-channel">US Markets</span>
-            <span class="kind-badge kind-spotlight">Spotlight</span>
-            <time datetime="2026-12-09">Dec 9, 2026</time>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="us-markets">
+    <a href="/InformationHub/en/posts/2026-12-09-spotlight-msft/">
+        <span class="brief-row-time"><time datetime="2026-12-09">Dec 9, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-spotlight">Spotlight</span>
+                <span class="brief-row-title">US Markets Spotlight · MSFT — on the day money returned to software, Microsoft made regulation its own</span>
+            </span>
+            <span class="brief-row-summary">Microsoft rose 3.99% to $476.88 on December 8, its second straight gain and the largest single contribution to the S&amp;P 500. The move came about 15% below its November 4 record of $559.15. Three things drove it: President Brad Smith published a white paper with five legislative proposals on AI safety and called for federal law by the first half of 2027; a December 6 filing showed Moore Capital had raised its stake by 710.9%; and on December 7 the company signed a joint statement with Nvidia, OpenAI and Notion on agent data portability. The same day the European Union designated Azure a gatekeeper under the Digital Markets Act. Fiscal first-quarter revenue, for the quarter ended September 30, was $92.28 billion, up 19%, with Azure up 48% to $33.17 billion and Microsoft Cloud up 30% to $63.9 billion. Commercial remaining performance obligation rose 73% to $677 billion, and capital expenditure including finance leases rose 30% to $45.2 billion. Market value is about $3.5 trillion.</span>
         </span>
-        <span class="brief-title">US Markets Spotlight · MSFT — on the day money returned to software, Microsoft made regulation its own</span>
-        <span class="brief-summary">Microsoft rose 3.99% to $476.88 on December 8, its second straight gain and the largest single contribution to the S&amp;P 500. The move came about 15% below its November 4 record of $559.15. Three things drove it: President Brad Smith published a white paper with five legislative proposals on AI safety and called for federal law by the first half of 2027; a December 6 filing showed Moore Capital had raised its stake by 710.9%; and on December 7 the company signed a joint statement with Nvidia, OpenAI and Notion on agent data portability. The same day the European Union designated Azure a gatekeeper under the Digital Markets Act. Fiscal first-quarter revenue, for the quarter ended September 30, was $92.28 billion, up 19%, with Azure up 48% to $33.17 billion and Microsoft Cloud up 30% to $63.9 billion. Commercial remaining performance obligation rose 73% to $677 billion, and capital expenditure including finance leases rose 30% to $45.2 billion. Market value is about $3.5 trillion.</span>
-        <span class="brief-foot">
-            
-            
-            <span>16 stocks</span>
-            <span>16 sources</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="daily">
-    <a class="brief-link" href="/InformationHub/en/posts/2026-12-09-us-markets-daily/">
-        <span class="brief-meta">
-            <span class="brief-channel">US Markets</span>
-            <span class="kind-badge kind-daily">Daily</span>
-            <time datetime="2026-12-09">Dec 9, 2026</time>
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="us-markets">
+    <a href="/InformationHub/en/posts/2026-12-09-us-markets-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-09">Dec 9, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-daily">Daily</span>
+                <span class="brief-row-title">US Markets Daily Report · December 9</span>
+            </span>
+            <span class="brief-row-summary">Software turned Tuesday&#39;s session around in New York. The S&amp;P 500 rose 0.48% to 7,257.08, the Nasdaq Composite 0.84% to 24,026.10 and the Dow 0.63% to 50,738.80, breaking a three-day slide. Two stocks did the work again. Microsoft rose 3.99% to $476.88 for a second straight gain and was the index&#39;s largest single contributor, followed by CrowdStrike at 6%, Fortinet at 9.6%, IBM at 6.8% and Cisco at 5.8%. Semiconductors went the other way: the PHLX semiconductor index fell 0.65% to 8,933.82 for a fourth losing session, and Nvidia lost 0.77% to $129.86, one day before its 10-Q deadline, after falling more than 16% in four sessions. Telecom split in two. AT&amp;T fell 3% after cutting its fiber subscriber guidance, and Charter rose 11.48% and Comcast 8.55% on the same news. The 10-year yield was 4.985%, the VIX fell 6.5% to 21.74, and the dollar-won rate rose 5.80 won to 1,320.20. The Kospi rose 2.00% to 5,328.41, its first gain in three sessions.</span>
         </span>
-        <span class="brief-title">US Markets Daily Report · December 9</span>
-        <span class="brief-summary">Software turned Tuesday&#39;s session around in New York. The S&amp;P 500 rose 0.48% to 7,257.08, the Nasdaq Composite 0.84% to 24,026.10 and the Dow 0.63% to 50,738.80, breaking a three-day slide. Two stocks did the work again. Microsoft rose 3.99% to $476.88 for a second straight gain and was the index&#39;s largest single contributor, followed by CrowdStrike at 6%, Fortinet at 9.6%, IBM at 6.8% and Cisco at 5.8%. Semiconductors went the other way: the PHLX semiconductor index fell 0.65% to 8,933.82 for a fourth losing session, and Nvidia lost 0.77% to $129.86, one day before its 10-Q deadline, after falling more than 16% in four sessions. Telecom split in two. AT&amp;T fell 3% after cutting its fiber subscriber guidance, and Charter rose 11.48% and Comcast 8.55% on the same news. The 10-year yield was 4.985%, the VIX fell 6.5% to 21.74, and the dollar-won rate rose 5.80 won to 1,320.20. The Kospi rose 2.00% to 5,328.41, its first gain in three sessions.</span>
-        <span class="brief-foot">
-            
-            
-            <span>39 stocks</span>
-            <span>29 sources</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="spotlight">
-    <a class="brief-link" href="/InformationHub/en/posts/2026-12-08-spotlight-hygon/">
-        <span class="brief-meta">
-            <span class="brief-channel">China AI</span>
-            <span class="kind-badge kind-spotlight">Spotlight</span>
-            <time datetime="2026-12-08">Dec 8, 2026</time>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="china-ai">
+    <a href="/InformationHub/en/posts/2026-12-08-spotlight-hygon/">
+        <span class="brief-row-time"><time datetime="2026-12-08">Dec 8, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">China AI</span>
+                <span class="kind-badge kind-spotlight">Spotlight</span>
+                <span class="brief-row-title">China AI Spotlight · Hygon — revenue up 57%, operating cash down CNY 2.4bn, and DCU-4G answers on December 15</span>
+            </span>
+            <span class="brief-row-summary">Nine-month revenue of CNY 14.955bn (+57.58%) and net profit of CNY 2.847bn (+45.12%) look healthy, and excluding share-based payment the net profit is CNY 3.586bn (+76.90%). The problem is cash: operating cash flow for the same nine months was -CNY 2.443bn, with 16% of revenue tied up in inventory and prepayments. Inventory rose to CNY 8.921bn and prepayments to CNY 5.885bn, which the company explains as locking in upstream capacity and key materials. Third-quarter revenue was CNY 5.856bn (+45.46%) with net profit of CNY 1.048bn (+37.90%), and the quarterly gross margin recovered to 58.73%, up 3.84 points on the second quarter. On December 8 the stock rose 5.95% to CNY 204.48 (market value CNY 475.174bn) on a report that the 深算四号 (DCU-4G) GPU will launch this month. The company presents it at the 光合组织 AI Innovation Conference on December 15.</span>
         </span>
-        <span class="brief-title">China AI Spotlight · Hygon — revenue up 57%, operating cash down CNY 2.4bn, and DCU-4G answers on December 15</span>
-        <span class="brief-summary">Nine-month revenue of CNY 14.955bn (+57.58%) and net profit of CNY 2.847bn (+45.12%) look healthy, and excluding share-based payment the net profit is CNY 3.586bn (+76.90%). The problem is cash: operating cash flow for the same nine months was -CNY 2.443bn, with 16% of revenue tied up in inventory and prepayments. Inventory rose to CNY 8.921bn and prepayments to CNY 5.885bn, which the company explains as locking in upstream capacity and key materials. Third-quarter revenue was CNY 5.856bn (+45.46%) with net profit of CNY 1.048bn (+37.90%), and the quarterly gross margin recovered to 58.73%, up 3.84 points on the second quarter. On December 8 the stock rose 5.95% to CNY 204.48 (market value CNY 475.174bn) on a report that the 深算四号 (DCU-4G) GPU will launch this month. The company presents it at the 光合组织 AI Innovation Conference on December 15.</span>
-        <span class="brief-foot">
-            
-            
-            <span>1 stock</span>
-            <span>18 sources</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-        <article class="brief-card" data-briefing data-kind="daily">
-    <a class="brief-link" href="/InformationHub/en/posts/2026-12-08-chinaai-daily/">
-        <span class="brief-meta">
-            <span class="brief-channel">China AI</span>
-            <span class="kind-badge kind-daily">Daily</span>
-            <time datetime="2026-12-08">Dec 8, 2026</time>
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="china-ai">
+    <a href="/InformationHub/en/posts/2026-12-08-chinaai-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-08">Dec 8, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">China AI</span>
+                <span class="kind-badge kind-daily">Daily</span>
+                <span class="brief-row-title">China AI Daily Report · December 8</span>
+            </span>
+            <span class="brief-row-summary">Monday&#39;s selloff was reversed in one session. The Shanghai Composite rose 1.08% to 3,639.59 and reclaimed 3,600, STAR 50 added 2.85%, ChiNext 1.51%, and even the BSE 50 gained 3.75%. Advancers outnumbered decliners 5,235 to 312, there were 108 limit-ups against 4 limit-downs, and the sentiment gauge jumped from 5° (freezing) to 100° (peak). Turnover, though, fell CNY 16.6bn to CNY 1.5686tn: prices rose because sellers stepped back, not because new money arrived. Ten of our eleven names rose; only Cambricon slipped (-0.14%). Hygon gained 5.95% on a report that its new 深算四号 GPU will launch this month, Piotech rose 4.58% and Montage 4.16%, and the two optics names that fell 8% on Monday (Eoptolink +2.54%, Zhongji Innolight +1.81%) bounced. Our eleven traded CNY 77.48bn, 12.7% less than Monday.</span>
         </span>
-        <span class="brief-title">China AI Daily Report · December 8</span>
-        <span class="brief-summary">Monday&#39;s selloff was reversed in one session. The Shanghai Composite rose 1.08% to 3,639.59 and reclaimed 3,600, STAR 50 added 2.85%, ChiNext 1.51%, and even the BSE 50 gained 3.75%. Advancers outnumbered decliners 5,235 to 312, there were 108 limit-ups against 4 limit-downs, and the sentiment gauge jumped from 5° (freezing) to 100° (peak). Turnover, though, fell CNY 16.6bn to CNY 1.5686tn: prices rose because sellers stepped back, not because new money arrived. Ten of our eleven names rose; only Cambricon slipped (-0.14%). Hygon gained 5.95% on a report that its new 深算四号 GPU will launch this month, Piotech rose 4.58% and Montage 4.16%, and the two optics names that fell 8% on Monday (Eoptolink +2.54%, Zhongji Innolight +1.81%) bounced. Our eleven traded CNY 77.48bn, 12.7% less than Monday.</span>
-        <span class="brief-foot">
-            
-            
-            <span>11 stocks</span>
-            <span>42 sources</span>
-            <span class="brief-arrow" aria-hidden="true">↗</span>
-        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
     </a>
-</article>
+</li>
 
         
-    </div>
-    <p class="feed-more" data-search-default><a href="/InformationHub/en/china-ai/">China AI archive <span aria-hidden="true">↗</span></a><span class="feed-more-sep" aria-hidden="true">·</span><a href="/InformationHub/en/us-markets/">US Markets archive <span aria-hidden="true">↗</span></a></p>
+        <li class="brief-row" data-briefing data-kind="spotlight" data-channel="us-markets">
+    <a href="/InformationHub/en/posts/2026-12-08-spotlight-tsla/">
+        <span class="brief-row-time"><time datetime="2026-12-08">Dec 8, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-spotlight">Spotlight</span>
+                <span class="brief-row-title">US Markets Spotlight · TSLA — the SpaceX merger stopped at price, and what is left is a $1.46 trillion stand-alone story</span>
+            </span>
+            <span class="brief-row-summary">Tesla closed 10.36% lower at $368.12 on December 7, falling below a level it first reached in November 2021. The trigger was a joint disclosure that talks on a combination with SpaceX ended over valuation. That combination, discussed as SpaceX absorbing Tesla, would have been the largest in corporate history; at Friday&#39;s close the two were worth $1.79 trillion and $1.62 trillion. A premium of 10% to 30% on Tesla shares was discussed during negotiations, but the two special committees could not agree. What remains is the company&#39;s own numbers. Third-quarter revenue was $28.05 billion, essentially flat, deliveries fell 2% to 486,532, and operating income fell to $718 million for a 2.6% margin. Against that, automotive gross margin excluding regulatory credits improved to 18.1% for a second quarter, paid FSD subscriptions reached 1.74 million and cumulative unsupervised Robotaxi miles reached about 2 million. A $1.46 trillion market value is 14 times trailing revenue and 173 times forward earnings.</span>
+        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
+    </a>
+</li>
+
+        
+        <li class="brief-row" data-briefing data-kind="daily" data-channel="us-markets">
+    <a href="/InformationHub/en/posts/2026-12-08-us-markets-daily/">
+        <span class="brief-row-time"><time datetime="2026-12-08">Dec 8, 2026</time></span>
+        <span class="brief-row-body">
+            <span class="brief-row-titlerow">
+                <span class="brief-row-channel">US Markets</span>
+                <span class="kind-badge kind-daily">Daily</span>
+                <span class="brief-row-title">US Markets Daily Report · December 8</span>
+            </span>
+            <span class="brief-row-summary">Monday&#39;s session in New York was a second straight day of technology dragging the index down. The S&amp;P 500 fell 1.02% to 7,222.54, the Nasdaq 1.49% to 23,826.04 and the Dow 0.67% to 50,420.61, while the PHLX semiconductor index dropped 3.96% to 8,991.85, giving up 9,000. Two stocks did the damage. Nvidia fell 5.72% to $130.87 after delaying its 10-Q over material weaknesses in internal controls, with a deadline of December 9. Tesla tumbled 10.36% to $368.12 after disclosing that merger talks with SpaceX ended over valuation. Against that, the other five members of the Magnificent Seven all gained, Meta by 3.98%. Only 135 of the S&amp;P 500&#39;s 503 members rose and communication services was the only sector in the green. The 10-year yield held at 5.00% and the VIX rose 7.84% to 23.37. The dollar-won rate fell 8.30 won to 1,314.40, its lowest in two years and two months.</span>
+        </span>
+        <span class="brief-row-arrow" aria-hidden="true">↗</span>
+    </a>
+</li>
+
+        
+    </ul>
+    <p class="feed-filter-empty" data-feed-empty hidden>No report in this category yet.</p>
+    <nav class="feed-cats" data-feed-cats data-search-default aria-label="Filter by category">
+        <span class="feed-cats-label">Categories</span>
+        
+        
+        <a class="cat-chip" href="/InformationHub/en/china-ai/">China AI<em>27</em><span class="cat-chip-out" aria-hidden="true">↗</span></a>
+        
+        
+        <a class="cat-chip" href="/InformationHub/en/us-markets/">US Markets<em>30</em><span class="cat-chip-out" aria-hidden="true">↗</span></a>
+        
+        <span class="feed-cats-sep" aria-hidden="true"></span>
+        <button type="button" class="cat-chip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="cat-chip" data-filter="kind:daily" aria-pressed="false">Daily report</button>
+        <button type="button" class="cat-chip" data-filter="kind:spotlight" aria-pressed="false">Spotlight</button>
+    </nav>
     
-</section>
-
-<section class="cta-band shell">
-    <div>
-        <h2>Two markets.<br><span>One report a day, each.</span></h2>
-        <p>The China AI desk files each weekday evening; US Markets files Tuesday through Saturday, right after the close.</p>
-    </div>
-    <div class="cta-actions">
-        <a class="button button-ghost" href="/InformationHub/en/china-ai/">China AI archive <span aria-hidden="true">↗</span></a>
-        <a class="button button-ghost" href="/InformationHub/en/us-markets/">US Markets archive <span aria-hidden="true">↗</span></a>
-    </div>
 </section>
 
 
@@ -562,8 +476,7 @@
     <script src="/InformationHub/assets/visit-badge.js?v=20261120-visits" defer></script>
     <script src="/InformationHub/assets/hd2-share.js?v=20261124-themeshare2" defer></script>
     <script>window.INFO_HUB_BASE = "/InformationHub/en/";window.INFO_HUB_LANG = "en";</script>
-    <script src="/InformationHub/assets/info-search.js?v=20261120-info2" defer></script>
-    <script src="/InformationHub/assets/info-lang.js?v=20261120-info2" defer></script>
+    <script src="/InformationHub/assets/info-search.js?v=20261120-info2" defer></script><script src="/InformationHub/assets/info-feed.js?v=20261210-feed" defer></script><script src="/InformationHub/assets/info-lang.js?v=20261120-info2" defer></script>
     <script src="/InformationHub/assets/info-nav.js?v=20261121-nav15" defer></script>
     <script src="https://hyangdan2.github.io/nav-catalog.js?v=20261128" defer></script>
 </body>
