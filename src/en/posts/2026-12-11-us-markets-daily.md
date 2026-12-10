@@ -219,7 +219,7 @@ On the surface the trigger was inflation. November CPI fell <strong>0.1% on the 
 
 What actually took 3% off the index was not rates but <strong>the funding behind AI infrastructure</strong>. Nscale, a cloud operator backed by Nvidia, halted construction on a West Virginia data center campus for Anthropic while it secures full financing. The project sits at the center of a $45 billion contract with Anthropic. "The Nscale news is bad for people who are basing their investment thesis on a continued AI buildout," said Steve Sosnick of Interactive Brokers. "The fact that the company basically acknowledges that they can't get financing tells you that the concerns about the weakest credits seem to be manifested." A report that Texas developer Rowan Digital paused a project over a grid-connection audit added to it.
 
-The losses were largest where they connect directly to the buildout. <strong>Caterpillar, which supplies natural gas power equipment for the campus, fell 7.77% to $530.20</strong> and turned negative for the year. <strong>CoreWeave fell about 6%, Nebius about 10% and Iren</strong> joined them. Industrials, materials and optical networking fell together: <strong>Corning 6.46%, Applied Materials 6.11% and Ciena 10.99%</strong>, the last on a weaker-than-expected adjusted profit after the close.
+The losses were largest where they connect directly to the buildout. <strong>Caterpillar, which supplies natural gas power equipment for the campus, fell 7.77% to $530.20</strong> and turned negative for the year. <strong>CoreWeave fell about 6%, Nebius about 10% and Iren</strong> joined them. Industrials, materials and optical networking fell together: <strong>Corning 6.88%, Applied Materials 8.92% and Ciena 10.99%</strong>, the last on a weaker-than-expected adjusted profit after the close.
 
 Chips fell harder than the index. <strong>The PHLX semiconductor index dropped 4.69%, or 433.24 points, to 8,794.95</strong>, giving back all of Wednesday's 3.29% gain and more. It traded as high as 9,344 early and as low as 8,784 near the close. <strong>Intel fell 7.42% to $53.28</strong> and <strong>AMD 6.94% to $407.45</strong>. Nvidia touched $125.08 intraday, within 0.9% of its 52-week low of $124.50, and closed at <strong>$125.57, down 5.46%</strong>.
 
@@ -273,7 +273,7 @@ Put simply, the market did not set its direction on the inflation number. Inflat
 
 ### MU · Micron
 
-<strong>$709.77 (-3.97%)</strong>. The stock ran to $776.73 before sliding to about $705 by the close, giving back part of Wednesday's 11.11% jump on the expiry of a buyback restriction. Micron reports fiscal first-quarter results on December 17 with its $61.5 billion quarterly revenue guidance, give or take 3% and capital allocation plan. Sandisk fell 5.25% and memory names were broadly lower, but Micron's decline was smaller than the index's.
+<strong>$709.77 (-3.97%)</strong>. The stock ran to $776.73 before sliding to about $705 by the close, giving back part of Wednesday's 11.11% jump on the expiry of a buyback restriction. Micron reports fiscal first-quarter results on December 17 with its $61.5 billion quarterly revenue guidance, give or take 3% and capital allocation plan. Sandisk fell 8.55% and memory names were broadly lower, but Micron's decline was smaller than the index's.
 
 ### TSM · TSMC
 
@@ -281,7 +281,7 @@ Put simply, the market did not set its direction on the inflation number. Inflat
 
 ### Session movers — Caterpillar and the neoclouds broke first
 
-The epicenter was the companies that build data centers. <strong>Caterpillar fell 7.77%, Ciena 10.99%, Corning 6.46%, Applied Materials 6.11%, CoreWeave and Nebius about 6% and 10%, and Intel 7.42%</strong>. Adobe dropped more than 6% after guiding fiscal 2027 revenue to $27.9 billion to $28.1 billion, below the $29.02 billion consensus. Coinbase fell 6.97% with bitcoin.
+The epicenter was the companies that build data centers. <strong>Caterpillar fell 7.77%, Ciena 10.99%, Corning 6.88%, Applied Materials 8.92%, CoreWeave and Nebius about 6% and 10%, and Intel 7.42%</strong>. Adobe dropped more than 6% after guiding fiscal 2027 revenue to $27.9 billion to $28.1 billion, below the $29.02 billion consensus. Coinbase fell 6.33% with bitcoin.
 
 Banks took the inflation and rate hit directly. The Invesco KBW Bank ETF fell 3% and sits more than 20% below its recent high. UnitedHealth fell 3.80% to $346.02, while Walt Disney lost 0.57% to $132.41 and moved with the tape. Humana rose about 2% after guiding fiscal 2027 adjusted earnings to at least $20 a share.
 
