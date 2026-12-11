@@ -20,23 +20,23 @@ spotlight:
       caption: "Source: company first-quarter and third-quarter 2026 reports. Revenue stepped up from CNY 19.496bn in the first quarter (+192.12% YoY) to CNY 22.282bn in the second (the half-year total less the first quarter) and CNY 27.769bn in the third (+171.83% YoY). The company attributes the third-quarter acceleration to 800G shipments holding and 1.6T revenue speeding up. Unlike semiconductor equipment, optical modules are recognised on shipment, so the quarterly figure is the quarter's actual volume. Nine-month revenue of CNY 69.547bn is 1.82 times 2025's full-year CNY 38.240bn."
       rows:
         - { label: "1Q", value: 194.96, digits: 2, note: "+192.12% YoY" }
-        - { label: "2Q", value: 222.82, digits: 2, note: "derived · +14.3% QoQ" }
-        - { label: "3Q", value: 277.69, digits: 2, note: "+171.83% YoY · +24.6% QoQ · a record", subject: true }
+        - { label: "2Q", value: 222.82, digits: 2, note: "derived" }
+        - { label: "3Q", value: 277.69, digits: 2, note: "a record · +24.6% QoQ", subject: true }
     - title: "Quarterly net profit, 2026"
       unit: "CNY 100m"
       caption: "Source: company first-quarter and third-quarter 2026 reports. First quarter CNY 5.735bn (+262.28% YoY), second quarter CNY 7.916bn (nine-month CNY 22.238bn less the first and third quarters) and third quarter CNY 8.587bn (+173.74%). Profit grew faster than revenue because the mix shifted to higher-end products and to in-house silicon photonics, lifting the gross margin. Third-quarter adjusted profit of CNY 9.018bn exceeded headline profit of CNY 8.587bn, which is unusual for this company."
       rows:
         - { label: "1Q", value: 57.35, digits: 2, note: "+262.28% YoY" }
-        - { label: "2Q", value: 79.16, digits: 2, note: "derived · +38.0% QoQ" }
-        - { label: "3Q", value: 85.87, digits: 2, note: "+173.74% YoY · +8.5% QoQ", subject: true }
+        - { label: "2Q", value: 79.16, digits: 2, note: "derived" }
+        - { label: "3Q", value: 85.87, digits: 2, note: "+8.5% QoQ · a record", subject: true }
     - title: "Net profit against operating cash flow"
       unit: "CNY 100m"
       caption: "Source: company 2025 annual report and 2026 third-quarter report. In 2025, operating cash flow of CNY 10.896bn fully covered net profit of CNY 10.797bn (101%). In the first nine months of 2026, net profit more than doubled to CNY 22.238bn while operating cash flow reached only CNY 8.008bn (+46.81%), a 36% conversion. Over the same period total assets rose from CNY 45.289bn at end-2025 to CNY 129.755bn and equity from CNY 29.765bn to CNY 94.363bn. Where the profit sits — receivables, inventory or prepayments — is the next thing to check."
       rows:
-        - { label: "2025 net profit", value: 107.97, digits: 2, note: "full year · +108.78% YoY" }
-        - { label: "2025 operating cash", value: 108.96, digits: 2, note: "101% of net profit · +244.31% YoY" }
-        - { label: "2026 9M net profit", value: 222.38, digits: 2, note: "+211.81% · 2.06x the whole of 2025" }
-        - { label: "2026 9M operating cash", value: 80.08, digits: 2, note: "36% of net profit · +46.81%", subject: true }
+        - { label: "2025 net profit", value: 107.97, digits: 2, note: "full year 2025" }
+        - { label: "2025 operating cash", value: 108.96, digits: 2, note: "101% of net profit" }
+        - { label: "2026 9M net profit", value: 222.38, digits: 2, note: "2.06x the whole of 2025" }
+        - { label: "2026 9M operating cash", value: 80.08, digits: 2, note: "36% of net profit", subject: true }
 watchItems:
   - tag: "Orders"
     tone: "next"
