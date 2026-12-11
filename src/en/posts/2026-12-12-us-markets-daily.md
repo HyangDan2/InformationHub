@@ -269,7 +269,7 @@ In short, the market did not answer whether the AI build-out continues. It split
 
 ### MU · Micron
 
-<strong>$756.75 (+6.62%)</strong>. It traded between $719.56 and $764.42 on volume of 42.4 million shares against a 20-day average of 37.7 million. The gain came not from a new filing but from the chip rebound plus positioning ahead of December 17 results. The material is already public. On December 9 the buyback restriction tied to CHIPS Act support lapsed, reviving a $35.16 billion repurchase authorization, and the stock rose 11.11% that day. Bernstein cut its rating this week and several firms lowered their expectations, while Goldman Sachs went the other way, upgrading to buy from neutral. The market treated the cuts as already priced. This name is covered separately in this issue's spotlight.
+<strong>$756.75 (+6.62%)</strong>. It traded between $719.56 and $764.42 on volume of 42.4 million shares against a 20-day average of 37.7 million. The gain came not from a new filing but from the chip rebound plus positioning ahead of December 17 results. The material is already public. On December 9 the buyback restriction tied to CHIPS Act support lapsed, reviving a $35.16 billion repurchase authorization, and the stock rose 11.11% that day. Bernstein and several other firms lowered their outlooks this week on concern that DRAM pricing is peaking. The stock rose anyway, which says the market treated those cuts as already priced. This name is covered separately in this issue's spotlight.
 
 ### TSM · TSMC
 
