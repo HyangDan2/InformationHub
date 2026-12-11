@@ -64,7 +64,7 @@ watchItems:
   - tag: "Price"
     tone: "down"
     title: "Expectations came down while the stock went up — the open question is capacity after 2027"
-    detail: "Bernstein cut its rating this week, arguing the competitive advantage is already in the price, and several firms lowered their outlooks. Goldman Sachs went the other way, upgrading to buy from neutral, and RBC Capital's Srini Pajjuri said the DRAM upcycle is in its 15th quarter and could run four to five more, against a typical eight to nine. Friday's 6.62% gain suggests the market treated the cuts as priced. When and how much new supply arrives from 2027 decides how this argument ends."
+    detail: "Bernstein and several other firms lowered their outlooks this week on concern that DRAM pricing is peaking. RBC Capital's Srini Pajjuri said the DRAM upcycle is in its 15th quarter and could run four to five more, against a typical eight to nine. Friday's 6.62% gain suggests the market treated the cuts as priced. When and how much new supply arrives from 2027 decides how this argument ends."
     when: "2027 capacity plans · quarterly guidance"
   - tag: "HBM"
     tone: "flat"
@@ -142,7 +142,7 @@ Friday's session opened at $727.78, traded down to $719.56 and up to $764.42, an
 
 The catalysts had already landed. On December 9 the buyback restriction tied to CHIPS Act support lapsed, restoring the board's <strong>$35.16 billion</strong> authorization, and the stock rose 11.11% that day. On the evening of December 10 the company said it had shipped the industry's first qualified samples of automotive-grade LPDDR6 DRAM, which offers about 80% more bandwidth than an equivalent LPDDR5X configuration.
 
-Analysts moved the other way over the same stretch. Bernstein cut its rating on December 7, arguing DRAM's competitive advantage is already in the price, and several firms lowered their outlooks this week. Goldman Sachs upgraded to buy from neutral, and RBC Capital's Srini Pajjuri said the DRAM upcycle is in its 15th quarter and could continue for four to five more, against a typical eight to nine. Friday's 6.62% gain despite the cuts suggests the market treated them as already priced.
+Analysts moved the other way over the same stretch. Bernstein argued on December 7 that DRAM's competitive advantage is already in the price and lowered its outlook, and several firms cut expectations this week on concern that DRAM pricing is peaking. RBC Capital's Srini Pajjuri said the DRAM upcycle is in its 15th quarter and could continue for four to five more, against a typical eight to nine. Friday's 6.62% gain despite the cuts suggests the market treated them as already priced.
 
 The argument reduces to three things. First, the quality of the earnings: the two data center units were 63% of fourth-quarter revenue, and the price-sensitive Mobile and Client share fell from 33% to 24%. If that mix holds, a drop in consumer demand no longer hits revenue the way it did in past cycles. Second, the thickness of the contracts: 26 strategic agreements, mostly five years, about $32 billion in deposits and commitments, and roughly 75% of 2027 supply pre-sold. If those agreements lock both volume and price bands, the floor under earnings is different even when spot prices wobble. Third, capacity after 2027: new supply pushes prices down first, and that moment marks the peak in earnings. Whether December 17 addresses those three in plain language sets the direction for the next two quarters.
 
