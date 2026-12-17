@@ -41,7 +41,7 @@ spotlight:
         - { label: "Q1 FY26", sub: "2025년 12월 마감", value: 48.2, note: "" }
         - { label: "Q2 FY26", sub: "2026년 3월 마감", value: 49.3, note: "+1.1%p" }
         - { label: "Q3 FY26", sub: "2026년 6월 마감", value: 50.1, note: "+0.8%p" }
-        - { label: "Q4 FY26", sub: "2026년 9월 마감", value: 47.9, note: "-2.2%p · 환급 1%p 포함", subject: true }
+        - { label: "Q4 FY26", sub: "2026년 9월 마감", value: 47.9, note: "-2.2%p", subject: true }
         - { label: "Q1 FY27 가이드", sub: "2026년 12월 마감", value: 45.5, note: "범위 45~46" }
     - title: "9월 분기 부문별 매출"
       unit: "십억 달러"

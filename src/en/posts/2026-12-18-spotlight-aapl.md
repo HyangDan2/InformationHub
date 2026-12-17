@@ -41,7 +41,7 @@ spotlight:
         - { label: "Q1 FY26", sub: "Ended Dec 2025", value: 48.2, note: "" }
         - { label: "Q2 FY26", sub: "Ended Mar 2026", value: 49.3, note: "+1.1pt" }
         - { label: "Q3 FY26", sub: "Ended Jun 2026", value: 50.1, note: "+0.8pt" }
-        - { label: "Q4 FY26", sub: "Ended Sep 2026", value: 47.9, note: "-2.2pt · incl. 1pt refunds", subject: true }
+        - { label: "Q4 FY26", sub: "Ended Sep 2026", value: 47.9, note: "-2.2pt", subject: true }
         - { label: "Q1 FY27 guide", sub: "Ends Dec 2026", value: 45.5, note: "Range 45-46" }
     - title: "September-quarter revenue by line"
       unit: "Billions of dollars"
