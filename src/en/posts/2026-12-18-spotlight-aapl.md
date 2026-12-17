@@ -54,7 +54,7 @@ spotlight:
         - { label: "iPad", sub: "5.4%", value: 6.23, note: "-10% YoY" }
     - title: "December share price path"
       unit: "Dollars"
-      caption: "The stock fell 6.4% from $351.19 on December 1 to $328.73 on December 17, with drops of 3.08% on December 10, 1.77% on December 14 and 1.50% on December 15 before a 0.66% gain ended a four-day slide. It is 8.9% below the 52-week high of $360.83 set on November 13 and sits between its 50-day average of $345.55 and 200-day average of $310.26."
+      caption: "The stock fell 6.4% from $351.19 on December 1 to $328.73 on December 17, with drops of 3.08% on December 10, 1.77% on December 14 and 1.50% on December 15 before a 0.66% gain ended a six-day slide. It is 8.9% below the 52-week high of $360.83 set on November 13 and sits between its 50-day average of $345.55 and 200-day average of $310.26."
       rows:
         - { label: "Dec 1", sub: "", value: 351.19, note: "-0.8%" }
         - { label: "Dec 2", sub: "", value: 350.95, note: "-0.1%" }
@@ -151,7 +151,7 @@ December 17 was a session led by semiconductors. The PHLX semiconductor index ro
 
 The reason the two sides of memory moved in opposite directions is straightforward. <strong>What the market bought on the day were the companies that sell memory and accelerators; Apple buys those parts and puts them in its products.</strong> Higher memory prices lift Micron's gross margin toward 86.7%, and lift Apple's costs by the same logic. Apple itself guided the December quarter to a 45-46% gross margin, below the 47.9% of the September quarter, a quarter that also carried about one point of one-time tariff refunds.
 
-The share price has been weak all month. It fell 6.4% from $351.19 on December 1 to $328.73 on December 17, with drops of 3.08% on December 10, 1.77% on December 14 and 1.50% on December 15 before the 0.66% gain ended a four-day slide. It is 8.9% below the 52-week high of $360.83 set on November 13, below its 50-day average of $345.55 and above its 200-day average of $310.26, with an RSI of 35.20.
+The share price has been weak all month. It fell 6.4% from $351.19 on December 1 to $328.73 on December 17, with drops of 3.08% on December 10, 1.77% on December 14 and 1.50% on December 15 before the 0.66% gain ended a six-day slide. It is 8.9% below the 52-week high of $360.83 set on November 13, below its 50-day average of $345.55 and above its 200-day average of $310.26, with an RSI of 35.20.
 
 The year as a whole still looks fine. The stock is up 19.71% over 52 weeks, the best return among the Magnificent Seven in 2026. Market value is $4.78 trillion, or 9.97 times trailing revenue and 36.61 times trailing earnings (34.88 times forward). The 44 analysts covering it average a Buy rating and a $350.33 target, 6.6% above the current price.
 

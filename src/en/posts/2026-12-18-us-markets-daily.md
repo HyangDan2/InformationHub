@@ -50,7 +50,7 @@ watchlistStatus:
     tone: "up"
     pct: 11.75
     close: 137.77
-    note: "+11.75% after the hearing · 16.5% above the 52-week low of three days ago"
+    note: "+11.75% after the hearing · 16.5% above the December 16 52-week low"
   - code: "MSFT"
     status: "Higher"
     tone: "up"
@@ -62,19 +62,19 @@ watchlistStatus:
     tone: "up"
     pct: 0.66
     close: 328.73
-    note: "+0.66% while chips rose 8.65% · ended a four-day slide"
+    note: "+0.66% while chips rose 8.65% · ended a six-day slide"
   - code: "GOOGL"
     status: "Higher"
     tone: "up"
     pct: 5.23
     close: 279.92
-    note: "Back above $280 · highest close since December 3"
+    note: "Back above $280 · highest close since December 9"
   - code: "META"
     status: "Higher"
     tone: "up"
     pct: 3.82
     close: 703.80
-    note: "Reclaimed $700 · third straight gain"
+    note: "Reclaimed $700 · second straight gain"
   - code: "AMZN"
     status: "Higher"
     tone: "up"
@@ -86,7 +86,7 @@ watchlistStatus:
     tone: "up"
     pct: 3.43
     close: 376.03
-    note: "Second straight gain · traded in the $380s intraday"
+    note: "Traded in the $380s intraday · highest close since December 7"
   - code: "AVGO"
     status: "Surge"
     tone: "up"
@@ -98,7 +98,7 @@ watchlistStatus:
     tone: "up"
     pct: 11.60
     close: 507.18
-    note: "Second straight double-digit day · through $500"
+    note: "9.30% then 11.60% · through $500"
   - code: "MU"
     status: "Surge"
     tone: "up"
@@ -110,7 +110,7 @@ watchlistStatus:
     tone: "up"
     pct: 7.10
     close: 357.07
-    note: "$22.6bn Texas plan confirmed · first gain in three sessions"
+    note: "$22.6bn Texas plan confirmed · second straight gain"
 watchItems:
   - tag: "Earnings"
     tone: "next"
@@ -217,7 +217,7 @@ Wall Street had its direction from the opening bell on December 17. <strong>The 
 
 The advance was broad but top-heavy. <strong>All 11 S&P 500 sectors closed higher.</strong> Information technology led with 5.68%, followed by communication services at 4.31%, energy 2.57%, consumer discretionary 2.45%, industrials 2.16%, financials 2.05%, utilities 1.80%, materials 1.36%, real estate 1.12%, health care 0.71% and consumer staples 0.34%. Of 503 index members, 415 rose. Yet the equal-weight S&P 500 gained just 1.71% against the index's 3.19%, and only 35.2% of members sit above their 50-day average. Information technology, more than 20% below its October high before this week, delivered most of the index's move.
 
-<strong>The PHLX semiconductor index jumped 8.65%, or 810.10 points, to 10,180.03</strong> after opening at 9,756.19 and trading as high as 10,197.12. That is one of its largest single-day gains in months. <strong>Nvidia rose 11.75%, or $14.49, to $137.77</strong> for its biggest gain since November 23, and is now 16.5% above the $118.25 intraday 52-week low it set on December 15. <strong>AMD gained 11.60%, or $52.73, to $507.18</strong> for a second straight double-digit day, taking it through $500. <strong>Broadcom rose 7.87%</strong> to $389.05, <strong>Micron 7.24%</strong> to $859.81 and <strong>TSMC 7.10%</strong> to $357.07. Monolithic Power Systems added 11.38%, Seagate 11.14%, and SanDisk and Western Digital gained about 11% each. Wolfspeed closed 36.69% higher at $29.58, the biggest gain in the US market.
+<strong>The PHLX semiconductor index jumped 8.65%, or 810.10 points, to 10,180.03</strong> after opening at 9,756.19 and trading as high as 10,197.12. That is one of its largest single-day gains in months. <strong>Nvidia rose 11.75%, or $14.49, to $137.77</strong> for its biggest gain since November 23, and is now 16.5% above the $118.25 intraday 52-week low it set on December 16. <strong>AMD gained 11.60%, or $52.73, to $507.18</strong> after a 9.30% gain the day before, its second straight surge taking it through $500. <strong>Broadcom rose 7.87%</strong> to $389.05, <strong>Micron 7.24%</strong> to $859.81 and <strong>TSMC 7.10%</strong> to $357.07. Monolithic Power Systems added 11.38%, Seagate 11.14%, and SanDisk and Western Digital gained about 11% each. Wolfspeed closed 36.69% higher at $29.58, the biggest gain in the US market.
 
 Three things drove it. First, <strong>Commerce Secretary Howard Lutnick's Senate testimony read better for the market than feared.</strong> He blamed the White House trade team for export-control failures and demanded more accountability from chipmakers, but he did not announce a new measure cutting Nvidia's China sales. Nvidia's gain widened from about 8% to 11% while he was speaking. Second, <strong>Anthropic is in talks to raise about $17 billion to buy Nvidia chips</strong>, according to Bloomberg and Reuters. Blackstone, Apollo and Goldman Sachs are involved in what would be the first deal from the $500 billion financing platform Nvidia announced in August. Anthropic stock rose 4% for a fifth straight gain. Third, <strong>Micron and Wolfspeed announced a $600 million 300mm silicon carbide advanced packaging collaboration</strong>. Micron will lease cleanroom space at Wolfspeed's Mohawk Valley, New York, site from 2028 to build US memory advanced packaging capacity.
 
@@ -239,7 +239,7 @@ Put together, the second day of the rebound came from flows into semiconductors 
 
 ### NVDA · Nvidia
 
-<strong>$137.77 (+11.75%)</strong>. It opened at $130.41, traded as high as $138.46 and as low as $130.35, closing $14.49 higher on volume of 378.3 million shares against 313.0 million the day before. That is its biggest one-day gain since November 23 (+31.48%) and leaves it 16.5% above the $118.25 intraday 52-week low set on December 15. It remains far below its 50-day average of $175.92 and 200-day average of $199.14, with an RSI of 43.84. Market value is $3.32 trillion and the trailing price-to-earnings ratio is 14.80. The catalysts were Lutnick's testimony and the report that Anthropic is arranging $17 billion to buy its chips. What remains is the expected indictment of Alice Huang and Kang Wei, talk of an investigation into CEO Jensen Huang, and the January 10 tariff truce expiry. Next results are due in February 2027.
+<strong>$137.77 (+11.75%)</strong>. It opened at $130.41, traded as high as $138.46 and as low as $130.35, closing $14.49 higher on volume of 378.3 million shares against 313.0 million the day before. That is its biggest one-day gain since November 23 (+31.48%) and leaves it 16.5% above the $118.25 intraday 52-week low set on December 16. It remains far below its 50-day average of $175.92 and 200-day average of $199.14, with an RSI of 43.84. Market value is $3.32 trillion and the trailing price-to-earnings ratio is 14.80. The catalysts were Lutnick's testimony and the report that Anthropic is arranging $17 billion to buy its chips. What remains is the expected indictment of Alice Huang and Kang Wei, talk of an investigation into CEO Jensen Huang, and the January 10 tariff truce expiry. Next results are due in February 2027.
 
 ### MSFT · Microsoft
 
@@ -247,7 +247,7 @@ Put together, the second day of the rebound came from flows into semiconductors 
 
 ### AAPL · Apple
 
-<strong>$328.73 (+0.66%)</strong>. It opened at $326.05, traded up to $329.90 and down to $324.96, finishing $2.16 higher. Volume was 61.5 million shares against 55.2 million the day before. On a day the index rose 3% and the semiconductor index 8.65%, Apple managed 0.66% and only just ended a four-session slide. It is 8.9% below its 52-week high of $360.83 and below its 50-day average of $345.55. The $8.5 billion memory supply agreement with Micron announced on December 16 assumes production beginning in 2028 and does not touch this year's costs. Market value is $4.78 trillion and the trailing price-to-earnings ratio is 36.61. The next checks are fiscal first-quarter (December quarter) results on January 28 and whether the 45-46% gross margin guide holds. This name is covered separately in this issue's spotlight.
+<strong>$328.73 (+0.66%)</strong>. It opened at $326.05, traded up to $329.90 and down to $324.96, finishing $2.16 higher. Volume was 61.5 million shares against 55.2 million the day before. On a day the index rose 3% and the semiconductor index 8.65%, Apple managed 0.66% and only just ended a six-session slide. It is 8.9% below its 52-week high of $360.83 and below its 50-day average of $345.55. The $8.5 billion memory supply agreement with Micron announced on December 16 assumes production beginning in 2028 and does not touch this year's costs. Market value is $4.78 trillion and the trailing price-to-earnings ratio is 36.61. The next checks are fiscal first-quarter (December quarter) results on January 28 and whether the 45-46% gross margin guide holds. This name is covered separately in this issue's spotlight.
 
 ### GOOGL · Alphabet
 
@@ -263,15 +263,15 @@ Put together, the second day of the rebound came from flows into semiconductors 
 
 ### TSLA · Tesla
 
-<strong>$376.03 (+3.43%)</strong>. It opened at $373.05, traded up to $381.13 and down to $371.08 before closing $12.47 higher at $376.03. Volume was 25.3 million shares against 27.3 million. A second straight gain left it at its highest close since December 10. Fourth-quarter deliveries and the robotaxi schedule are the next checks.
+<strong>$376.03 (+3.43%)</strong>. It opened at $373.05, traded up to $381.13 and down to $371.08 before closing $12.47 higher at $376.03. Volume was 25.3 million shares against 27.3 million. It rose from $347.87 on December 10 to $376.03, its highest close since December 7 ($368.12). Fourth-quarter deliveries and the robotaxi schedule are the next checks.
 
 ### AVGO · Broadcom
 
-<strong>$389.05 (+7.87%)</strong>. It opened at $369.91, traded up to $389.64 and down to $368.00 before closing $28.37 higher at $389.05. Volume was 40.9 million shares against 37.8 million. Reuters reported that SpaceX is working with Broadcom on an in-house AI chip that could be produced as early as mid-2028, and Elon Musk responded "Not true." Anthropic's October allocation of $63 billion for Broadcom AI chips and networking gear also stayed in the background. Fiscal first-quarter results and AI semiconductor revenue are the next checks.
+<strong>$389.05 (+7.87%)</strong>. It opened at $369.91, traded up to $389.64 and down to $368.00 before closing $28.37 higher at $389.05. Volume was 40.9 million shares against 37.8 million. Reuters reported that SpaceX is working with Broadcom on an in-house AI chip that could be produced as early as mid-2028, and Elon Musk responded "Not true." Anthropic's October financing for Broadcom AI chips and networking gear stayed in the background: Bank of America, Blackstone, Citigroup and Morgan Stanley agreed to provide $63 billion for those purchases. Fiscal first-quarter results and AI semiconductor revenue are the next checks.
 
 ### AMD · Advanced Micro Devices
 
-<strong>$507.18 (+11.60%)</strong>. It opened at $473.09, traded up to $509.38 and down to $471.92 before closing $52.73 higher at $507.18. Volume was 30.7 million shares, about flat with the prior day. A second straight double-digit gain took it from $454.45 on December 16 through $500. The outlook for more than 80% revenue growth in 2027 and fourth-quarter revenue guidance of about $17 billion, plus or minus 3%, covered in the December 16 spotlight, is unchanged. The next check is results on February 2, 2027.
+<strong>$507.18 (+11.60%)</strong>. It opened at $473.09, traded up to $509.38 and down to $471.92 before closing $52.73 higher at $507.18. Volume was 30.7 million shares, about flat with the prior day. After a 9.30% gain the day before, a second straight surge took it from $454.45 on December 16 through $500 to $507.18. The outlook for more than 80% revenue growth in 2027 and fourth-quarter revenue guidance of about $17 billion, plus or minus 3%, covered in the December 16 spotlight, is unchanged. The next check is results on February 2, 2027.
 
 ### MU · Micron
 
