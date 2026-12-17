@@ -19,18 +19,18 @@ spotlight:
       unit: "CNY 100m"
       caption: "Source: company 2025 annual report and first- and third-quarter 2026 reports. Revenue was CNY 7.818bn in the fourth quarter of 2025, CNY 8.141bn in the first quarter of 2026 (+45.09% YoY), CNY 10.885bn in the second (first-half CNY 19.026bn less the first quarter) and CNY 14.182bn in the third (+78.76% YoY, +30.30% QoQ). Revenue grew 1.8 times in four quarters, and much of that came from price rather than volume, since first-half laminate sales area rose 14.24%."
       rows:
-        - { label: "4Q25", value: 78.18, digits: 2, note: "2025 revenue CNY 28.431bn" }
+        - { label: "4Q25", value: 78.18, digits: 2, note: "2025 CNY 28.4bn" }
         - { label: "1Q26", value: 81.41, digits: 2, note: "+45.09% YoY" }
         - { label: "2Q26", value: 108.85, digits: 2, note: "derived" }
-        - { label: "3Q26", value: 141.82, digits: 2, note: "a record · +30.30% QoQ", subject: true }
+        - { label: "3Q26", value: 141.82, digits: 2, note: "+30.30% QoQ", subject: true }
     - title: "Quarterly attributable net profit"
       unit: "CNY 100m"
       caption: "Source: company 2025 annual report and first- and third-quarter 2026 reports. The fourth quarter of 2025 came in at CNY 0.891bn, below the CNY 1.017bn of the third quarter, then first-quarter 2026 was CNY 1.158bn (+105.47% YoY), the second CNY 2.129bn (first-half CNY 3.287bn less the first quarter) and the third CNY 3.440bn (+238.40% YoY). Profit that had already rolled over once in late 2025 grew almost fourfold in 2026 because there was a stretch in which price increases ran ahead of raw material costs. When that stretch ends is the question for the next quarter."
       rows:
-        - { label: "4Q25", value: 8.91, digits: 2, note: "below 3Q25's CNY 1.017bn" }
+        - { label: "4Q25", value: 8.91, digits: 2, note: "below 3Q25" }
         - { label: "1Q26", value: 11.58, digits: 2, note: "+105.47% YoY" }
         - { label: "2Q26", value: 21.29, digits: 2, note: "derived" }
-        - { label: "3Q26", value: 34.40, digits: 2, note: "+61.61% QoQ · adjusted CNY 3.472bn", subject: true }
+        - { label: "3Q26", value: 34.40, digits: 2, note: "+61.61% QoQ", subject: true }
     - title: "Quarterly gross margin"
       unit: "%"
       caption: "Source: calculated from the company's first- and third-quarter 2026 reports. The third-quarter 41.63% is the company's own figure, up 9.00 points on the previous quarter and the highest single quarter since listing. The 32.63% for the second quarter is derived from that increment, and the 28.10% for the first quarter is the residual obtained from the nine-month gross margin of 35.36% and the second- and third-quarter figures. The last two are derived rather than disclosed single-quarter numbers, so only their direction should be relied on. Because electronic glass cloth prices were rising over the period, the margin gain came from selling prices, not from falling costs."
@@ -43,8 +43,8 @@ spotlight:
       caption: "Source: company 2025 annual report and third-quarter 2026 report. The first-nine-month 2025 operating cash flow of CNY 3.176bn is derived from the CNY 6.066bn of 2026 and the +90.99% growth rate; the 2025 full year was CNY 5.274bn and the first nine months of 2026 CNY 6.066bn. In 2025 operating cash was 1.58 times net profit of CNY 3.334bn; in the first nine months of 2026 it was 0.90 times. That means receivables and inventories grew along with revenue, and the company itself cited higher receivables, inventories and fixed assets as the reason total assets rose. It reads as working capital following a growth spurt rather than a deterioration in earnings quality."
       rows:
         - { label: "9M25", value: 31.76, digits: 2, note: "derived" }
-        - { label: "2025 full year", value: 52.74, digits: 2, note: "1.58x net profit" }
-        - { label: "9M26", value: 60.66, digits: 2, note: "+90.99% · 0.90x net profit", subject: true }
+        - { label: "2025 full year", value: 52.74, digits: 2, note: "1.58x profit" }
+        - { label: "9M26", value: 60.66, digits: 2, note: "+90.99%", subject: true }
 watchItems:
   - tag: "Costs"
     tone: "down"
