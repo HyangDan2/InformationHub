@@ -27,7 +27,7 @@ spotlight:
       unit: "CNY 100m"
       caption: "Source: company 2025 annual report and third-quarter 2026 report. Non-recurring-adjusted profit was CNY 0.427bn in the fourth quarter of 2025, CNY 1.410bn in the first quarter of 2026 (first-half CNY 4.883bn less the second quarter), CNY 3.473bn in the second (derived from the third-quarter figure and +31.04% QoQ) and CNY 4.551bn in the third (+814.39% YoY). The first nine months totalled CNY 9.434bn (+805.26%). Reported profit of CNY 4.209bn was smaller than adjusted profit because non-recurring items were a negative CNY 342m in the third quarter."
       rows:
-        - { label: "4Q25", value: 4.27, digits: 2, note: "2025 CNY 1.469bn" }
+        - { label: "4Q25", value: 4.27, digits: 2, note: "2025 CNY 1.47bn" }
         - { label: "1Q26", value: 14.10, digits: 2, note: "derived" }
         - { label: "2Q26", value: 34.73, digits: 2, note: "+146.3% QoQ" }
         - { label: "3Q26", value: 45.51, digits: 2, note: "+31.04% QoQ", subject: true }
