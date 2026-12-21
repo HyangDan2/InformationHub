@@ -4,7 +4,7 @@ date: 2026-12-11T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Wall Street sold off hard on December 10 as sticky inflation and a first real crack in AI infrastructure financing landed together. The S&P 500 fell 2.91% to 7,046.57, the Nasdaq Composite 3.03% to 23,334.34 and the Dow 1,586.58 points, or 3.13%, to 49,148.59. The PHLX semiconductor index dropped 4.69% to 8,794.95 and the VIX jumped 26.53% to 26.23, above 26. The trigger was a report that Nscale, backed by Nvidia, halted construction on a West Virginia campus for Anthropic. Caterpillar fell 7.77% and Intel 7.42%, with CoreWeave and Nebius down sharply. Nvidia slid 5.46% to $125.57, near its 52-week low, after its delayed 10-Q disclosed SEC, DOJ and Commerce investigations and material weaknesses in internal controls. November CPI fell 0.1% on the month but rose 3.7% year over year with core at 2.9%, and odds of a January hike rose to 78.1%. Broadcom was the only tech gainer, up 1.99% to $322.66, after raising its fiscal 2027 AI revenue outlook to $125 billion."
+summary: "New York plunged as inflation and AI infrastructure funding fears collided: the S&P 500 fell 2.91% to 7,046.57, the Nasdaq 3.03% and the PHLX semiconductor index 4.69%, with the VIX up to 26.23. Nvidia fell 5.46% to $125.57 near its 52-week low, and Broadcom was the only tech gainer at +1.99%."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "INTC", "CAT", "UNH", "DIS", "CRWV", "NBIS", "BTC-USD"]
 market:
   indices:

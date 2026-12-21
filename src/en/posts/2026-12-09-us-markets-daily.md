@@ -4,7 +4,7 @@ date: 2026-12-09T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Software turned Tuesday's session around in New York. The S&P 500 rose 0.48% to 7,257.08, the Nasdaq Composite 0.84% to 24,026.10 and the Dow 0.63% to 50,738.80, breaking a three-day slide. Two stocks did the work again. Microsoft rose 3.99% to $476.88 for a second straight gain and was the index's largest single contributor, followed by CrowdStrike at 6%, Fortinet at 9.6%, IBM at 6.8% and Cisco at 5.8%. Semiconductors went the other way: the PHLX semiconductor index fell 0.65% to 8,933.82 for a fourth losing session, and Nvidia lost 0.77% to $129.86, one day before its 10-Q deadline, after falling more than 16% in four sessions. Telecom split in two. AT&T fell 3% after cutting its fiber subscriber guidance, and Charter rose 11.48% and Comcast 8.55% on the same news. The 10-year yield was 4.985%, the VIX fell 6.5% to 21.74, and the dollar-won rate rose 5.80 won to 1,320.20. The Kospi rose 2.00% to 5,328.41, its first gain in three sessions."
+summary: "New York rebounded after three losing sessions: the S&P 500 rose 0.48%, the Nasdaq 0.84% and the Dow 0.63%. Microsoft gained 3.99% to $476.88 as the index's largest contributor, while the PHLX semiconductor index fell 0.65% to 8,933.82 for a fourth losing day. Charter rose 11.48% and Comcast 8.55%."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "SNDK", "CHTR", "CMCSA", "T", "CRWD", "PANW", "FTNT", "OKTA", "DDOG", "IBM", "CSCO", "HPE", "AKAM", "CDNS", "SPCX", "AZO", "JKHY", "ALB", "OTIS", "BMY", "DASH", "TOL", "SNPS", "LULU", "JNJ", "C", "COGT", "BTC-USD"]
 market:
   indices:
@@ -86,7 +86,7 @@ watchlistStatus:
     tone: "down"
     pct: -0.93
     close: 364.70
-    note: "BNP Paribas downgrade · second losing day"
+    note: "BNP Paribas view cut · second losing day"
   - code: "AVGO"
     status: "Up"
     tone: "up"
@@ -215,13 +215,13 @@ The S&P 500 rose <strong>0.48%, or 34.54 points, to 7,257.08</strong>. The Nasda
 
 The rebound was about composition, not breadth. <strong>Only 221 of the 503 S&P 500 members rose against 282 that fell</strong>, and the average stock was roughly flat. The index still gained 0.48%. Five of eleven sectors advanced, with <strong>information technology up about 1.5% and communication services next</strong>, while materials fell more than 1% and utilities about 1%. A handful of large stocks did the lifting.
 
-Microsoft was the centre of that. It closed <strong>3.99% higher at $476.88</strong>, its second straight gain, and was the index's largest single contributor. The stock had closed at $458.57 on Monday, about 15% below its November 4 record of $559.15, and bounced from there. The catalysts came in three parts: President Brad Smith published a white paper on December 8 calling on Congress to legislate on AI safety, Tigress Financial kept its rating and raised its target, and a December 6 filing showed Moore Capital had increased its Microsoft stake by 710.9%. A December 7 joint statement with Nvidia, OpenAI and Notion on moving data between AI agents added to the tone.
+Microsoft was the centre of that. It closed <strong>3.99% higher at $476.88</strong>, its second straight gain, and was the index's largest single contributor. The stock had closed at $458.57 on Monday, about 15% below its November 4 record of $559.15, and bounced from there. The catalysts came in three parts: President Brad Smith published a white paper on December 8 calling on Congress to legislate on AI safety, Tigress Financial kept its positive view and raised its target, and a December 6 filing showed Moore Capital had increased its Microsoft stake by 710.9%. A December 7 joint statement with Nvidia, OpenAI and Notion on moving data between AI agents added to the tone.
 
 Money moving into software and security left traces across the index. <strong>Fortinet rose 9.60%, IBM 6.76%, Hewlett Packard Enterprise 7.30%, Akamai 5.97%, Cisco 5.76% and Cadence 5.81%</strong>, while <strong>CrowdStrike and Palo Alto Networks, which had each lost about 8% on Monday, rebounded 6% and 5%</strong>, Okta gained 7% and Datadog 8.15%. The Global X cybersecurity ETF rose 6%, erasing Monday's 4% decline. Money moved out of expensive hardware and power and into cash-rich software, and that rotation defined the session.
 
 Semiconductors went the other way. The PHLX semiconductor index fell <strong>0.65%, or 58.02 points, to 8,933.82</strong> for a fourth straight losing session, having traded as high as 9,121 and as low as 8,851. <strong>Nvidia fell 0.77% to $129.86</strong>, extending a four-session decline of more than 16%. <strong>Micron lost 1.93%, AMD 2.27%, TSMC 0.93% and Sandisk 1.35%</strong>; Broadcom was the exception, up 0.59% the day before its results. With the Nasdaq up 0.84%, the day's gain belonged to software, not AI infrastructure.
 
-Telecom split cleanly in two. At a UBS conference AT&T guided to about 250,000 net new fiber subscribers in the fourth quarter, far below the 381,000 consensus, and said revenue per user would fall 4.3%. With AT&T down more than 3%, <strong>Charter rose 11.48% to $178.39 as the S&P 500's biggest gainer</strong> and <strong>Comcast rose 8.55% to $27.31</strong>, helped by a Wolfe Research upgrade and its NBCUniversal spin-off plan. The read-through was that slower fiber competition improves cable's pricing power.
+Telecom split cleanly in two. At a UBS conference AT&T guided to about 250,000 net new fiber subscribers in the fourth quarter, far below the 381,000 consensus, and said revenue per user would fall 4.3%. With AT&T down more than 3%, <strong>Charter rose 11.48% to $178.39 as the S&P 500's biggest gainer</strong> and <strong>Comcast rose 8.55% to $27.31</strong>, helped by a positive Wolfe Research note and its NBCUniversal spin-off plan. The read-through was that slower fiber competition improves cable's pricing power.
 
 Macro was quiet. The <strong>10-year Treasury yield was 4.985%</strong>, down 1.9bp, and the dollar index rose 0.11% to 104.75. Gold was essentially flat at $3,783.80 an ounce and West Texas Intermediate rose 34 cents to <strong>$81.93</strong> a barrel, with Brent up 44 cents at $90.33. Supply concerns outweighed the risk of disruption to shipping through the Strait of Hormuz. The VIX fell 6.5% to <strong>21.74</strong>, giving back Monday's jump.
 
@@ -245,7 +245,7 @@ The week's price tags are crowded. Wednesday brings the Fed decision, Nvidia's 1
 
 ### MSFT · Microsoft
 
-<strong>$476.88 (+3.99%)</strong>. It opened at $461.89, traded between $460.69 and $477.83, and volume was 26.23 million shares. The first catalyst was President Brad Smith's December 8 white paper calling for bipartisan legislation on AI safety by the first half of 2027, with five proposals: legal limits on dangerous AI, government evaluation of frontier models with the power to stop a release, know-your-customer checks by cloud providers, resilience to AI incidents and international cooperation. Tigress Financial kept its rating and raised its target, and Moore Capital's 710.9% increase in its stake was disclosed on December 6. On December 7 the company signed a joint statement with Nvidia, OpenAI and Notion on agent data portability. The same day the European Commission designated Azure a gatekeeper under the Digital Markets Act, with six months to meet interoperability and data portability obligations. This stock is covered separately in this issue's spotlight.
+<strong>$476.88 (+3.99%)</strong>. It opened at $461.89, traded between $460.69 and $477.83, and volume was 26.23 million shares. The first catalyst was President Brad Smith's December 8 white paper calling for bipartisan legislation on AI safety by the first half of 2027, with five proposals: legal limits on dangerous AI, government evaluation of frontier models with the power to stop a release, know-your-customer checks by cloud providers, resilience to AI incidents and international cooperation. Tigress Financial kept its positive view and raised its target, and Moore Capital's 710.9% increase in its stake was disclosed on December 6. On December 7 the company signed a joint statement with Nvidia, OpenAI and Notion on agent data portability. The same day the European Commission designated Azure a gatekeeper under the Digital Markets Act, with six months to meet interoperability and data portability obligations. This stock is covered separately in this issue's spotlight.
 
 ### AAPL · Apple
 
@@ -265,7 +265,7 @@ The week's price tags are crowded. Wednesday brings the Fed decision, Nvidia's 1
 
 ### TSLA · Tesla
 
-<strong>$364.70 (-0.93%)</strong>. It opened at $360.03, traded up to $366.52 and down to $351.94 before paring the loss. Volume was 40.06 million shares, about half of Monday's 73.60 million. BNP Paribas cut the stock to underperform from neutral. Selling continued a day after the SpaceX merger talks collapsed, but the decline stayed under 1%. SpaceX itself rose 5.40% to $135.12. Semafor reported that the talks stalled partly over disagreements about how much control CEO Elon Musk would have in a combined company, and that the deal could be revived.
+<strong>$364.70 (-0.93%)</strong>. It opened at $360.03, traded up to $366.52 and down to $351.94 before paring the loss. Volume was 40.06 million shares, about half of Monday's 73.60 million. BNP Paribas lowered its view on the stock. Selling continued a day after the SpaceX merger talks collapsed, but the decline stayed under 1%. SpaceX itself rose 5.40% to $135.12. Semafor reported that the talks stalled partly over disagreements about how much control CEO Elon Musk would have in a combined company, and that the deal could be revived.
 
 ### AVGO · Broadcom
 

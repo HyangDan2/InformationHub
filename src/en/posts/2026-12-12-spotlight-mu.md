@@ -4,7 +4,7 @@ date: 2026-12-12T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Micron rose 6.62% to $756.75 on December 11 and led the semiconductor rebound. Its 52-week range is $221.69 to $1,255.00: up 188% over the past year and now about 40% below the high. Fiscal 2026 revenue was $133.19 billion, up 256% from a year earlier, with $54.23 billion booked in the fourth quarter alone. The bar for the fiscal first quarter, reported after the close on December 17, was set by the company on September 30: revenue of $61.5 billion, plus or minus $1.5 billion, a non-GAAP gross margin near 86.25% and non-GAAP earnings of $38.15 a share, plus or minus $1.00. The consensus is about $61.8 billion of revenue and $38.27 a share. The argument around this stock is not the numbers but the conditions behind them: high-bandwidth memory is booked through 2027 and 75% of 2027 supply is already contracted, yet how much customer deposits and long-term agreements cushion price, and whether capacity added after 2027 bends the cycle, are both tested on December 17. At $756.75 the stock trades at 10.2 times trailing earnings and 4.3 times forward earnings."
+summary: "Micron rose 6.62% to $756.75 on December 11, leading the chip rebound. Fiscal 2026 revenue was $133.19 billion (+256%), and the December 17 quarterly bar is $61.5 billion in revenue, an 86.25% non-GAAP gross margin and $38.15 in EPS."
 tickers: ["MU", "NVDA", "AVGO", "AMD", "TSM", "SKHY", "SSNLF", "SNDK"]
 spotlight:
   snapshot:

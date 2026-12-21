@@ -2,7 +2,7 @@
 title: "China AI Spotlight · Zhongji Innolight — from -5.7% at the open to +0.77%, with CNY 22.2bn of profit and CNY 8.0bn of cash"
 date: 2026-12-11T20:00:00+09:00
 reportKind: "spotlight"
-summary: "Third-quarter revenue was CNY 27.769bn (+171.83% YoY, +24.6% QoQ), net profit CNY 8.587bn (+173.74%) and non-recurring-adjusted profit CNY 9.018bn (+190.13%). For the nine months, revenue was CNY 69.547bn (+178.13%), gross profit CNY 32.266bn (+216.73%), net profit CNY 22.238bn (+211.81%) and operating cash flow CNY 8.008bn (+46.81%). Nine months of revenue is 1.82 times the whole of 2025 (CNY 38.240bn) and nine months of profit is 2.06 times 2025's CNY 10.797bn. The gross margin climbed each quarter, from 46.06% in the first to 46.6% in the third. But only CNY 8.008bn of that CNY 22.238bn of profit arrived as operating cash, or 36%; in 2025 operating cash flow of CNY 10.896bn covered net profit of CNY 10.797bn almost exactly, so the conversion rate has fallen from 101% to 36%. On December 11 the stock opened at 390.00 (-5.70%), traded as low as 387.58 (-6.31%) and closed at 416.75 (+0.77%) on CNY 19.790bn of turnover, 22.4% above the previous day and second in the whole A-share market, at a 4.44% turnover rate and a market value of CNY 488.538bn. The five-day move is -5.28% and main funds are net out CNY 666m."
+summary: "Third-quarter revenue was CNY 27.769bn (+24.6% QoQ) and net profit CNY 8.587bn (+173.74%), both records, with nine-month profit of CNY 22.238bn. However nine-month operating cash flow of CNY 8.008bn was just 36% of profit. On December 11 the stock fell as low as -6.31% before closing at CNY 416.75."
 tickers: ["300308"]
 spotlight:
   snapshot:

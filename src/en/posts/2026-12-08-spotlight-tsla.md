@@ -4,7 +4,7 @@ date: 2026-12-08T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Tesla closed 10.36% lower at $368.12 on December 7, falling below a level it first reached in November 2021. The trigger was a joint disclosure that talks on a combination with SpaceX ended over valuation. That combination, discussed as SpaceX absorbing Tesla, would have been the largest in corporate history; at Friday's close the two were worth $1.79 trillion and $1.62 trillion. A premium of 10% to 30% on Tesla shares was discussed during negotiations, but the two special committees could not agree. What remains is the company's own numbers. Third-quarter revenue was $28.05 billion, essentially flat, deliveries fell 2% to 486,532, and operating income fell to $718 million for a 2.6% margin. Against that, automotive gross margin excluding regulatory credits improved to 18.1% for a second quarter, paid FSD subscriptions reached 1.74 million and cumulative unsupervised Robotaxi miles reached about 2 million. A $1.46 trillion market value is 14 times trailing revenue and 173 times forward earnings."
+summary: "Tesla fell 10.36% to $368.12 on December 7 after merger talks with SpaceX ended over valuation. Third-quarter revenue was $28.05 billion, flat year over year, and deliveries fell 2% to 486,532. Operating margin narrowed to 2.6%, while cumulative unsupervised Robotaxi miles reached about 2 million."
 tickers: ["TSLA", "SPCX", "NVDA", "GOOGL", "AMZN", "RIVN", "LCID", "GM", "F", "BYDDY", "UBER", "LYFT"]
 spotlight:
   snapshot:
