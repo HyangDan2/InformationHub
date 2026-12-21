@@ -153,7 +153,7 @@ The reason the two sides of memory moved in opposite directions is straightforwa
 
 The share price has been weak all month. It fell 6.4% from $351.19 on December 1 to $328.73 on December 17, with drops of 3.08% on December 10, 1.77% on December 14 and 1.50% on December 15 before the 0.66% gain ended a six-day slide. It is 8.9% below the 52-week high of $360.83 set on November 13, below its 50-day average of $345.55 and above its 200-day average of $310.26, with an RSI of 35.20.
 
-The year as a whole still looks fine. The stock is up 19.71% over 52 weeks, the best return among the Magnificent Seven in 2026. Market value is $4.78 trillion, or 9.97 times trailing revenue and 36.61 times trailing earnings (34.88 times forward). The 44 analysts covering it average a Buy rating and a $350.33 target, 6.6% above the current price.
+The year as a whole still looks fine. The stock is up 19.71% over 52 weeks, the best return among the Magnificent Seven in 2026. Market value is $4.78 trillion, or 9.97 times trailing revenue and 36.61 times trailing earnings (34.88 times forward).
 
 ## Checkpoints and risks
 
