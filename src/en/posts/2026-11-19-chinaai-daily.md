@@ -178,7 +178,7 @@ The Shanghai Composite closed at <strong>3,577.62 (−0.28%)</strong>, the Shenz
 
 Two things drove the session. First, the US Commerce Department's new BIS export controls — remote access to AI chips from overseas data centres, exports through intermediary countries, and licensing for leading-edge foundry work — **took effect officially** with publication in the Federal Register. Combined with expectations for domestic substitution that had grown around the US–China summit at APEC in Gyeongju, foundry and equipment names jumped. CITIC Securities said China's semiconductor equipment localisation rate has entered a genuine upswing and forecast equipment orders rising from roughly CNY 90bn in 2025 to CNY 150–200bn in 2026.
 
-Second, a **rumour that spread overnight — that "Samsung has started a forensic audit (穿透严查) of foundry work for Chinese chip designers"** knocked AI chips down early. After checking with several foundries and design houses, Shanghai Securities News reported that it was not true, and the market recovered much of the loss in the afternoon. Breadth was thin: 4,100-odd names fell on the 18th even as the indices bounced, and more than 4,800 fell today.
+Second, a **rumour that spread overnight — that "Samsung has started a forensic audit of foundry work for Chinese chip designers"** knocked AI chips down early. After checking with several foundries and design houses, Shanghai Securities News reported that it was not true, and the market recovered much of the loss in the afternoon. Breadth was thin: 4,100-odd names fell on the 18th even as the indices bounced, and more than 4,800 fell today.
 
 ## China AI Watchlist Report
 

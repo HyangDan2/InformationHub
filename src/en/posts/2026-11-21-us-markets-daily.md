@@ -4,7 +4,7 @@ date: 2026-11-21T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Anthropic's second day as a public company was the market's cue to sell AI. The S&P 500 fell 3.70% to 6,910.39 for a seventh straight loss and closed in correction, and the Dow joined it at 48,147.33. The Nasdaq dropped 5.28% and gave up its 2026 gain, the SOX lost 10.73%, and the VIX jumped 30.59% to 37.14 as an SEC accounting probe at Nvidia and a cut to Google's Broadcom orders landed together."
+summary: "Anthropic's second day as a public company was the market's cue to sell AI. The S&P 500 fell 3.70% to 6,910.39 for a seventh straight loss and closed in correction. The Nasdaq dropped 5.28% and gave up its 2026 gain, the SOX lost 10.73%, and the VIX jumped 30.59% to 37.14 on an SEC probe into Nvidia accounting and a cut to Google's Broadcom orders."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "UNH", "DIS"]
 market:
   indices:
@@ -128,7 +128,7 @@ watchlistStatus:
     tone: "up"
     pct: 2.90
     close: 340.08
-    note: "TD Cowen upgrade, $455 target"
+    note: "TD Cowen raised view, $455 price view"
   - code: "DIS"
     status: "Soft"
     tone: "down"
@@ -289,7 +289,7 @@ CoreWeave and Nebius fell roughly 9–11% intraday. The neoclouds are sensitive 
 
 ### UNH · UnitedHealth
 
-<strong>$340.08 (+2.90%)</strong>. TD Cowen upgraded the stock to buy from hold, raised its target to $455 from $402 and named it a 2027 best idea, pointing to an Optum Health recovery and better Medicare Advantage margins on a path to mid-to-high-teens EPS growth through 2028. The stock had fallen 14% in three months, which gave the call room to work.
+<strong>$340.08 (+2.90%)</strong>. TD Cowen raised its view to positive from neutral, raised its price view to $455 from $402 and named it a 2027 best idea, pointing to an Optum Health recovery and better Medicare Advantage margins on a path to mid-to-high-teens EPS growth through 2028. The stock had fallen 14% in three months, which gave the call room to work.
 
 ### WMT · Walmart
 

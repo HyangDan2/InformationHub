@@ -4,7 +4,7 @@ date: 2026-11-26T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Wall Street gave back almost all of an early slide. The S&P 500 was down 3.2% at its low, the Nasdaq 4.6% and almost 1,100 points on the Dow, and the session ended with the S&P down 0.25%, the Nasdaq down 0.62% and the Dow up 0.33%; the SOX fell nearly 8% intraday and closed down 0.65%. October PCE printed at 3.8%, a three-year high, third-quarter GDP was revised up to 4.3%, and Washington proposed tariffs of up to 20-40% on 14 trading partners. Nvidia fell 3.91%, while Meta rose 3.40%."
+summary: "Wall Street gave back almost all of an early slide. The S&P 500 was down 3.2% at its low and the Nasdaq 4.6%, but the session ended with the S&P down 0.25%, the Nasdaq down 0.62% and the Dow up 0.33%. October PCE printed at 3.8%, a three-year high, and Washington proposed tariffs of up to 20-40% on 14 partners. Nvidia fell 3.91%, Meta rose 3.40%."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "ORCL", "CRWV", "ANT", "AMBA"]
 market:
   indices:
@@ -214,7 +214,7 @@ Korea took Tuesday's Wall Street loss in full. The Kospi fell <strong>6.16%, or 
 
 ### META · Meta Platforms
 
-<strong>$609.89 (+3.40%)</strong>. The standout move of the session. It opened at $575.34, down 2.5%, traded as low as $567.75 (-3.75%), and then reversed more than 7% to close at $610. It added 5.1 points to the S&P 500, the largest single-stock contribution. Reports that Amazon and Meta are negotiating to restore the Muse AI shopping agent, a $4.5 billion GPU-backed data centre loan, and holiday ad expectations all helped. JPMorgan cut its target to $775 from $940 the same day. The full picture is in this issue's spotlight.
+<strong>$609.89 (+3.40%)</strong>. The standout move of the session. It opened at $575.34, down 2.5%, traded as low as $567.75 (-3.75%), and then reversed more than 7% to close at $610. It added 5.1 points to the S&P 500, the largest single-stock contribution. Reports that Amazon and Meta are negotiating to restore the Muse AI shopping agent, a $4.5 billion GPU-backed data centre loan, and holiday ad expectations all helped. JPMorgan cut its price view to $775 from $940 the same day. The full picture is in this issue's spotlight.
 
 ### AMZN · Amazon
 
@@ -234,7 +234,7 @@ Korea took Tuesday's Wall Street loss in full. The Kospi fell <strong>6.16%, or 
 
 ### MU · Micron
 
-<strong>$601.25 (-4.53%)</strong>. It held $600 by a thread, giving back another quarter of Tuesday's 19% jump. BNP Paribas Exane's downgrade on 2028 demand still stands, and the question is how the reported 25-45% contract price increase requests are split between cost and margin. December 17 results and the $61.5 billion guide are the next test.
+<strong>$601.25 (-4.53%)</strong>. It held $600 by a thread, giving back another quarter of Tuesday's 19% jump. BNP Paribas Exane's lowered view on 2028 demand still stands, and the question is how the reported 25-45% contract price increase requests are split between cost and margin. December 17 results and the $61.5 billion guide are the next test.
 
 ### TSM · TSMC
 
@@ -254,7 +254,7 @@ CoreWeave traded as low as $37.40 (-12%) and closed <strong>flat at $42.54</stro
 
 ### ANT · Anthropic
 
-<strong>$82.79 (+1.08%)</strong>. A modest rebound the day after breaking its $83 IPO price, having been up more than 4% intraday. Wedbush initiated at outperform on enterprise AI demand, but the stock stayed below the offer price. Alphabet's mark-to-market on its largest stake keeps swinging with it.
+<strong>$82.79 (+1.08%)</strong>. A modest rebound the day after breaking its $83 IPO price, having been up more than 4% intraday. Wedbush initiated at a positive view on enterprise AI demand, but the stock stayed below the offer price. Alphabet's mark-to-market on its largest stake keeps swinging with it.
 
 ### AMBA · Ambarella
 

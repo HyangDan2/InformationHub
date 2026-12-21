@@ -2,7 +2,7 @@
 title: "China AI Daily Report · November 24"
 date: 2026-11-24T19:00:00+09:00
 reportKind: "daily"
-summary: "Jensen Huang's reinstatement sent US semis soaring overnight, but A-shares loaded the gain into the opening print and gave it back all day. Shanghai rose 0.27%, ChiNext touched +4% before closing 0.05% lower, and only the STAR 50 held on, up 1.81%. Optical modules and PCB names gave back 8–10% from their intraday highs, while domestic chips such as Cambricon (+6.03%), SMIC (+4.04%) and Hua Hong (+10.36%) kept their gains to the close."
+summary: "Jensen Huang's reinstatement sent US semis soaring overnight, but A-shares loaded the gain into the open and gave it back all day. Shanghai rose 0.27% and ChiNext closed 0.05% lower, with only the STAR 50 holding on, up 1.81%. Optical modules and PCBs gave back 8–10% from their highs, while Cambricon (+6.03%), SMIC (+4.04%) and Hua Hong (+10.36%) held on."
 tickers: ["688256", "688041", "300308", "300502", "688981", "600183", "688072", "603986", "688008", "688521", "688825"]
 market:
   indices:

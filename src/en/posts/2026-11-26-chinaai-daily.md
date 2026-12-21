@@ -2,7 +2,7 @@
 title: "China AI Daily Report · November 26"
 date: 2026-11-26T19:00:00+09:00
 reportKind: "daily"
-summary: "The Philadelphia Semiconductor Index fell more than 7% overnight before closing down 0.65%, and a new government plan for next-generation networks put 1.6T optical transport and 6G at the centre of policy, moving money out of chipmaking and into optical modules and PCBs. Shanghai rose 0.01% to 3,476.88, its first gain in two sessions, but it could not reclaim 3,500; the STAR 50 fell another 1.36%. Three of our eleven names advanced: Zhongji Innolight +5.18%, Eoptolink +4.26% and Shengyi +5.85%. Zhongji Innolight led the market on both turnover (CNY 19.706bn) and main-fund inflow (CNY 1.690bn). CXMT fell 2.71% and was the market's largest target of main-fund selling at CNY 795m, while SMIC dropped 4.51%. The index was flat but 3,642 stocks fell."
+summary: "The Philadelphia Semiconductor Index fell over 7% overnight before closing down 0.65%, while a government plan put 1.6T optical transport and 6G at the centre of policy, moving money into optical modules and PCBs. Shanghai rose 0.01% to 3,476.88; Zhongji Innolight +5.18%, Eoptolink +4.26% and Shengyi +5.85% gained, CXMT -2.71%, SMIC -4.51%."
 tickers: ["688256", "688041", "300308", "300502", "688981", "600183", "688072", "603986", "688008", "688521", "688825"]
 market:
   indices:
@@ -230,7 +230,7 @@ Three of our eleven names rose. Zhongji Innolight closed at <strong>CNY 430.18 (
 
 ### 688981 · SMIC
 
-<strong>CNY 116.50 (-4.51%)</strong>. Its open of 123.00 was effectively the high at 123.02, and it slid to <strong>115.76</strong> in the afternoon. Turnover was CNY 5.953bn with a 2.53% turnover ratio and CNY 275m of net main-fund selling. SMIC drove the STAR 50's 1.36% decline. There was no company-specific bad news: Q3 revenue of USD 3.19bn (+33.9%), a 29.9% gross margin and 97.3% utilisation beat expectations. The problem is the Q4 guide — revenue +4-6% but gross margin down to 26-28%. 36Kr attributed that to depreciation: unit depreciation per 8-inch equivalent wafer has risen from USD 200 in 2022 to about <strong>USD 300</strong> in Q3 2026, or 30% of revenue, which price increases cannot fully cover. TSMC's and Samsung's suspension of sub-16nm work for mainland customers is a near-term revenue drag and a medium-term tailwind for domestic substitution. CICC cut its H-share target to HKD 72 on November 24.
+<strong>CNY 116.50 (-4.51%)</strong>. Its open of 123.00 was effectively the high at 123.02, and it slid to <strong>115.76</strong> in the afternoon. Turnover was CNY 5.953bn with a 2.53% turnover ratio and CNY 275m of net main-fund selling. SMIC drove the STAR 50's 1.36% decline. There was no company-specific bad news: Q3 revenue of USD 3.19bn (+33.9%), a 29.9% gross margin and 97.3% utilisation beat expectations. The problem is the Q4 guide — revenue +4-6% but gross margin down to 26-28%. 36Kr attributed that to depreciation: unit depreciation per 8-inch equivalent wafer has risen from USD 200 in 2022 to about <strong>USD 300</strong> in Q3 2026, or 30% of revenue, which price increases cannot fully cover. TSMC's and Samsung's suspension of sub-16nm work for mainland customers is a near-term revenue drag and a medium-term tailwind for domestic substitution. CICC cut its H-share price view to HKD 72 on November 24.
 
 ### 600183 · Shengyi Technology
 

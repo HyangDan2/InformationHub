@@ -2,7 +2,7 @@
 title: "China AI Spotlight · Zhongji Innolight — a CNY 600 buyback cap, a CNY 417 price"
 date: 2026-11-23T20:00:00+09:00
 reportKind: "spotlight"
-summary: "Q3 revenue of CNY 27.769bn (+171.8%) and net profit of CNY 8.587bn (+173.7%). In nine months it sold 1.8 times all of last year. Yet the shares sit at CNY 417.20, less than half their August level, and on Monday the board said it would pay up to CNY 600 to buy CNY 2–4bn of them. Here is the 2027 order book that sits between the company's price and the market's."
+summary: "Q3 revenue of CNY 27.769bn (+171.8%) and net profit of CNY 8.587bn (+173.7%); in nine months it sold 1.8 times all of last year. Yet the shares sit at CNY 417.20, less than half their August level, and on Monday the board approved a CNY 2–4bn buyback at up to CNY 600 a share. Here is the 2027 order book between the company's price and the market's."
 tickers: ["300308"]
 spotlight:
   snapshot:
@@ -110,7 +110,7 @@ sources:
 
 ## The company and its place in the chain
 
-Zhongji Innolight (中际旭创, `300308.SZ`) makes high-speed optical transceivers for data centres. It became a module maker in 2017 by absorbing Suzhou InnoLight, and is now one of the two largest in the world. On July 30, 2026 it also listed in Hong Kong (3308.HK), raising HK$60.9bn including the greenshoe. Combined A- and H-share capital stood at 1.178bn shares as of November 20.
+Zhongji Innolight (`300308.SZ`) makes high-speed optical transceivers for data centres. It became a module maker in 2017 by absorbing Suzhou InnoLight, and is now one of the two largest in the world. On July 30, 2026 it also listed in Hong Kong (3308.HK), raising HK$60.9bn including the greenshoe. Combined A- and H-share capital stood at 1.178bn shares as of November 20.
 
 What it sells is the part that turns light into electricity and back. Thousands of accelerators in one rack cannot pass data to each other over copper at the distance and speed required; 800G and 1.6T modules fill that gap. In the first half of 2026, 99.0% of revenue came from optical modules, and the mix kept shifting toward 800G and 1.6T. The company also designs its own silicon photonics chips, a choice that has become one of the drivers of this year's margin expansion.
 

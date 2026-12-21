@@ -93,7 +93,7 @@ One detail matters for quality: fiscal Q4 holds an extra week, which Melius Rese
 
 ## Why the price did not follow
 
-First, **leadership**. After Jensen Huang stepped down last week, the board said it does not intend to bring him back but offered no timetable for a successor. Chair Harvey Jones showed no urgency on the call, and the market gave back the day's gain while it waited. Oppenheimer has pulled its price target, citing a leadership vacuum.
+First, **leadership**. After Jensen Huang stepped down last week, the board said it does not intend to bring him back but offered no timetable for a successor. Chair Harvey Jones showed no urgency on the call, and the market gave back the day's gain while it waited. Oppenheimer has pulled its price view, citing a leadership vacuum.
 
 Second, **China rules**. Commerce has signalled it will stop Nvidia chips being rented to Chinese companies altogether. That is already in guidance, but new licensing for shipments via Singapore and Malaysia can slow neocloud expansion. CoreWeave closed -4.13% and IREN -3.61%; Nebius held at +0.87%.
 

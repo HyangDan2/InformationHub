@@ -4,7 +4,7 @@ date: 2026-11-25T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Revenue of $54.94 billion (+103%) and adjusted EPS of $9.45 (+265%). AI server revenue rose 291% to $22 billion, $60.2 billion of new orders lifted the backlog to $132.3 billion, and guidance for the year went to $202 billion — the third raise this year. The stock still fell 11.83% the day before the print and could not hold a direction after it. The fourth-quarter guide lifts revenue 2.5% while cutting earnings per share by 11%."
+summary: "Revenue of $54.94 billion (+103%) and adjusted EPS of $9.45 (+265%). AI server revenue rose 291% to $22 billion, $60.2 billion of new orders lifted the backlog to $132.3 billion, and the annual guide went to $202 billion — the third raise this year. The stock still fell 11.83% ahead of the print, and the fourth-quarter guide cuts EPS by 11%."
 tickers: ["DELL", "NVDA", "HPE", "HPQ", "MU", "INTC"]
 spotlight:
   snapshot:
@@ -74,7 +74,7 @@ watchItems:
   - tag: "Costs"
     tone: "down"
     title: "Memory contracts up 25–45% — the force that lifts revenue and cuts profit"
-    detail: "AI server suppliers are reported to be seeking 25–45% price increases on contracts already agreed. Dell said on its first-quarter call that demand exceeds supply and that memory is the primary constraint. Passing costs through raises the top line and squeezes the margin. That was exactly the argument Barclays used to downgrade the stock in October. How much Dell passes on and how much it absorbs decides the direction of margins in the fourth quarter and fiscal 2028."
+    detail: "AI server suppliers are reported to be seeking 25–45% price increases on contracts already agreed. Dell said on its first-quarter call that demand exceeds supply and that memory is the primary constraint. Passing costs through raises the top line and squeezes the margin. That was exactly the argument Barclays used to lower its view on the stock in October. How much Dell passes on and how much it absorbs decides the direction of margins in the fourth quarter and fiscal 2028."
     when: "Every quarter · fourth-quarter results"
   - tag: "Backlog"
     tone: "event"
@@ -94,7 +94,7 @@ watchItems:
   - tag: "Flows"
     tone: "down"
     title: "$3.5 billion of insider selling, and a 200-day still overhead"
-    detail: "Insider sales have topped $3.5 billion over the past year with no purchases. On October 15, Silver Lake affiliates disclosed selling heavily near the high. The stock trades below both its 50-day ($467) and 200-day ($349) averages. Fourteen of 21 analysts rate it a buy with an average target of $569, but Morgan Stanley cut its target to $403 and stays at Hold."
+    detail: "Insider sales have topped $3.5 billion over the past year with no purchases. On October 15, Silver Lake affiliates disclosed selling heavily near the high. The stock trades below both its 50-day ($467) and 200-day ($349) averages. Fourteen of 21 analysts are positive with an average price view of $569, but Morgan Stanley cut its price view to $403 and stays at neutral."
     when: "Quarterly filings · reclaiming the averages"
 sources:
   - label: "Dell — Third Quarter Fiscal 2027 Financial Results"
@@ -119,7 +119,7 @@ sources:
     url: "https://www.streetinsider.com/Investing/Dell+Technologies+shares+fall+as+analyst+and+sector+concerns+persist/27196643.html"
   - label: "Yahoo Finance — Why is Dell Technologies stock falling 5.9% today?"
     url: "https://finance.yahoo.com/markets/stocks/articles/why-dell-technologies-stock-falling-134017599.html"
-  - label: "Yahoo Finance — GF Securities revamps Dell target ahead of earnings"
+  - label: "Yahoo Finance — GF Securities revamps Dell view ahead of earnings"
     url: "https://finance.yahoo.com/markets/stocks/articles/gf-securities-revamps-dell-target-191736044.html"
   - label: "TipRanks — Dell last-minute Q3 earnings alert"
     url: "https://www.tipranks.com/news/dell-last-minute-q3-earnings-alert-heres-what-wall-street-and-options-traders-expect"
@@ -194,7 +194,7 @@ Neither can the competition settle it. HPE beat with $14.55 billion of revenue (
 - [CNBC — Dell stock plunges 11%, leading data center sell-off as fears mount about 'enterprise AI timing'](https://www.cnbc.com/2026/10/14/dell-stock-barclays-enterprise-ai.html)
 - [StreetInsider — Dell Technologies shares fall as analyst and sector concerns persist](https://www.streetinsider.com/Investing/Dell+Technologies+shares+fall+as+analyst+and+sector+concerns+persist/27196643.html)
 - [Yahoo Finance — Why is Dell Technologies stock falling 5.9% today?](https://finance.yahoo.com/markets/stocks/articles/why-dell-technologies-stock-falling-134017599.html)
-- [Yahoo Finance — GF Securities revamps Dell target ahead of earnings](https://finance.yahoo.com/markets/stocks/articles/gf-securities-revamps-dell-target-191736044.html)
+- [Yahoo Finance — GF Securities revamps Dell view ahead of earnings](https://finance.yahoo.com/markets/stocks/articles/gf-securities-revamps-dell-target-191736044.html)
 - [TipRanks — Dell last-minute Q3 earnings alert](https://www.tipranks.com/news/dell-last-minute-q3-earnings-alert-heres-what-wall-street-and-options-traders-expect)
 - [StockAnalysis — Dell Technologies (DELL) quote and statistics](https://stockanalysis.com/stocks/dell/)
 - [HP Inc. — Fiscal 2026 full year and fourth quarter results](https://www.globenewswire.com/news-release/2026/11/24/3409888/0/en/hp-inc-reports-fiscal-2026-full-year-and-fourth-quarter-results-announces-dividend-increase.html)

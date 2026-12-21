@@ -4,7 +4,7 @@ date: 2026-11-25T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "One day was enough to undo Monday. Semiconductors rolled over again, leaving the S&P 500 down 0.50% at 7,201.09 and the Nasdaq down 1.48% at 23,733.54. Nvidia fell 5.86%, handing back about half of its 31% gain, Micron lost 11.0% and AMD 8.9%, and the SOX dropped 7.88% with all thirty members lower. Anthropic closed at $81.91, below its $83 IPO price. The Dow rose 0.85% and the Russell 2000 added 0.7%. Talk of a new tariff round and a December rate hike weighed on sentiment, while the 10-year yield eased to 4.901%."
+summary: "One day was enough to undo Monday. Semiconductors rolled over again, leaving the S&P 500 down 0.50% at 7,201.09 and the Nasdaq down 1.48% at 23,733.54. Nvidia fell 5.86%, Micron 11.0% and AMD 8.9%, and the SOX dropped 7.88% with all thirty members lower. Anthropic closed at $81.91, below its $83 IPO price; the Dow rose 0.85%."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "INTC", "TXN", "ADI", "CRWV", "ANT", "DELL", "HPE", "HPQ", "UNH", "DIS"]
 market:
   indices:
@@ -131,7 +131,7 @@ watchItems:
   - tag: "Margins"
     tone: "down"
     title: "AI servers up, fourth-quarter profit down — the question Dell left behind"
-    detail: "Dell reported $54.94 billion of revenue and $9.45 of EPS, then guided the fourth quarter to $56.3 billion of revenue and $8.40 of EPS — revenue up 2.5%, earnings per share down by more than a dollar. HPE, reporting the same day, raised its full-year outlook sharply and still fell 16% on a warning that first-quarter margins would compress. AI server vendors are reported to be asking for 25–45% price increases on existing contracts. The suspicion that memory costs are inflating revenue while pinching profit has followed the group since Barclays downgraded it on October 14."
+    detail: "Dell reported $54.94 billion of revenue and $9.45 of EPS, then guided the fourth quarter to $56.3 billion of revenue and $8.40 of EPS — revenue up 2.5%, earnings per share down by more than a dollar. HPE, reporting the same day, raised its full-year outlook sharply and still fell 16% on a warning that first-quarter margins would compress. AI server vendors are reported to be asking for 25–45% price increases on existing contracts. The suspicion that memory costs are inflating revenue while pinching profit has followed the group since Barclays lowered its view on October 14."
     when: "Late February 2027 · Dell's fourth quarter"
   - tag: "Regulation"
     tone: "down"
@@ -257,7 +257,7 @@ After the bell the tape belonged to hardware. Dell reported $54.94 billion of re
 
 ### MU · Micron
 
-<strong>$629.79 (-11.01%)</strong>. Nearly 60% of Monday's 19.04% surge returned. BNP Paribas Exane cut its rating on Micron, citing demand risk into 2028. SK hynix's ADR and SanDisk fell 8–12%. The stock is 48% below its June 25 record close of $1,213.56. The test is December 17, when fiscal first-quarter results must confirm the $61.5 billion guidance. We covered the detail in the November 24 spotlight.
+<strong>$629.79 (-11.01%)</strong>. Nearly 60% of Monday's 19.04% surge returned. BNP Paribas Exane cut its view on Micron, citing demand risk into 2028. SK hynix's ADR and SanDisk fell 8–12%. The stock is 48% below its June 25 record close of $1,213.56. The test is December 17, when fiscal first-quarter results must confirm the $61.5 billion guidance. We covered the detail in the November 24 spotlight.
 
 ### TSM · TSMC
 
@@ -281,7 +281,7 @@ CoreWeave fell <strong>11.84%</strong>, Iren 11.54% and Nebius 10.74% after Mond
 
 ### ANT · Anthropic
 
-<strong>$81.91 (-6.54%)</strong>. It traded as low as $80.01 and closed below its $83 IPO price four sessions after listing. The over-allotment option has been exercised, so underwriters have no cushion left. A filing late Monday showed CEO Dario Amodei sold more than 3.37 million shares, worth over $280 million, the day after the debut. Wedbush initiated coverage at Outperform on enterprise AI demand. The stock did not care.
+<strong>$81.91 (-6.54%)</strong>. It traded as low as $80.01 and closed below its $83 IPO price four sessions after listing. The over-allotment option has been exercised, so underwriters have no cushion left. A filing late Monday showed CEO Dario Amodei sold more than 3.37 million shares, worth over $280 million, the day after the debut. Wedbush initiated coverage at a positive view on enterprise AI demand. The stock did not care.
 
 ### DELL · Dell / HPE · Hewlett Packard Enterprise / HPQ · HP
 

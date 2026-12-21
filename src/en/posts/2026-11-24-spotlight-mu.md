@@ -4,7 +4,7 @@ date: 2026-11-24T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Fiscal Q4 revenue of $54.23 billion (+379%), gross margin of 87.0%, EPS of $33.42 — a sixth straight record, with guidance of $61.5 billion for the next quarter. The stock was still 41.7% below its June high, then rose 19.04% on Nov. 23. Nothing new came from the company. With Jensen Huang back at Nvidia, confidence in AI capex returned, and the most heavily sold corner of the market bounced hardest. The numbers that decide what follows arrive on Dec. 17."
+summary: "Fiscal Q4 revenue of $54.23 billion (+379%), gross margin of 87.0% and EPS of $33.42 — a sixth straight record, with guidance of $61.5 billion for the next quarter. The stock was still 41.7% below its June high, then rose 19.04% on Nov. 23 with no company news as confidence in AI capex returned. The numbers that decide what follows arrive on Dec. 17."
 tickers: ["MU", "NVDA", "AMD", "TSM"]
 spotlight:
   snapshot:

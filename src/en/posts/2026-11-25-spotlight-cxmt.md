@@ -2,7 +2,7 @@
 title: "China AI Spotlight · CXMT — how far does an 89.5% gross margin go?"
 date: 2026-11-25T20:00:00+09:00
 reportKind: "spotlight"
-summary: "Q3 revenue of CNY 118.714bn (+613.2%), net profit of CNY 54.435bn and an 89.53% gross margin — the highest in the industry, above Micron's 86.8% and SK hynix's 86.0%. Yet the stock fell 7.34% on the day and was the market's largest target of main-fund selling. In four months since listing, its market value has gone from CNY 3.28tn to CNY 2.2809tn. Here is what sits between a market selling the cycle and a company that has already sold its 2027 output."
+summary: "Q3 revenue of CNY 118.714bn (+613.2%), net profit of CNY 54.435bn and an 89.53% gross margin — the highest in the industry, above Micron's 86.8%. Yet the stock fell 7.34% on the largest main-fund outflow, and since listing its market value has gone from CNY 3.28tn to CNY 2.2809tn. A market selling the cycle versus a company that has sold its 2027 output."
 tickers: ["688825"]
 spotlight:
   snapshot:

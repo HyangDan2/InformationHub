@@ -2,7 +2,7 @@
 title: "China AI Spotlight · Eoptolink — a quarter lost to floods, a capacity surge held for Q4"
 date: 2026-11-26T20:00:00+09:00
 reportKind: "spotlight"
-summary: "Q3 revenue of CNY 10.940bn (+80.3%) and net profit of CNY 3.843bn (+61.2%) look like a stall until you see what caused them: flooding in Thailand pushed September shipments into October. The company has grown production capacity 1.9x in a year but could only run 38% of it because materials were short. Q4 is where that slack turns into revenue. We take apart the numbers of a stock that rose 4.26% today while chips fell — 97.92% overseas revenue, a concentrated customer base, tariffs and the yuan included."
+summary: "Q3 revenue of CNY 10.940bn (+80.3%) and net profit of CNY 3.843bn (+61.2%) look like a stall until you see what caused them: flooding in Thailand pushed September shipments into October. The company has grown capacity 1.9x in a year but could run only 38% of it because materials were short. Q4 is where that slack turns into revenue."
 tickers: ["300502"]
 spotlight:
   snapshot:
@@ -169,7 +169,7 @@ The market itself keeps growing. LightCounting sees the 1.6T module market risin
 
 Eoptolink's differentiation is LPO and silicon photonics. LPO removes the DSP and cuts power by more than 40%, and this company mass-produced it first. Silicon photonics is also taking a larger share. But the 1.6T mainstream is still pluggable modules, and its position behind Zhongji Innolight in Nvidia volumes will not change quickly. What it does have, the market understands, is custom work such as LRO for Meta.
 
-Valuation has compressed. At <strong>18.09 times</strong> trailing earnings it trades below Zhongji Innolight's 19.56, and its maximum drawdown from the June peak is <strong>75%</strong>, the deepest of the three. Guotai Haitong set a CNY 322.25 target and 2026 EPS of CNY 12.89 on November 16; Tianfeng models net profit of CNY 19.115bn in 2026, CNY 37.463bn in 2027 and CNY 64.677bn in 2028. The catch is that the 2026 figure demands CNY 6.6bn in the fourth quarter alone.
+Valuation has compressed. At <strong>18.09 times</strong> trailing earnings it trades below Zhongji Innolight's 19.56, and its maximum drawdown from the June peak is <strong>75%</strong>, the deepest of the three. Guotai Haitong set a CNY 322.25 price view and 2026 EPS of CNY 12.89 on November 16; Tianfeng models net profit of CNY 19.115bn in 2026, CNY 37.463bn in 2027 and CNY 64.677bn in 2028. The catch is that the 2026 figure demands CNY 6.6bn in the fourth quarter alone.
 
 ## What to watch and the risks
 
