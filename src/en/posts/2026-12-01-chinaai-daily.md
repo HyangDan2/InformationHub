@@ -2,7 +2,7 @@
 title: "China AI Daily Report · December 1"
 date: 2026-12-01T19:00:00+09:00
 reportKind: "daily"
-summary: "After three sessions of gains that carried Shanghai to 3,674.49, the index opened December with a 0.58% decline. Turnover fell CNY 424.2bn to CNY 1.8996tn, with 1,533 stocks up against 3,904 down. Money left semiconductors (-2.9%) and optical modules (-4.7%) for rare-earth magnets, property and MLCC, and GigaDevice (+1.49%) was the only one of our eleven names to rise. The leaders of the rally fell hardest: Zhongji Innolight -7.02%, Eoptolink -8.10% and Cambricon -6.79%. November manufacturing PMI at 49.4, below the 50 line for a second month, added to the caution."
+summary: "Shanghai opened December down 0.58% after three sessions of gains, with 3,904 decliners against 1,533 advancers and turnover down CNY 424.2bn to CNY 1.8996tn. Money left semiconductors (-2.9%) and optical modules for rare-earth magnets and property. GigaDevice (+1.49%) was the only one of our eleven names to rise, while Zhongji Innolight fell 7.02%."
 tickers: ["688256", "688041", "300308", "300502", "688981", "600183", "688072", "603986", "688008", "688521", "688825"]
 market:
   indices:

@@ -4,7 +4,7 @@ date: 2026-12-05T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Oracle closed 9.44% lower at $97.52 on December 4, its lowest in more than three years, and is down 50% this year, on course for its worst year since 2001. The trigger was a Wall Street Journal report that OpenAI's annualized revenue was about $50 billion at the end of November, flat for two months and about 20% below its internal target. Oracle is OpenAI's primary computing infrastructure provider, and about half of its $664 billion remaining performance obligations at the end of August is believed to come from OpenAI. Spread evenly, OpenAI's reported $300 billion five-year contract works out to $60 billion a year, more than OpenAI's own annualized revenue. Oracle reported first-quarter revenue of $19.3 billion (+30%) and cloud infrastructure of $7.4 billion (+121%), and guided fiscal 2027 revenue to at least $90 billion. The problem is the cash that growth requires: fiscal 2026 free cash flow was -$23.7 billion, total debt is $169 billion, and the five-year credit default swap widened to a record 384.87bp. The December 14 fiscal second-quarter report is the next gate."
+summary: "Oracle closed 9.44% lower at $97.52 on December 4, a three-year low and down 50% this year, on a WSJ report that OpenAI's annualised revenue was about $50 billion, 20% below its internal target. About half of Oracle's $664 billion backlog is believed to come from OpenAI. Fiscal 2026 free cash flow was -$23.7bn and the five-year CDS hit a record 384.87bp."
 tickers: ["ORCL", "MSFT", "AMZN", "GOOGL", "CRWV", "NVDA", "AMD", "AVGO"]
 spotlight:
   snapshot:

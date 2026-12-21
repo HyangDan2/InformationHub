@@ -2,7 +2,7 @@
 title: "China AI Spotlight · GigaDevice — the 70% margin behind the world's number two in NOR"
 date: 2026-12-01T20:00:00+09:00
 reportKind: "spotlight"
-summary: "On December 1, with semiconductors down 2.9% and ten of our eleven names lower, GigaDevice was the only one to rise, adding 1.49%. It was the third straight session of gains after consecutive limit-ups on November 27 and November 30, and its northbound turnover of CNY 1.880bn was the highest in the market. The case rests on numbers: nine-month revenue of CNY 20.297bn (+197.11%), net profit of CNY 11.066bn (+921.55%) and a third-quarter gross margin of 70.32%. The third-quarter profit, however, fell 22% on the second because of a CNY 342m non-recurring loss. The stock is 71% below its June high, and analyst targets run from CNY 259 to CNY 640."
+summary: "GigaDevice rose 1.49%, the only one of our eleven names to gain as semiconductors fell 2.9%, after limit-ups on November 27 and 30. Nine-month revenue was CNY 20.297bn (+197.11%) with net profit of CNY 11.066bn (+921.55%) and a 70.32% gross margin. Third-quarter profit fell 22% on a CNY 342m non-recurring loss. The stock is 71% below its June high."
 tickers: ["603986"]
 spotlight:
   snapshot:
@@ -37,14 +37,14 @@ spotlight:
         - { label: "9M 2026", value: 66.22, digits: 2, note: "+27.63pp YoY" }
         - { label: "Q2 2026", value: 66.56, digits: 2, note: "derived" }
         - { label: "Q3 2026", value: 70.32, digits: 2, note: "record", subject: true }
-    - title: "Analyst targets and the current price"
+    - title: "Broker price views and the current price"
       unit: "CNY"
-      caption: "Source: 10jqka iFinD and broker reports. Morgan Stanley cut to equal-weight with a CNY 259 target on November 11, while Huatai set CNY 454.70 (18x 2027E), Nomura Orient CNY 489 (20x 2027E) and Huaxing CNY 640 (30x 2027E). A 2.5x spread on the same earnings is a disagreement about when the memory cycle turns and what multiple it deserves then."
+      caption: "Source: 10jqka iFinD and broker reports. Morgan Stanley moved to a cautious stance with a CNY 259 price view on November 11, while Huatai set CNY 454.70 (18x 2027E), Nomura Orient CNY 489 (20x 2027E) and Huaxing CNY 640 (30x 2027E). A 2.5x spread on the same earnings is a disagreement about when the memory cycle turns and what multiple it deserves then."
       rows:
-        - { label: "Morgan Stanley", value: 259.00, digits: 2, note: "eq-wt · 11/11" }
-        - { label: "Huatai", value: 454.70, digits: 2, note: "buy · 11/2 · 18x" }
-        - { label: "Nomura Orient", value: 489.00, digits: 2, note: "buy · 11/3 · 20x" }
-        - { label: "Huaxing", value: 640.00, digits: 2, note: "buy · 11/5 · 30x" }
+        - { label: "Morgan Stanley", value: 259.00, digits: 2, note: "neutral · 11/11" }
+        - { label: "Huatai", value: 454.70, digits: 2, note: "positive · 11/2 · 18x" }
+        - { label: "Nomura Orient", value: 489.00, digits: 2, note: "positive · 11/3 · 20x" }
+        - { label: "Huaxing", value: 640.00, digits: 2, note: "positive · 11/5 · 30x" }
         - { label: "Dec 1 close", value: 242.63, digits: 2, note: "spot", subject: true }
 watchItems:
   - tag: "Earnings"
@@ -59,8 +59,8 @@ watchItems:
     when: "Q4 to the first half of 2027"
   - tag: "Valuation"
     tone: "event"
-    title: "Targets of 259 and 640, and 10-11x 2027"
-    detail: "Brokers see 2026 net profit of CNY 14.1-16.0bn and 2027 of CNY 14.5-18.3bn. Against a CNY 170.8bn market value that is about 11x 2026 and 9-12x 2027. On November 11 Morgan Stanley cut its target to CNY 259 from 585 and moved to equal-weight, citing peak-cycle concerns and slower 2027-28 earnings growth than peers. Huaxing applied 30x 2027 to reach CNY 640. The stock looking cheap at 71% below its June high of CNY 840, and a cyclical looking cheap at the top of its cycle, are the same observation."
+    title: "Price views of 259 and 640, and 10-11x 2027"
+    detail: "Brokers see 2026 net profit of CNY 14.1-16.0bn and 2027 of CNY 14.5-18.3bn. Against a CNY 170.8bn market value that is about 11x 2026 and 9-12x 2027. On November 11 Morgan Stanley cut its price view to CNY 259 from 585 and moved to a cautious stance, citing peak-cycle concerns and slower 2027-28 earnings growth than peers. Huaxing applied 30x 2027 to reach CNY 640. The stock looking cheap at 71% below its June high of CNY 840, and a cyclical looking cheap at the top of its cycle, are the same observation."
     when: "Ongoing"
   - tag: "Supply"
     tone: "next"
@@ -90,13 +90,13 @@ sources:
     url: "http://news.10jqka.com.cn/field/sr/20261121/60622691.shtml"
   - label: "10jqka — Nov 18 note (2026-28 net profit raised to CNY 14.086bn, 14.551bn, 13.923bn)"
     url: "http://news.10jqka.com.cn/field/sr/20261119/60609831.shtml"
-  - label: "10jqka — Nov 2 Huatai buy, target CNY 454.70; 14-broker average target CNY 660.90"
+  - label: "10jqka — Nov 2 Huatai positive view, CNY 454.70; 14-broker average view CNY 660.90"
     url: "https://stock.10jqka.com.cn/20261102/c681349411.shtml"
-  - label: "10jqka — Nov 11 Orient Securities overweight (2026-28 CNY 14.27bn, 16.05bn, 16.85bn)"
+  - label: "10jqka — Nov 11 Orient Securities positive view (2026-28 CNY 14.27bn, 16.05bn, 16.85bn)"
     url: "http://stock.10jqka.com.cn/20261111/c681697760.shtml"
-  - label: "Xueqiu — Nov 4 Nomura note (target CNY 489, 20x 2027E)"
+  - label: "Xueqiu — Nov 4 Nomura note (view CNY 489, 20x 2027E)"
     url: "https://www.xueqiu.com/6449131893/415445643"
-  - label: "East Money — Nov 11 broker target comparison (Morgan Stanley CNY 259, Huaxing CNY 640)"
+  - label: "East Money — Nov 11 broker price view comparison (Morgan Stanley CNY 259, Huaxing CNY 640)"
     url: "https://caifuhao.eastmoney.com/news/20261111020917230131930"
   - label: "10jqka F10 — 603986 filings, Nov 30 limit-up notes, buyback CNY 1.31bn"
     url: "http://basic.10jqka.com.cn/603986/event.html"
@@ -172,10 +172,10 @@ Competition has layers. In NOR Flash the company is number two globally and numb
 - [Securities Star (FX168) — Nov 3 investor relations record](https://www.fx168news.com/article/1111767)
 - [10jqka — Nov 20 note](http://news.10jqka.com.cn/field/sr/20261121/60622691.shtml)
 - [10jqka — Nov 18 note (estimates raised)](http://news.10jqka.com.cn/field/sr/20261119/60609831.shtml)
-- [10jqka — Nov 2 Huatai buy, target CNY 454.70](https://stock.10jqka.com.cn/20261102/c681349411.shtml)
-- [10jqka — Nov 11 Orient Securities overweight](http://stock.10jqka.com.cn/20261111/c681697760.shtml)
+- [10jqka — Nov 2 Huatai positive view, CNY 454.70](https://stock.10jqka.com.cn/20261102/c681349411.shtml)
+- [10jqka — Nov 11 Orient Securities positive view](http://stock.10jqka.com.cn/20261111/c681697760.shtml)
 - [Xueqiu — Nov 4 Nomura note](https://www.xueqiu.com/6449131893/415445643)
-- [East Money — Nov 11 broker target comparison](https://caifuhao.eastmoney.com/news/20261111020917230131930)
+- [East Money — Nov 11 broker price view comparison](https://caifuhao.eastmoney.com/news/20261111020917230131930)
 - [10jqka F10 — 603986 filings and trading data](http://basic.10jqka.com.cn/603986/event.html)
 - [Laocaifu — 603986 quote and 30-session history](https://www.laocaifu.com/stock/603986/)
 - [Longbridge — 03986 H shares](https://longbridge.com/en/news/307312967)

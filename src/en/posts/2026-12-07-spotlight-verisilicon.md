@@ -2,7 +2,7 @@
 title: "China AI Spotlight · VeriSilicon — a CNY 18.569bn backlog is 14 times a quarter's revenue, and none of it is revenue yet"
 date: 2026-12-07T20:00:00+09:00
 reportKind: "spotlight"
-summary: "Third-quarter revenue of CNY 1.317bn (+2.85%) was another quarterly record, but the company still lost CNY 257m. What it does have is a backlog: CNY 18.569bn at the end of September, up 265.9% from the start of the year and 49.2% from the end of June, the twelfth consecutive quarter at a high level, of which more than CNY 15bn is follow-on production. New orders signed between January 1 and October 30 came to CNY 17.174bn, 2.88 times the whole of 2025's CNY 5.960bn, and more than 83% of them are AI compute. The catch is conversion: design orders take 9-12 months and production orders 6-18 months to reach revenue. The company targets adjusted EBITDA breakeven in the second half of 2026 and adjusted net profit breakeven for the whole of 2027. At CNY 48.095bn the market value is 17.4 times the CNY 2.758bn of equity at the end of September."
+summary: "Third-quarter revenue of CNY 1.317bn (+2.85%) was a record, but the company still lost CNY 257m. September backlog was CNY 18.569bn (+265.9% from the start of the year), and new orders through October 30 came to CNY 17.174bn, more than 83% AI compute. It targets adjusted EBITDA breakeven in the second half of 2026 and net profit breakeven for 2027."
 tickers: ["688521"]
 spotlight:
   snapshot:
@@ -124,7 +124,7 @@ sources:
 
 ## Company and position in the value chain
 
-VeriSilicon (芯原股份, `688521.SH`) was founded in Shanghai in August 2001 and listed on the STAR Market on August 18, 2020. It does not sell chips under its own brand. It supplies the IP and the design capacity that other companies use to build theirs, under a model it calls SiPaaS — Silicon Platform as a Service. The customer defines the chip; the company takes it from architecture through front-end and back-end design, software and production management. With no fab of its own, capital spending and inventory risk sit with customers and foundries, while the company concentrates on design and verification people and on its IP.
+VeriSilicon (`688521.SH`) was founded in Shanghai in August 2001 and listed on the STAR Market on August 18, 2020. It does not sell chips under its own brand. It supplies the IP and the design capacity that other companies use to build theirs, under a model it calls SiPaaS — Silicon Platform as a Service. The customer defines the chip; the company takes it from architecture through front-end and back-end design, software and production management. With no fab of its own, capital spending and inventory risk sit with customers and foundries, while the company concentrates on design and verification people and on its IP.
 
 The business has two halves. First, semiconductor IP licensing: six processor IP families — GPU, NPU, VPU, DSP, ISP and display processing — plus more than 1,700 analogue and mixed-signal IPs including interface and RF. About 60% of nine-month IP licensing revenue came from GPU, NPU and VPU. Second, custom silicon: design services build the chip, and once it enters mass production the same project generates production revenue. Design is project-based and finite; production continues as long as the customer's product sells. That is why a gap opens between backlog and revenue, and why the pipeline from design wins to production revenue is the company's central asset.
 

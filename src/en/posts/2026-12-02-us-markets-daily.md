@@ -4,7 +4,7 @@ date: 2026-12-02T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Chips carried the market into December. The S&P 500 rose 0.81% to 7,404.20, the Nasdaq 1.31% to 24,800.05 and the Dow 0.22% to 50,935.33, while the Philadelphia Semiconductor Index jumped 4.71% to 9,883.19. AMD gained 8.40% on a multiyear chip deal with Waymo, Micron 5.96% and Broadcom 5.41%, and Nvidia added 2.70% for a third straight advance. Microsoft fell 2.41% as Amazon unveiled AI rivals to Office and Brussels moved closer to designating Azure a gatekeeper. October job openings came in at 7.739 million, the highest in more than two years, pushing the 10-year yield up 13 basis points to 5.056%, and oil rose 4.7% as Middle East tensions re-escalated. After the close, Marvell beat and guided well above consensus but slipped about 2% in late trading."
+summary: "Chips carried the market into December: the S&P 500 rose 0.81% to 7,404.20, the Nasdaq 1.31% and the Dow 0.22%, while the Philadelphia Semiconductor Index jumped 4.71% to 9,883.19. AMD gained 8.40% on a multiyear chip deal with Waymo, Micron 5.96% and Broadcom 5.41%. Microsoft fell 2.41% on Amazon's AI rivals to Office. The 10-year yield rose to 5.056%."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "ANT", "MRVL", "INTC", "SNDK", "SKHY", "ASML", "PLTR", "CSCO", "OKTA", "WMT", "MPWR", "CRWD"]
 market:
   indices:
@@ -237,7 +237,7 @@ Korea moved a day ahead of New York and for a fourth session. The Kospi rose <st
 
 ### AMZN · Amazon
 
-<strong>$262.48 (+1.45%)</strong>. The cloud conference effect lasted a second day, with an in-house AI model unveiled alongside the productivity apps. The same news that hurt Microsoft was a buy case here, which explains the money moving within software. The apps are previews, though, and Google Docs has competed with Office for years without dislodging it. The real question is price: if bundling productivity into AI subscriptions becomes standard, per-seat pricing for Office comes under pressure.
+<strong>$262.48 (+1.45%)</strong>. The cloud conference effect lasted a second day, with an in-house AI model unveiled alongside the productivity apps. The same news that hurt Microsoft was a positive case here, which explains the money moving within software. The apps are previews, though, and Google Docs has competed with Office for years without dislodging it. The real question is price: if bundling productivity into AI subscriptions becomes standard, per-seat pricing for Office comes under pressure.
 
 ### GOOGL · Alphabet
 

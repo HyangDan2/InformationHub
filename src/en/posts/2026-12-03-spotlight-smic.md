@@ -2,7 +2,7 @@
 title: "China AI Spotlight · SMIC — 97.3% utilisation, CNY 7.4bn of capex and 0.5 points behind second place"
 date: 2026-12-03T20:00:00+09:00
 reportKind: "spotlight"
-summary: "Third-quarter revenue of USD 3.19bn (+33.9%), a 29.9% gross margin and 97.3% utilisation all beat company guidance. Wafer shipments passed 3m for the first time and average selling price rose 1.8%. Capex, by contrast, fell 56.5% year on year to CNY 7.423bn in the quarter. The Shanghai, Beijing, Tianjin and Shenzhen expansion projects are 95-98% complete, and a decade of spending is turning into depreciation. Two things are open: fourth-quarter gross margin is guided down to 26-28%, and TrendForce puts SMIC's second-quarter share at 5.4% against Samsung's 5.9%, a gap of half a point. The A-share closed at CNY 130.00 (-1.58%) and the H-share at HKD 53.25, leaving the two prices 187.3% apart."
+summary: "SMIC's third-quarter revenue of USD 3.19bn (+33.9%), 29.9% gross margin and 97.3% utilisation beat guidance, with wafer shipments above 3m for the first time. Fourth-quarter gross margin is guided down to 26-28%. TrendForce puts its second-quarter share at 5.4% against Samsung's 5.9%. The A-share closed at CNY 130.00 (-1.58%) and the H-share at HKD 53.25."
 tickers: ["688981"]
 spotlight:
   snapshot:
@@ -139,7 +139,7 @@ sources:
 
 ## Company and position in the value chain
 
-SMIC (中芯国际, `688981.SH` / `00981.HK`) is based in Shanghai and is the largest semiconductor foundry in mainland China. It marked its 25th anniversary in 2025. Its products are 8-inch and 12-inch wafers for power management (BCD), analogue, specialty memory, MCUs and mid-to-high-end display drivers, which is to say mature processes. There are some lines at 14nm and below, but the weight of revenue is mature, so results track the smartphone and consumer cycle, automotive and industrial analogue demand, and the pace of localisation inside China.
+SMIC (`688981.SH` / `00981.HK`) is based in Shanghai and is the largest semiconductor foundry in mainland China. It marked its 25th anniversary in 2025. Its products are 8-inch and 12-inch wafers for power management (BCD), analogue, specialty memory, MCUs and mid-to-high-end display drivers, which is to say mature processes. There are some lines at 14nm and below, but the weight of revenue is mature, so results track the smartphone and consumer cycle, automotive and industrial analogue demand, and the pace of localisation inside China.
 
 The scale came the hard way. 2025 revenue was <strong>USD 9.327bn</strong> (+16.2%), or CNY 67.323bn, with net profit attributable to shareholders of USD 685m (+39.0%). Wafer sales rose 20.9% to 9.697m wafers (8-inch equivalent) while the average selling price fell to USD 907 from USD 933. Growth came from volume. Year-end monthly capacity was 1.0588m wafers and utilisation rose 8 points to 93.5%, and gross margin improved 3 points to 22% despite a large increase in depreciation. By region, 85.6% of revenue came from China, 11.6% from the US and 2.8% from Eurasia; by application, consumer was 43.2%, smartphones 23.1%, PCs and tablets 14.8%, industrial and automotive 11.0% and connectivity and wearables 7.9%. 12-inch wafers were 77.1% and 8-inch 22.9%.
 

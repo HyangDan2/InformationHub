@@ -4,7 +4,7 @@ date: 2026-12-04T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Broadcom closed at $344.08 on December 3, up 1.09%. Fiscal third-quarter revenue was $29.59 billion, up 86% from a year earlier, and AI semiconductor revenue reached $16.7 billion, up 221% and 56% of the total. Guidance for the fourth quarter is $34.8 billion, of which AI is $21.7 billion. The company sees AI revenue of $115 billion in fiscal 2027 and $230 billion in fiscal 2028. The catch is that all of it runs through six customers. On November 20 a report that Google had cut 2027 TPU 8i orders by about 20% sent the stock down 12.12%; it has since recovered most of that. December 9 is where the $21.7 billion quarterly AI guide and the $115 billion outlook have to be repeated. Gross margin is coming down from 78% to 73%."
+summary: "Broadcom closed at $344.08 on December 3, up 1.09%. Fiscal third-quarter revenue was $29.59 billion (+86%) and AI semiconductor revenue $16.7 billion (+221%), 56% of the total. Fourth-quarter guidance is $34.8 billion with AI at $21.7 billion, and the company sees fiscal 2027 AI revenue of $115 billion, all through six customers. December 9 is the next test."
 tickers: ["AVGO", "GOOGL", "META", "AMZN", "MSFT", "NVDA", "AMD", "MU", "TSM"]
 spotlight:
   snapshot:
@@ -114,7 +114,7 @@ sources:
     url: "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-sliding-today-93CH-5042272"
   - label: "Bloomberg (Yahoo Finance) — Broadcom predicts surge in AI chip sales over next two years"
     url: "https://sg.finance.yahoo.com/news/broadcom-predicts-surge-ai-chip-190237314.html"
-  - label: "Investing.com — Broadcom just replaced Nvidia as Morgan Stanley's top chip pick"
+  - label: "Investing.com — Broadcom replaces Nvidia in Morgan Stanley's chip view"
     url: "https://www.investing.com/analysis/broadcom-just-replaced-nvidia-as-morgan-stanleys-top-chip-pickheres-why-200692753"
   - label: "Yahoo Finance — Broadcom stock jumps on potential new Google chip win through 2031"
     url: "https://finance.yahoo.com/technology/articles/broadcom-stock-jumps-potential-google-160307534.html"
@@ -146,7 +146,7 @@ Cash goes back to shareholders. The quarterly dividend is $0.65, or $2.60 a year
 
 The stock closed at <strong>$344.08 (+1.09%)</strong> on December 3. It opened at $343.57, reached $345.67, fell to $337.81 and finished higher on volume of 15.52 million shares. That is the continuation of a retracement from November 20, when Ming-Chi Kuo of TF International said his survey showed Google cutting 2027 shipments of Broadcom-designed TPU 8i by about 1 million units, roughly 20%, with most of the cut in the pricier 8i Max, and shifting to MediaTek-designed 8t. On a day the chip index fell 8%, Broadcom closed <strong>12.12% lower at $304.65</strong>. Neither company confirmed the report.
 
-The rebound came ten days later. On December 1 a note projecting that the Google relationship runs to at least 2031 and that Broadcom is likely to win work on the v10i Merope processor lifted the shares 5.4%. On December 2, Morgan Stanley was reported to have named Broadcom its top chip pick in place of Nvidia, and the stock closed flat. It added 1.09% on December 3, about 13% above the November 20 close.
+The rebound came ten days later. On December 1 a note projecting that the Google relationship runs to at least 2031 and that Broadcom is likely to win work on the v10i Merope processor lifted the shares 5.4%. On December 2, Morgan Stanley was reported to have named Broadcom its favored chip name in place of Nvidia, and the stock closed flat. It added 1.09% on December 3, about 13% above the November 20 close.
 
 Competition works at different layers. Nvidia's GPUs remain the standard for training and general inference, with the Vera Rubin ramp due in 2027; what Broadcom sells is less a substitute than a complement. Its claim is that a chip designed around one model runs the same work at half the cost of a GPU, and that OpenAI's Jalapeño beats Grace Blackwell Ultra on inference and is comparable to Vera Rubin. At the same time a second supplier is growing inside the customer base: Google is building MediaTek into a TPU 8t supplier while Broadcom answers with design speed, shipping v8i into production ahead of v8t.
 
@@ -180,7 +180,7 @@ The last is rates and the multiple. 35.3 times is calculated with the 10-year at
 - [stockanalysis.com — Broadcom falls 11% after an analyst says Google cut 2027 orders for its TPU 8i chips](https://stockanalysis.com/news/broadcom-falls-google-tpu-cut-mediatek/)
 - [Investing.com — Why is Broadcom stock sliding today?](https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-sliding-today-93CH-5042272)
 - [Bloomberg (Yahoo Finance) — Broadcom predicts surge in AI chip sales over next two years](https://sg.finance.yahoo.com/news/broadcom-predicts-surge-ai-chip-190237314.html)
-- [Investing.com — Broadcom just replaced Nvidia as Morgan Stanley's top chip pick](https://www.investing.com/analysis/broadcom-just-replaced-nvidia-as-morgan-stanleys-top-chip-pickheres-why-200692753)
+- [Investing.com — Broadcom replaces Nvidia in Morgan Stanley's chip view](https://www.investing.com/analysis/broadcom-just-replaced-nvidia-as-morgan-stanleys-top-chip-pickheres-why-200692753)
 - [Yahoo Finance — Broadcom stock jumps on potential new Google chip win through 2031](https://finance.yahoo.com/technology/articles/broadcom-stock-jumps-potential-google-160307534.html)
 - [Trefis (Yahoo Finance) — Two reasons to stay away from Broadcom stock now](https://finance.yahoo.com/markets/stocks/articles/two-reasons-stay-away-broadcom-150833425.html)
 - [stockanalysis.com — Broadcom (AVGO) stock price history](https://stockanalysis.com/stocks/avgo/history/)

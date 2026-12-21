@@ -4,7 +4,7 @@ date: 2026-12-03T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Nvidia closed at $151.72 on December 2, down 3.16%. Third-quarter revenue rose 103% to $115.8 billion and data centre revenue reached $107.6 billion, yet the stock sits 37.7% below its 52-week high and under both its 50-day and 200-day averages. Lawmakers said after Tuesday's 11-hour closed-door House interviews that Jensen Huang acknowledged some chips had been diverted to China, and he faces a public Senate hearing on December 3. The company announced a multiyear inference partnership with Cerebras on December 1; fourth-quarter guidance is $130 billion with gross margin falling to 71-72%; and supply commitments rose to $390 billion from $279 billion."
+summary: "Nvidia closed at $151.72 on December 2, down 3.16%, as third-quarter revenue rose 103% to $115.8 billion and data centre revenue reached $107.6 billion. The stock sits 37.7% below its 52-week high. Lawmakers said Jensen Huang acknowledged some chips had been diverted to China; he faces a Senate hearing on December 3. Fourth-quarter guidance is $130 billion."
 tickers: ["NVDA", "AMZN", "MSFT", "GOOGL", "META", "ORCL", "TSM", "AMD", "AVGO", "MU"]
 spotlight:
   snapshot:

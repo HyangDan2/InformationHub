@@ -4,7 +4,7 @@ date: 2026-12-01T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Semiconductors carried the index again on the last trading day of November. The S&P 500 rose 0.65% to 7,344.73, the Nasdaq 1.45% to 24,479.21 and the Dow 0.10% to 50,823.73, while the SOX jumped 2.74% to 9,438.71. Alphabet added 7.35% after Morgan Stanley put it on its buy list, with Micron up 6.73%, Seagate 10.58%, Western Digital 10.11% and Anthropic 15.86%. A higher index was not a broader market, though: decliners outnumbered advancers inside the S&P 500 by 1.6 to one, and the index stopped one point short of its 200-day average. For November the S&P fell 3.1%, the Nasdaq 3.8% and the Dow 1.8%."
+summary: "Semiconductors carried the index on November's last session: the S&P 500 rose 0.65% to 7,344.73, the Nasdaq 1.45% and the Dow 0.10%, while the SOX jumped 2.74% to 9,438.71. Alphabet added 7.35% after Morgan Stanley added it to its preferred list. Decliners still outnumbered advancers inside the S&P 500 by 1.6 to one. November closed with the S&P down 3.1%."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "ANT", "STX", "WDC", "SNDK", "PANW", "CRWD", "NET", "CRWV", "NBIS", "ORCL", "DELL", "BE", "SKHY", "QCOM", "PLTR"]
 market:
   indices:
@@ -62,7 +62,7 @@ watchlistStatus:
     tone: "up"
     pct: 7.35
     close: 295.16
-    note: "Added to Morgan Stanley's buy list"
+    note: "Added to Morgan Stanley's preferred list"
   - code: "META"
     status: "Flat"
     tone: "flat"
@@ -119,7 +119,7 @@ watchItems:
   - tag: "Earnings"
     tone: "next"
     title: "Broadcom on December 9, Micron on December 17 — the two numbers that test this rally"
-    detail: "Broadcom reports fiscal fourth-quarter results on December 9, and Monday's 3.83% gain was partly a position ahead of it. Morgan Stanley moved its top semiconductor pick from Nvidia to Broadcom with a $505 target because Google is less than 40% of its 2027 AI revenue estimate and because the China and open-weight model risk is smaller. That report is where the reported Google TPU order cuts and the size of the Anthropic exposure get tested. Micron reports on December 17 and has to fill a $61.5 billion guide; the stock closed at $690.46, close to erasing its November slide, and a $35.2 billion buyback starts on December 9."
+    detail: "Broadcom reports fiscal fourth-quarter results on December 9, and Monday's 3.83% gain was partly a position ahead of it. Morgan Stanley moved its top semiconductor pick from Nvidia to Broadcom with a $505 price view because Google is less than 40% of its 2027 AI revenue estimate and because the China and open-weight model risk is smaller. That report is where the reported Google TPU order cuts and the size of the Anthropic exposure get tested. Micron reports on December 17 and has to fill a $61.5 billion guide; the stock closed at $690.46, close to erasing its November slide, and a $35.2 billion buyback starts on December 9."
     when: "Dec 9 · Dec 17"
   - tag: "Flows"
     tone: "flat"
@@ -147,9 +147,9 @@ sources:
     url: "https://www.streetinsider.com/Market+Check/Wall+Street+ends+up%2C+led+by+rebounding+Alphabet%2C+other+AI+stocks/27410247.html"
   - label: "Kiplinger — Stocks Close Out Volatile November With a Win"
     url: "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"
-  - label: "Investing.com — Morgan Stanley sees 'go time' for U.S. stocks, adds these stocks to buy list"
+  - label: "Investing.com — Morgan Stanley sees 'go time' for U.S. stocks, adds these stocks to preferred list"
     url: "https://www.investing.com/news/stock-market-news/morgan-stanley-sees-go-time-for-us-stocks-adds-these-stocks-to-buy-list-5055432"
-  - label: "Investing.com — Morgan Stanley just picked Broadcom over Nvidia as its new Top Pick"
+  - label: "Investing.com — Morgan Stanley just picked Broadcom over Nvidia in its chip view"
     url: "https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390"
   - label: "Nasdaq — PHLX Semiconductor (SOX) history, 2026-11-30"
     url: "https://indexes.nasdaqomx.com/Index/History/SOX"
@@ -231,7 +231,7 @@ Korea moved first and moved furthest. The Kospi closed at <strong>5,221.17</stro
 
 ### GOOGL · Alphabet
 
-<strong>$295.16 (+7.35%)</strong>. The stock is 12.4% above the 52-week low of $262.73 set on November 25, and still 27.8% below the May 18 high of $408.61, on volume of 58.07 million shares against a 30-day average of 45.2 million. The trigger came from outside the company: Morgan Stanley's Michael Wilson added Alphabet to the bank's Fresh Money Buy List and wrote that it is time to buy. Company news lined up behind it. Google DeepMind chief Koray Kavukcuoglu told the Financial Times on the 29th that recursive self-improvement drove the lab's recent gains, and that Gemini 4 Neon, released November 18, has set daily usage records in Antigravity and the Gemini app. Alphabet already pays SpaceX $920 million a month for compute and is reported to be interested in renting more. This issue's spotlight covers the company in full.
+<strong>$295.16 (+7.35%)</strong>. The stock is 12.4% above the 52-week low of $262.73 set on November 25, and still 27.8% below the May 18 high of $408.61, on volume of 58.07 million shares against a 30-day average of 45.2 million. The trigger came from outside the company: Morgan Stanley's Michael Wilson added Alphabet to the bank's Fresh Money preferred list and wrote that buying conditions were in place. Company news lined up behind it. Google DeepMind chief Koray Kavukcuoglu told the Financial Times on the 29th that recursive self-improvement drove the lab's recent gains, and that Gemini 4 Neon, released November 18, has set daily usage records in Antigravity and the Gemini app. Alphabet already pays SpaceX $920 million a month for compute and is reported to be interested in renting more. This issue's spotlight covers the company in full.
 
 ### NVDA · Nvidia
 
@@ -259,7 +259,7 @@ Korea moved first and moved furthest. The Kospi closed at <strong>5,221.17</stro
 
 ### AVGO · Broadcom
 
-<strong>$324.30 (+3.83%)</strong>. Morgan Stanley's Joseph Moore moved his top semiconductor pick from Nvidia to Broadcom with a $505 target, 61.7% above Friday's close. The case has three parts: Google is less than 40% of the bank's 2027 AI revenue estimate, so customer concentration is lower than feared; exposure to China and Chinese open-weight models is minimal; and the stock trades below 12 times the bank's fiscal 2028 non-GAAP estimate. Moore wrote that "recent stories about weakness in builds are categorically false" and that supply-chain checks show continued strength. Bank of America kept its buy rating and $460 target. Fiscal fourth-quarter results on December 9 test the assumptions, including the reported Google TPU order cuts.
+<strong>$324.30 (+3.83%)</strong>. Morgan Stanley's Joseph Moore moved his top semiconductor pick from Nvidia to Broadcom with a $505 price view, 61.7% above Friday's close. The case has three parts: Google is less than 40% of the bank's 2027 AI revenue estimate, so customer concentration is lower than feared; exposure to China and Chinese open-weight models is minimal; and the stock trades below 12 times the bank's fiscal 2028 non-GAAP estimate. Moore wrote that "recent stories about weakness in builds are categorically false" and that supply-chain checks show continued strength. Bank of America kept a positive view and a $460 price view. Fiscal fourth-quarter results on December 9 test the assumptions, including the reported Google TPU order cuts.
 
 ### AMD · Advanced Micro Devices
 
@@ -267,11 +267,11 @@ Korea moved first and moved furthest. The Kospi closed at <strong>5,221.17</stro
 
 ### MU · Micron
 
-<strong>$690.46 (+6.73%)</strong>. Two sessions of sharp gains have nearly erased a 28.9% November decline. KB Securities expects Samsung, SK hynix and Micron to put <strong>32%</strong> of their DRAM wafers into high-bandwidth memory in 2027, up from 22% this year, which leaves less capacity for conventional PC and server memory. The same note says customers are already securing 2028 and 2029 volumes through prepayments and long-term agreements. Micron holds 26 strategic customer agreements with multi-year purchase or payment obligations, and a $35.2 billion buyback begins December 9. Nvidia's supply commitments, which rose to $390 billion, were driven mainly by multiyear memory purchases. The other side: UBS cut its target to $1,100 from $1,625 while keeping a buy, and BNP Paribas Exane downgraded the stock to neutral with a $775 target on oversupply risk through 2028. Fiscal first-quarter results on December 17 have to fill a $61.5 billion guide.
+<strong>$690.46 (+6.73%)</strong>. Two sessions of sharp gains have nearly erased a 28.9% November decline. KB Securities expects Samsung, SK hynix and Micron to put <strong>32%</strong> of their DRAM wafers into high-bandwidth memory in 2027, up from 22% this year, which leaves less capacity for conventional PC and server memory. The same note says customers are already securing 2028 and 2029 volumes through prepayments and long-term agreements. Micron holds 26 strategic customer agreements with multi-year purchase or payment obligations, and a $35.2 billion buyback begins December 9. Nvidia's supply commitments, which rose to $390 billion, were driven mainly by multiyear memory purchases. The other side: UBS cut its price view to $1,100 from $1,625 while keeping a positive stance, and BNP Paribas Exane moved to a neutral view with a $775 price view on oversupply risk through 2028. Fiscal first-quarter results on December 17 have to fill a $61.5 billion guide.
 
 ### TSM · TSMC
 
-<strong>$365.01 (+3.30%)</strong>. Morgan Stanley put TSMC on its buy list alongside Broadcom. The ADR rose with Taipei and traded as high as $369.69. There is still no confirmation that AI chip orders have actually been cut. The report that a Gigabyte-built Blackwell rack turned up in Shanghai is a more direct issue for Taiwanese server assemblers than for the foundry, because it points at export-control risk in the assembly layer.
+<strong>$365.01 (+3.30%)</strong>. Morgan Stanley put TSMC on its preferred list alongside Broadcom. The ADR rose with Taipei and traded as high as $369.69. There is still no confirmation that AI chip orders have actually been cut. The report that a Gigabyte-built Blackwell rack turned up in Shanghai is a more direct issue for Taiwanese server assemblers than for the foundry, because it points at export-control risk in the assembly layer.
 
 ### ANT · Anthropic
 
@@ -305,7 +305,7 @@ Qualcomm dropped <strong>4.76%</strong> to $170.73, among the worst in the S&P 5
 - [Reuters (StreetInsider) — Wall Street ends up, led by rebounding Alphabet](https://www.streetinsider.com/Market+Check/Wall+Street+ends+up%2C+led+by+rebounding+Alphabet%2C+other+AI+stocks/27410247.html)
 - [Kiplinger — Stocks Close Out Volatile November With a Win](https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today)
 - [Investing.com — Morgan Stanley sees 'go time' for U.S. stocks](https://www.investing.com/news/stock-market-news/morgan-stanley-sees-go-time-for-us-stocks-adds-these-stocks-to-buy-list-5055432)
-- [Investing.com — Morgan Stanley picks Broadcom over Nvidia as Top Pick](https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390)
+- [Investing.com — Morgan Stanley picks Broadcom over Nvidia in its chip view](https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390)
 - [Nasdaq — PHLX Semiconductor (SOX) history, 2026-11-30](https://indexes.nasdaqomx.com/Index/History/SOX)
 - [Yahoo Finance — CBOE Volatility Index history](https://finance.yahoo.com/quote/%5EVIX/history/)
 - [CNBC — 10-year Treasury yield steady on final November trading day](https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html)
