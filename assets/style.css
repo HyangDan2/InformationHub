@@ -433,8 +433,8 @@ body.drawer-open .hd2-share-toggle { opacity: 0; pointer-events: none; }
 /* ---------- post ---------- */
 .post { padding-block: 44px 70px; }
 .post-header { padding-bottom: 34px; border-bottom: 1px solid var(--border); }
-.post-header h1 { margin: 20px 0 0; max-width: 24ch; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.12; letter-spacing: -.045em; word-break: keep-all; overflow-wrap: break-word; }
-.post-summary { margin: 20px 0 0; max-width: 60ch; color: var(--text-body); font-size: 16px; line-height: 1.8; word-break: keep-all; overflow-wrap: break-word; }
+.post-header h1 { margin: 20px 0 0; max-width: none; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.16; letter-spacing: -.04em; word-break: keep-all; overflow-wrap: break-word; }
+.post-summary { margin: 20px 0 0; max-width: none; color: var(--text-body); font-size: 17px; line-height: 1.72; word-break: keep-all; overflow-wrap: break-word; }
 .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 26px; color: var(--text-secondary); font-family: var(--mono); font-size: 11px; letter-spacing: .05em; }
 .post-tags { display: inline-flex; flex-wrap: wrap; gap: 10px; }
 .tag { color: var(--accent-hover); }
