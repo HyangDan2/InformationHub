@@ -63,6 +63,16 @@ npm run build        # or: node build.mjs
 
 `build.mjs` installs `src/node_modules` on first run, runs Eleventy, then replaces the published files at the repository root. Generated files are never committed from `src/_site/`.
 
+### Quality check
+
+```bash
+node scripts/check-post-quality.mjs                 # all reports (warnings)
+node scripts/check-post-quality.mjs --date 2026-12-21
+node scripts/check-post-quality.mjs --date 2026-12-21 --strict  # exit 1 on warning
+```
+
+It warns when a Korean `summary` exceeds 180 characters or Hanzi (`[\u4e00-\u9fff]`) remains outside URLs. `build.mjs` runs the same check for today's posts without failing the build.
+
 ### Add a report
 
 Drop a Markdown file into `src/posts/`, named `<date>-chinaai-daily.md`, and its English edition into `src/en/posts/` with the same file name:
