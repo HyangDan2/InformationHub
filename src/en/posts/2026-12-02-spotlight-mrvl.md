@@ -4,7 +4,7 @@ date: 2026-12-02T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Marvell reported fiscal third-quarter revenue of $3.155 billion, up 52% from a year earlier, and non-GAAP earnings of $1.11 a share. Data centre revenue rose 75% to $2.650 billion, or 84% of the total, and fourth-quarter guidance of $3.9 billion plus or minus 5% and $1.47 of earnings plus or minus 9 cents came in 4% to 8% above consensus. The company also raised, again, the roughly $20 billion fiscal 2028 revenue outlook it set at its October investor day. Yet the stock closed 6.03% higher at $153.67 and slipped about 2% after hours. Gross margin fell to 58.4% from 59.7% a year earlier, and the $115 billion all-stock acquisition of Lumentum is unfinished, leaving the questions of dilution and integration open. The stock fell 26% in November and is up 80% this year."
+summary: "Marvell reported fiscal third-quarter revenue of $3.155 billion (+52%) and non-GAAP earnings of $1.11 a share, and guided the fourth quarter 4% to 8% above consensus. Data centre revenue rose 75% to $2.650 billion. Gross margin fell to 58.4%, and the $115 billion acquisition of Lumentum is unfinished. The stock closed 6.03% higher at $153.67."
 tickers: ["MRVL", "LITE", "AVGO", "NVDA", "AMD", "MU", "TSM", "GOOGL", "AMZN", "MSFT", "META", "ANET", "CRDO", "ALAB", "COHR"]
 spotlight:
   snapshot:
@@ -68,7 +68,7 @@ watchItems:
   - tag: "Flows"
     tone: "down"
     title: "Options priced a 10% move; the reaction was 2%"
-    detail: "Ahead of the print, options implied a move of about 10.7%, against an average absolute reaction of 9.9% over the last four reports. The result was about 2% after hours. In August the stock fell 10.3% after a beat, so this name has been trading on guidance, dilution and margin rather than on the quarter. Morgan Stanley cut its target to $196 from $300, Susquehanna to $225 and Cantor to $200; RBC kept $250. The $295-305 average target still contains pre-cut numbers and should be read with care."
+    detail: "Ahead of the print, options implied a move of about 10.7%, against an average absolute reaction of 9.9% over the last four reports. The result was about 2% after hours. In August the stock fell 10.3% after a beat, so this name has been trading on guidance, dilution and margin rather than on the quarter. Morgan Stanley cut its price view to $196 from $300, Susquehanna to $225 and Cantor to $200; RBC kept $250. The $295-305 average view still contains pre-cut numbers and should be read with care."
     when: "Late February 2027 next report"
   - tag: "Share price"
     tone: "flat"
@@ -105,7 +105,7 @@ sources:
     url: "https://www.asktraders.com/analysis/marvell-stock-slips-despite-guiding-revenue-above-forecasts/"
   - label: "TipRanks — Marvell stock slips after topping Q3 estimates and guidance"
     url: "https://www.tipranks.com/news/marvell-stock-slips-after-topping-q3-estimates-and-guidance"
-  - label: "TipRanks — Marvell Q3 earnings preview and analyst targets"
+  - label: "TipRanks — Marvell Q3 earnings preview and analyst estimates"
     url: "https://www.tipranks.com/news/marvell-q3-earnings-preview-heres-what-analysts-and-options-traders-expect"
   - label: "Tradingpedia — Marvell faces split Wall Street signals before Q3"
     url: "https://www.tradingpedia.com/2026/12/01/marvell-faces-split-wall-street-signals-before-q3/"
@@ -157,7 +157,7 @@ The Lumentum paperwork also came out. The company filed its Form S-4 registratio
 
 Competition has intensified. Broadcom is exploring up to $50 billion of financing to support OpenAI's custom chip purchases and has backstopped $42 billion for Anthropic, underwriting customers' purchasing power and taking their financial risk in exchange for orders. Marvell has taken the other position: not tied to one customer but working with all of them. Its chief executive has described the company as "the Switzerland of this entire market." The price of that position is a thin buffer when one customer's orders slow. Data centre was 84% of revenue, and within it a handful of hyperscaler custom programmes matter most; the company itself lists reliance on a few customers as a risk in the S-4.
 
-Flows were part of Tuesday too. Analysts had cut targets into the print: Morgan Stanley to $196 from $300 (equal weight), Susquehanna to $225 (buy) and Cantor to $200, while RBC kept $250. The $295-305 average target still contains pre-cut numbers and should be read with care. November's 26% decline was those cuts, dilution worry and the AI capex debate arriving together.
+Flows were part of Tuesday too. Analysts had cut price views into the print: Morgan Stanley to $196 from $300 (neutral), Susquehanna to $225 (positive) and Cantor to $200, while RBC kept $250. The $295-305 average view still contains pre-cut numbers and should be read with care. November's 26% decline was those cuts, dilution worry and the AI capex debate arriving together.
 
 That is the quarter and the day. In one sentence: growth is proven and the cost of that growth is still being calculated. Revenue growth has accelerated for five quarters, fourth-quarter guidance is more than 4% above consensus, and the fiscal 2028 outlook was raised again two months after it was set. Three questions remain.
 
@@ -189,7 +189,7 @@ This stock is the AI capex debate in miniature. When hyperscalers spend more on 
 - [Reuters (StreetInsider) — Marvell forecasts quarterly revenue largely above estimates](https://www.streetinsider.com/Reuters/Marvell+forecasts+quarterly+revenue+largely+above+estimates/27421965.html)
 - [AskTraders — Marvell stock slips despite guiding revenue above forecasts](https://www.asktraders.com/analysis/marvell-stock-slips-despite-guiding-revenue-above-forecasts/)
 - [TipRanks — Marvell stock slips after topping Q3 estimates and guidance](https://www.tipranks.com/news/marvell-stock-slips-after-topping-q3-estimates-and-guidance)
-- [TipRanks — Marvell Q3 earnings preview and analyst targets](https://www.tipranks.com/news/marvell-q3-earnings-preview-heres-what-analysts-and-options-traders-expect)
+- [TipRanks — Marvell Q3 earnings preview and analyst estimates](https://www.tipranks.com/news/marvell-q3-earnings-preview-heres-what-analysts-and-options-traders-expect)
 - [Tradingpedia — Marvell faces split Wall Street signals before Q3](https://www.tradingpedia.com/2026/12/01/marvell-faces-split-wall-street-signals-before-q3/)
 - [Marvell — NVIDIA AI ecosystem expands as Marvell joins through NVLink Fusion](https://www.marvell.com/company/newsroom/nvidia-ai-ecosystem-expands-marvell-joins-forces-through-nvlink-fusion.html)
 - [Tom's Hardware — Nvidia invests $2 billion in Marvell](https://www.tomshardware.com/tech-industry/nvidia-invests-2-billion-in-marvell-to-deepen-nvlink-fusion-partnership)

@@ -4,7 +4,7 @@ date: 2026-12-03T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Wednesday's session was better inside than at the index level. The S&P 500 slipped 0.04% to 7,401.26 and the Nasdaq 0.45% to 24,689.01, while the Dow rose 0.63% to 51,257.32 and the SOX fell 2.59% to 9,626.80. Within the S&P 500, advancers outnumbered decliners 1.9 to one. What held the index down was Nvidia (-3.16%) and Alphabet (-2.78%), the day after lawmakers said Jensen Huang acknowledged under oath that some Nvidia chips had been diverted to China, and the day before his public Senate hearing. The Dow was carried by healthcare (+1.7%), led by Amgen (+3.38%) after a Wells Fargo upgrade. The 10-year yield rose to 5.08%, above 5% for a second session, and the dollar index reached 104.85, its highest since March 2025."
+summary: "The session was better inside than at the index level: the S&P 500 slipped 0.04% to 7,401.26 and the Nasdaq 0.45%, while the Dow rose 0.63% and the SOX fell 2.59%, with advancers outnumbering decliners 1.9 to one. Nvidia (-3.16%) and Alphabet (-2.78%) held the index down, while Amgen (+3.38%) led the Dow after Wells Fargo raised its view."
 tickers: ["NVDA", "GOOGL", "META", "AAPL", "AMZN", "TSLA", "MSFT", "AVGO", "AMD", "MU", "TSM", "MRVL", "AMGN", "PLTR", "SNDK", "HPE", "RKT", "SNOW", "FIVE", "ARE", "GTLB", "NWL"]
 market:
   indices:
@@ -119,7 +119,7 @@ watchItems:
   - tag: "Earnings"
     tone: "next"
     title: "Broadcom on December 9, Micron on December 17 — the two numbers that test the chip rebound"
-    detail: "Broadcom reports fiscal fourth-quarter results on December 9. Its stock reached $341.86 on December 1, up 5.42%, and gave back 0.44% on Wednesday while investors waited. Morgan Stanley moved its top pick from Nvidia to Broadcom with a $505 target, and the December 9 report is where the question of whether Google has cut TPU orders gets answered. Micron reports on December 17 and has to show it can meet its $61.5 billion guidance. The stock touched $759.72 intraday on Wednesday and closed at $719.51; its $35.2 billion buyback begins December 9. Even good numbers from both may not set a direction while the SOX swings from +4.71% on December 1 to -2.59% on December 2."
+    detail: "Broadcom reports fiscal fourth-quarter results on December 9. Its stock reached $341.86 on December 1, up 5.42%, and gave back 0.44% on Wednesday while investors waited. Morgan Stanley moved its top chip pick from Nvidia to Broadcom with a $505 price view, and the December 9 report is where the question of whether Google has cut TPU orders gets answered. Micron reports on December 17 and has to show it can meet its $61.5 billion guidance. The stock touched $759.72 intraday on Wednesday and closed at $719.51; its $35.2 billion buyback begins December 9. Even good numbers from both may not set a direction while the SOX swings from +4.71% on December 1 to -2.59% on December 2."
     when: "Dec 9 · Dec 17"
   - tag: "Flows"
     tone: "flat"
@@ -145,7 +145,7 @@ sources:
     url: "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
   - label: "CNBC — Senate banking chair 'prepared to compel' Lutnick to testify on Nvidia"
     url: "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
-  - label: "CNBC — Amgen stock upgraded by Wells Fargo, target raised to $550"
+  - label: "CNBC — Wells Fargo raises Amgen view to positive, price objective $550"
     url: "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html"
   - label: "CNBC — Macy's earnings Q3 2026"
     url: "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
@@ -181,7 +181,7 @@ sources:
 
 The S&P 500 finished at <strong>7,401.26</strong>, down 0.04% or 2.94 points. The Nasdaq Composite fell 0.45% to <strong>24,689.01</strong>, while the Dow rose <strong>0.63%</strong>, or 321.99 points, to <strong>51,257.32</strong>. This was less three markets moving apart than money moving inside one. The weight was in semiconductors, and semiconductors went the other way: the Philadelphia Semiconductor Index fell <strong>2.59%</strong>, or 256.39 points, to <strong>9,626.80</strong>, after rising 4.71% to 9,883.19 the previous session. It traded as low as 9,498.89.
 
-The story of the day was breadth, not the index. Within the S&P 500, <strong>advancing issues outnumbered declining ones 1.9 to one</strong>. Healthcare rose <strong>1.7%</strong> and led the sectors, with Amgen up <strong>3.38%</strong> after Wells Fargo lifted it to overweight. That is where the Dow's gain came from. What held the index down was a handful of mega-caps: Nvidia fell 3.16% and Alphabet 2.78%, and those two were enough to decide the S&P and the Nasdaq. The S&P 500 posted 15 new highs and no new lows, while the Nasdaq recorded 79 new highs against 92 new lows. The index was heavy because one part of the market was, not because the market was.
+The story of the day was breadth, not the index. Within the S&P 500, <strong>advancing issues outnumbered declining ones 1.9 to one</strong>. Healthcare rose <strong>1.7%</strong> and led the sectors, with Amgen up <strong>3.38%</strong> after Wells Fargo raised its view to positive. That is where the Dow's gain came from. What held the index down was a handful of mega-caps: Nvidia fell 3.16% and Alphabet 2.78%, and those two were enough to decide the S&P and the Nasdaq. The S&P 500 posted 15 new highs and no new lows, while the Nasdaq recorded 79 new highs against 92 new lows. The index was heavy because one part of the market was, not because the market was.
 
 Trading was light. Volume on U.S. exchanges was <strong>16.7 billion shares</strong> against a 20-day average of 20.1 billion. This was a session in which nobody wanted to add risk ahead of a catalyst. The S&P 500 is up about 8% for the year, with Apple the largest single contributor to the gain and Nvidia the largest drag. That dependence on two names will still be there next month.
 
@@ -199,7 +199,7 @@ Korea moved first and moved further. The Kospi rose <strong>1.22%</strong>, or 6
 
 ### GOOGL · Alphabet
 
-<strong>$291.63 (-2.78%)</strong>. It opened at $298.69 from a previous close of $299.98, touched $299.94 and fell to $290.80, on volume of 33.46 million shares. Three strands pulled it down. The company said on December 2 that it will spend <strong>$17 billion</strong> on a data centre campus in Columbia County, Georgia, its second $17 billion project after Wyoming last month, just as the state's incoming Democratic governor proposes a moratorium on new data centres. Legal risk stacked up: parents in eight states filed a federal suit in Texas seeking to remove Gemini from Google's classroom products, about 40 House Democrats asked the Justice Department and the FTC on December 1 to investigate the tying of AI features to Search in schools, and Pomerantz disclosed a securities class action the same day. There was a counterweight: Baird raised its target to $383 on external TPU sales, and Jefferies kept a $400 target and a buy.
+<strong>$291.63 (-2.78%)</strong>. It opened at $298.69 from a previous close of $299.98, touched $299.94 and fell to $290.80, on volume of 33.46 million shares. Three strands pulled it down. The company said on December 2 that it will spend <strong>$17 billion</strong> on a data centre campus in Columbia County, Georgia, its second $17 billion project after Wyoming last month, just as the state's incoming Democratic governor proposes a moratorium on new data centres. Legal risk stacked up: parents in eight states filed a federal suit in Texas seeking to remove Gemini from Google's classroom products, about 40 House Democrats asked the Justice Department and the FTC on December 1 to investigate the tying of AI features to Search in schools, and Pomerantz disclosed a securities class action the same day. There was a counterweight: Baird raised its price view to $383 on external TPU sales, and Jefferies kept a $400 price view and a positive stance.
 
 ### META · Meta Platforms
 
@@ -223,7 +223,7 @@ Korea moved first and moved further. The Kospi rose <strong>1.22%</strong>, or 6
 
 ### AVGO · Broadcom
 
-<strong>$340.36 (-0.44%)</strong>. It paused after rising 5.42% to $341.86 a day earlier, trading between $343.88 and $334.93. Fiscal fourth-quarter results on December 9 are the next catalyst. Morgan Stanley's move to a $505 target and a top-pick rating rested on Google being less than 40% of its 2027 AI revenue estimate and on limited China and open-model risk.
+<strong>$340.36 (-0.44%)</strong>. It paused after rising 5.42% to $341.86 a day earlier, trading between $343.88 and $334.93. Fiscal fourth-quarter results on December 9 are the next catalyst. Morgan Stanley's move to a $505 price view and a top chip pick rested on Google being less than 40% of its 2027 AI revenue estimate and on limited China and open-model risk.
 
 ### AMD · Advanced Micro Devices
 
@@ -231,19 +231,19 @@ Korea moved first and moved further. The Kospi rose <strong>1.22%</strong>, or 6
 
 ### MU · Micron
 
-<strong>$719.51 (-1.65%)</strong>. It traded as high as <strong>$759.72</strong> and closed at $719.51, giving back 5.3% from the intraday high, though it has recovered most of November's decline. Fiscal first-quarter results on December 17 are where it has to meet its $61.5 billion guidance, and the $35.2 billion buyback starts December 9. UBS cutting its target to $1,100 from $1,625 and BNP Paribas downgrading to neutral on 2028 oversupply risk remain on the other side.
+<strong>$719.51 (-1.65%)</strong>. It traded as high as <strong>$759.72</strong> and closed at $719.51, giving back 5.3% from the intraday high, though it has recovered most of November's decline. Fiscal first-quarter results on December 17 are where it has to meet its $61.5 billion guidance, and the $35.2 billion buyback starts December 9. UBS cutting its price view to $1,100 from $1,625 and BNP Paribas moving to neutral on 2028 oversupply risk remain on the other side.
 
 ### TSM · TSMC
 
-<strong>$370.61 (-2.04%)</strong>. It tracked the AI chip pullback. Taiwanese equities were weak, and most of the gain from joining Morgan Stanley's buy list was undone in a day. There is still no confirmation that AI chip orders have fallen. Reports of a Blackwell rack found in Shanghai are a more direct risk to server assemblers' export controls than to the foundry.
+<strong>$370.61 (-2.04%)</strong>. It tracked the AI chip pullback. Taiwanese equities were weak, and most of the gain from joining Morgan Stanley's preferred list was undone in a day. There is still no confirmation that AI chip orders have fallen. Reports of a Blackwell rack found in Shanghai are a more direct risk to server assemblers' export controls than to the foundry.
 
 ### MRVL · Marvell Technology
 
-<strong>-6.7%</strong>. Fiscal third-quarter results after Tuesday's close were fine. Revenue was <strong>$3.155 billion</strong>, up 52% from a year earlier, and adjusted earnings per share of <strong>$1.11</strong> beat the $1.10 expected. Fourth-quarter guidance of $3.9 billion, plus or minus 5%, is above the $3.75 billion consensus, and the company raised its fiscal 2028 revenue outlook to more than $22 billion from $20 billion. What covered all that was the <strong>$115 billion</strong> all-stock acquisition of Lumentum announced in November: the regulatory review and dilution may run long. Management now targets closing by the end of 2027, but the stock sits more than 50% below its June high. Of 43 analysts, 38 rate it a buy, with an average target near $286.
+<strong>-6.7%</strong>. Fiscal third-quarter results after Tuesday's close were fine. Revenue was <strong>$3.155 billion</strong>, up 52% from a year earlier, and adjusted earnings per share of <strong>$1.11</strong> beat the $1.10 expected. Fourth-quarter guidance of $3.9 billion, plus or minus 5%, is above the $3.75 billion consensus, and the company raised its fiscal 2028 revenue outlook to more than $22 billion from $20 billion. What covered all that was the <strong>$115 billion</strong> all-stock acquisition of Lumentum announced in November: the regulatory review and dilution may run long. Management now targets closing by the end of 2027, but the stock sits more than 50% below its June high. Of 43 analysts, 38 are positive, with an average price view near $286.
 
 ### AMGN · Amgen
 
-<strong>$482.40 (+3.38%)</strong>. Wells Fargo upgraded the stock to overweight from equal weight and raised its target to <strong>$550</strong> from $460, about 18% above Tuesday's close. The case is revenue growth of 8% a year from 2026 to 2031, nearly double the 4.5% consensus, and 2030 earnings per share about 16% above consensus, with roughly 7% growth even excluding obesity. Healthcare rose 1.7% and led the Dow, and Amgen closed just under its 52-week high of $485.94. It is up 43% this year.
+<strong>$482.40 (+3.38%)</strong>. Wells Fargo raised its view on the stock to positive from neutral and its price view to <strong>$550</strong> from $460, about 18% above Tuesday's close. The case is revenue growth of 8% a year from 2026 to 2031, nearly double the 4.5% consensus, and 2030 earnings per share about 16% above consensus, with roughly 7% growth even excluding obesity. Healthcare rose 1.7% and led the Dow, and Amgen closed just under its 52-week high of $485.94. It is up 43% this year.
 
 ### PLTR · Palantir
 
@@ -251,7 +251,7 @@ Korea moved first and moved further. The Kospi rose <strong>1.22%</strong>, or 6
 
 ### Wednesday's movers — Rocket, Snowflake, Macy's
 
-Index changes and single-name results pulled in different directions. <strong>Rocket Companies rose 3.4%</strong> and will join the S&P 500 before the open on December 4, replacing Bio-Techne, which Merck is acquiring. <strong>Snowflake gained 9%</strong> after raising its product revenue outlook for the fiscal year ending January 2027 to $6.232 billion, up 39%, and beating with third-quarter revenue of $1.74 billion, though adjusted earnings of 57 cents missed the 60 cents expected. <strong>Five Below rose 6%</strong> on full-year revenue guidance of $5.76-5.80 billion and same-store sales growth of 12.6-13.3%, both above consensus. <strong>Macy's fell more than 14%</strong> after the midpoint of its earnings and revenue outlook came in below expectations, on course for its worst day since 2020. <strong>Signet fell more than 3%</strong> as third-quarter revenue of $1.3 billion missed the $1.4 billion expected. <strong>Alexandria Real Estate fell 9%</strong> on a 2027 FFO outlook below consensus and a warning about tenant wind-downs. <strong>GitLab rose more than 4%</strong> and <strong>Newell Brands jumped nearly 20%</strong> on an RBC upgrade. Casino names fell after Macao's November gross gaming revenue dropped 11% from a year earlier, a sixth straight decline: Melco lost 2%, Las Vegas Sands and MGM about 1%, and Wynn 2.2%.
+Index changes and single-name results pulled in different directions. <strong>Rocket Companies rose 3.4%</strong> and will join the S&P 500 before the open on December 4, replacing Bio-Techne, which Merck is acquiring. <strong>Snowflake gained 9%</strong> after raising its product revenue outlook for the fiscal year ending January 2027 to $6.232 billion, up 39%, and beating with third-quarter revenue of $1.74 billion, though adjusted earnings of 57 cents missed the 60 cents expected. <strong>Five Below rose 6%</strong> on full-year revenue guidance of $5.76-5.80 billion and same-store sales growth of 12.6-13.3%, both above consensus. <strong>Macy's fell more than 14%</strong> after the midpoint of its earnings and revenue outlook came in below expectations, on course for its worst day since 2020. <strong>Signet fell more than 3%</strong> as third-quarter revenue of $1.3 billion missed the $1.4 billion expected. <strong>Alexandria Real Estate fell 9%</strong> on a 2027 FFO outlook below consensus and a warning about tenant wind-downs. <strong>GitLab rose more than 4%</strong> and <strong>Newell Brands jumped nearly 20%</strong> after an RBC view raise. Casino names fell after Macao's November gross gaming revenue dropped 11% from a year earlier, a sixth straight decline: Melco lost 2%, Las Vegas Sands and MGM about 1%, and Wynn 2.2%.
 
 ## What to watch
 
@@ -263,7 +263,7 @@ Index changes and single-name results pulled in different directions. <strong>Ro
 - [CNBC — Stocks making the biggest moves Wednesday](https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html)
 - [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 - [CNBC — Senate banking chair 'prepared to compel' Lutnick to testify on Nvidia](https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html)
-- [CNBC — Amgen stock upgraded by Wells Fargo, target raised to $550](https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html)
+- [CNBC — Wells Fargo raises Amgen view to positive, price objective $550](https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html)
 - [CNBC — Macy's earnings Q3 2026](https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html)
 - [Investing.com — Why is Alphabet stock sliding today?](https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5062003)
 - [Invezz (finwire) — Why is Alphabet stock falling 2% today?](https://finwire.io/news/stock-market-news/why-is-alphabet-stock-falling-2-today)

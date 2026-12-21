@@ -2,7 +2,7 @@
 title: "China AI Daily Report · December 3"
 date: 2026-12-03T19:00:00+09:00
 reportKind: "daily"
-summary: "Shanghai closed at 3,664.02, down 0.10%, its first decline in three sessions. Breadth told the opposite story: 3,534 stocks rose against 1,866 fallers. Semiconductors did the damage, with electronics down 0.86% and CNY 5.611bn of main funds leaving chips alone, while money moved into chemicals after the state council's SASAC announced China Special Chemical Group, plus electronic specialty gases, quantum and cybersecurity. PioTech (+0.85%) was the only one of our eleven names to rise, and turnover fell CNY 190bn to CNY 1.6283tn, a third straight decline."
+summary: "Shanghai closed at 3,664.02 (-0.10%), its first decline in three sessions, yet 3,534 stocks rose against 1,866 fallers. Semiconductors did the damage, with CNY 5.611bn of main funds leaving chips while money moved into chemicals and specialty gases. Piotech (+0.85%) was the only one of our eleven names to rise, and turnover fell CNY 190bn to CNY 1.6283tn."
 tickers: ["688256", "688041", "300308", "300502", "688981", "600183", "688072", "603986", "688008", "688521", "688825"]
 market:
   indices:

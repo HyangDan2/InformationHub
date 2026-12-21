@@ -4,7 +4,7 @@ date: 2026-12-01T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Alphabet rose 7.35% to $295.16 on November 30, the day Morgan Stanley added it to its Fresh Money Buy List, with an FT interview in which Google DeepMind's chief credited recursive self-improvement for the Gemini 4 gains sitting behind the move. Third-quarter revenue grew 25% to $127.58 billion, the thirteenth straight quarter of double-digit growth, and Google Cloud grew 103% to $30.71 billion with $11.12 billion of operating income. Cloud backlog stands at $561 billion. The cost of that growth is the question: $51.36 billion of capital spending left third-quarter free cash flow at -$9.07 billion, the second negative quarter in a row. Market capitalisation is about $3.57 trillion and the stock trades at 20 times forward earnings against a 10-year average of 24."
+summary: "Alphabet rose 7.35% to $295.16 on November 30 after Morgan Stanley added it to its Fresh Money preferred list, and an FT interview credited recursive self-improvement for Gemini 4. Revenue grew 25% to $127.58 billion and Google Cloud 103% to $30.71 billion, with backlog at $561 billion. Capital spending left free cash flow at -$9.07 billion."
 tickers: ["GOOGL", "GOOG", "ANT", "AVGO", "NVDA", "TSM", "AMD", "MSFT", "AMZN", "META", "SPCX"]
 spotlight:
   snapshot:
@@ -83,8 +83,8 @@ watchItems:
     when: "Every quarter · legislation calendar"
   - tag: "Flows"
     tone: "flat"
-    title: "27.8% below the May high — a buy-list addition is a start, not a floor"
-    detail: "The 52-week low was $262.73 on November 25. Monday's close is 12.4% above it and 27.8% below the May 18 high of $408.61. The slide began when the stock fell 12.6% the day after third-quarter results on October 28. Of the analysts covering it, 63 rate it a buy, nine a hold and none a sell. Morgan Stanley's list changes the direction of flows; it does not set a price. Broadcom's December 9 report and Alphabet's own results in early February are the next two gates."
+    title: "27.8% below the May high — a preferred-list addition is a start, not a floor"
+    detail: "The 52-week low was $262.73 on November 25. Monday's close is 12.4% above it and 27.8% below the May 18 high of $408.61. The slide began when the stock fell 12.6% the day after third-quarter results on October 28. Of the analysts covering it, 63 are positive, nine neutral and none negative. Morgan Stanley's list changes the direction of flows; it does not set a price. Broadcom's December 9 report and Alphabet's own results in early February are the next two gates."
     when: "Dec 9 · early February"
 sources:
   - label: "Alphabet Investor Relations — Third Quarter 2026 Results (SEC 8-K exhibit)"
@@ -103,13 +103,13 @@ sources:
     url: "https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html"
   - label: "Reuters (Investing.com) — Alphabet stock sinks as search woes cause revenue miss, cash burn worsens"
     url: "https://www.investing.com/news/stock-market-news/alphabets-heavy-cloud-spending-drives-biggerthanexpected-cash-burn-4980612"
-  - label: "Investing.com — Morgan Stanley sees 'go time' for U.S. stocks, adds these stocks to buy list"
+  - label: "Investing.com — Morgan Stanley sees 'go time' for U.S. stocks, adds these stocks to preferred list"
     url: "https://www.investing.com/news/stock-market-news/morgan-stanley-sees-go-time-for-us-stocks-adds-these-stocks-to-buy-list-5055432"
-  - label: "Wall Street Observer — Alphabet stock rises on Morgan Stanley buy-list addition"
+  - label: "Wall Street Observer — Alphabet stock rises on Morgan Stanley preferred-list addition"
     url: "https://wallstreetobserver.com/articles/alphabet-stock-morgan-stanley-buy-list"
-  - label: "TIKR — Alphabet soars as Morgan Stanley adds it to buy list, says 'correction is over'"
+  - label: "TIKR — Alphabet soars as Morgan Stanley adds it to preferred list, says 'correction is over'"
     url: "https://www.tikr.com/blog/alphabet-soars-6-as-morgan-stanley-adds-it-to-buy-list-says-correction-is-over"
-  - label: "The Globe and Mail — Market Factors: Fresh Money Buy List reflects bullish outlook"
+  - label: "The Globe and Mail — Market Factors: Fresh Money preferred list reflects bullish outlook"
     url: "https://www.theglobeandmail.com/investing/investment-ideas/article-market-factors-fresh-money-buy-list/"
   - label: "The Frontier Desk — DeepMind chief credits RSI for Gemini 4's leap (FT)"
     url: "https://temperature2.com/p/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap/"
@@ -119,7 +119,7 @@ sources:
     url: "https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026"
   - label: "Chip Dispatch — DeepMind credits self-improvement for Gemini surge"
     url: "https://chipdispatch.com/articles/deepmind-chief-credits-recursive-self-improvement-for-gemini-surge"
-  - label: "Investing.com — Morgan Stanley picks Broadcom over Nvidia as Top Pick (Google TPU share)"
+  - label: "Investing.com — Morgan Stanley picks Broadcom over Nvidia in its chip view (Google TPU share)"
     url: "https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390"
   - label: "VolumeBrief — Why did GOOGL stock jump? 2026-11-30"
     url: "https://www.volumebrief.com/stocks/GOOGL"
@@ -155,7 +155,7 @@ Cash turned. Third-quarter operating cash flow was $42.29 billion, and it carrie
 
 The stock closed at <strong>$295.16, up 7.35%</strong>, after opening at $278.28 and trading through $293 intraday. Volume was 58.07 million shares against a 30-day average of 45.2 million. That is 12.4% above the 52-week low of $262.73 set on November 25 and 27.8% below the May 18 high of $408.61. The slide started with a 12.6% drop the day after third-quarter results on October 28.
 
-Monday's trigger came from outside the company. Morgan Stanley's Michael Wilson added Alphabet to the Fresh Money Buy List, alongside Broadcom, TSMC, ASML, Seagate, Lam Research, Bloom Energy, GE Vernova, Hut 8 and Lowe's. His argument was about the whole market. After the S&P briefly undercut the 7,100-7,300 support band on Wednesday and came back on lower volume with less downside momentum, he judged the correction that began in June complete. His sentiment indicator had fallen to levels last seen in December 2018, and the VIX had reached 36. He wrote that equities had priced in negative 2027 earnings growth against his forecast of 14%. The line that carries the note: "The Fed remains the main risk, but waiting for all uncertainty to clear risks missing the best prices."
+Monday's trigger came from outside the company. Morgan Stanley's Michael Wilson added Alphabet to the Fresh Money preferred list, alongside Broadcom, TSMC, ASML, Seagate, Lam Research, Bloom Energy, GE Vernova, Hut 8 and Lowe's. His argument was about the whole market. After the S&P briefly undercut the 7,100-7,300 support band on Wednesday and came back on lower volume with less downside momentum, he judged the correction that began in June complete. His sentiment indicator had fallen to levels last seen in December 2018, and the VIX had reached 36. He wrote that equities had priced in negative 2027 earnings growth against his forecast of 14%. The line that carries the note: "The Fed remains the main risk, but waiting for all uncertainty to clear risks missing the best prices."
 
 Company news had arrived over the weekend. Google DeepMind chief Koray Kavukcuoglu told the Financial Times on the 29th that advances in recursive self-improvement produced the recent jump in capability and the faster release pace, with four Gemini 4 models between September 30 and November 18. <strong>Neon</strong>, released November 18 at $3 per million input tokens and $15 per million output, was described as the price-performance middle and has set daily usage records in Antigravity and the Gemini app. He declined to give user numbers or market share, and said Google will never fully give up human oversight.
 
@@ -175,7 +175,7 @@ The second is depreciation. Of the $51.36 billion spent in Q3, 65% went into ser
 
 The third is rates. Twenty times forward earnings is below the 10-year average of 24, but that comparison assumes rates are what they were. With core PCE at 3.3% and third-quarter GDP revised to 4.3%, a 25bp hike on December 9 is close to certain. The odds of another in January have slipped to 58.4%, but as long as inflation sits in the threes, the discount rate has little room to fall.
 
-The fourth is flows. The stock is 27.8% below its May high, with 63 buys, nine holds and no sells among analysts. Being added to a buy list changes direction; it does not set a floor. Broadcom's December 9 report and Alphabet's own results in February are the next two gates.
+The fourth is flows. The stock is 27.8% below its May high, with 63 positive views, nine neutral and none negative among analysts. Being added to a preferred list changes direction; it does not set a floor. Broadcom's December 9 report and Alphabet's own results in February are the next two gates.
 
 The fifth is regulation. The $5.2 billion EU fine was paid in cash in the third quarter, and with the appeal exhausted that money could no longer be deferred. Expectations of tighter AI rules after the midterms are already partly reflected. A company with search, advertising, models and cloud in one place is the largest single target of whatever standard gets written.
 
@@ -192,14 +192,14 @@ Finally, the stock is now the barometer of the AI capex debate. When Alphabet sp
 - [CNBC — Alphabet (GOOGL) earnings Q3 2026](https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html)
 - [Reuters (Investing.com) — Alphabet stock sinks as search woes cause revenue miss, cash burn worsens](https://www.investing.com/news/stock-market-news/alphabets-heavy-cloud-spending-drives-biggerthanexpected-cash-burn-4980612)
 - [Investing.com — Morgan Stanley sees 'go time' for U.S. stocks](https://www.investing.com/news/stock-market-news/morgan-stanley-sees-go-time-for-us-stocks-adds-these-stocks-to-buy-list-5055432)
-- [Wall Street Observer — Alphabet stock rises on Morgan Stanley buy-list addition](https://wallstreetobserver.com/articles/alphabet-stock-morgan-stanley-buy-list)
-- [TIKR — Alphabet soars as Morgan Stanley adds it to buy list](https://www.tikr.com/blog/alphabet-soars-6-as-morgan-stanley-adds-it-to-buy-list-says-correction-is-over)
-- [The Globe and Mail — Fresh Money Buy List reflects bullish outlook](https://www.theglobeandmail.com/investing/investment-ideas/article-market-factors-fresh-money-buy-list/)
+- [Wall Street Observer — Alphabet stock rises on Morgan Stanley preferred-list addition](https://wallstreetobserver.com/articles/alphabet-stock-morgan-stanley-buy-list)
+- [TIKR — Alphabet soars as Morgan Stanley adds it to preferred list](https://www.tikr.com/blog/alphabet-soars-6-as-morgan-stanley-adds-it-to-buy-list-says-correction-is-over)
+- [The Globe and Mail — Fresh Money preferred list reflects bullish outlook](https://www.theglobeandmail.com/investing/investment-ideas/article-market-factors-fresh-money-buy-list/)
 - [The Frontier Desk — DeepMind chief credits RSI for Gemini 4's leap](https://temperature2.com/p/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap/)
 - [The Aigentic — Kavukcuoglu credits recursive self-improvement (FT)](https://www.theaigentic.com/wire/wmx1emejt7e86e36f)
 - [ExplainX — DeepMind chief credits RSI, puts Neon at the center](https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026)
 - [Chip Dispatch — DeepMind credits self-improvement for Gemini surge](https://chipdispatch.com/articles/deepmind-chief-credits-recursive-self-improvement-for-gemini-surge)
-- [Investing.com — Morgan Stanley picks Broadcom over Nvidia as Top Pick](https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390)
+- [Investing.com — Morgan Stanley picks Broadcom over Nvidia in its chip view](https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390)
 - [VolumeBrief — Why did GOOGL stock jump? 2026-11-30](https://www.volumebrief.com/stocks/GOOGL)
 - [CNBC — 10-year Treasury yield steady on final November trading day](https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html)
 - [CNBC — Fed's preferred inflation gauge accelerated to 3.8% in October](https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html)
