@@ -130,7 +130,7 @@ sources:
 
 The STAR 50 closed **+2.19% higher at 1,247.99**. The Shanghai Composite (<strong>3,587.83, +0.09%</strong>), Shenzhen Component (<strong>10,659.41, +0.20%</strong>) and ChiNext (<strong>2,311.62, +0.85%</strong>) all rose too, but only modestly. Turnover across the market was **CNY 1.38tn**, CNY 87.5bn less than the previous day, and more than 4,100 names fell on a day when the indices were up. The gains were made by a small group of large technology stocks.
 
-Overnight, Nvidia's third-quarter revenue came in at **USD 115.8bn**, ahead of the **USD 109.3bn** consensus. But with the US regulatory stance on China-bound data centres and optical transceivers unchanged, buying concentrated clearly in **domestic AI chips, equipment and compute infrastructure**. By sector, compute (算力) leasing, electronic components, telecom services, CPO and the Nvidia theme were among the biggest gainers, while film and theatres, precious metals, gaming and healthcare services fell.
+Overnight, Nvidia's third-quarter revenue came in at **USD 115.8bn**, ahead of the **USD 109.3bn** consensus. But with the US regulatory stance on China-bound data centres and optical transceivers unchanged, buying concentrated clearly in **domestic AI chips, equipment and compute infrastructure**. By sector, compute leasing, electronic components, telecom services, CPO and the Nvidia theme were among the biggest gainers, while film and theatres, precious metals, gaming and healthcare services fell.
 
 On policy and industry, Guangdong province's *Digital Guangdong 15th Five-Year Plan* and reports of a 10–20% foundry price increase for 2027 supported expectations for domestic substitution.
 
@@ -168,7 +168,7 @@ A soft <strong>CNY 115.10 (+1.45%)</strong>. Expectations of front-end equipment
 
 ### 603986 · GigaDevice
 
-<strong>CNY 219.56 (+2.33%)</strong>. Details of the previous day's earnings call were published: the outlook for a continuing **NOR and SLC NAND shortage**, and the expectation that edge-AI customised memory (phones, PCs, robots) at subsidiary Qingyun (青耘) will grow strongly in 2027.
+<strong>CNY 219.56 (+2.33%)</strong>. Details of the previous day's earnings call were published: the outlook for a continuing **NOR and SLC NAND shortage**, and the expectation that edge-AI customised memory (phones, PCs, robots) at subsidiary Qingyun will grow strongly in 2027.
 
 ### 688008 · Montage Technology
 

@@ -2,7 +2,7 @@
 title: "China AI Daily Report · November 25"
 date: 2026-11-25T19:00:00+09:00
 reportKind: "daily"
-summary: "The Philadelphia Semiconductor Index fell 7.88% overnight, Micron lost 11% and A-shares followed: Shanghai -2.03%, ChiNext -4.19%, STAR 50 -5.12%, with 3,500 and 1,200 both giving way. Optical modules went the other way. Beijing's suspension of part of its US dual-use export controls through late January pulled money into the export chain, leaving Eoptolink up 0.72% and Zhongji Innolight down just 1.92%, while TFC Optical jumped 7.65%. Eoptolink was the only gainer among our eleven names; CXMT fell 7.34% and was the market's largest target of main-fund selling."
+summary: "The Philadelphia Semiconductor Index fell 7.88% overnight and A-shares followed: Shanghai -2.03%, ChiNext -4.19%, STAR 50 -5.12%. Optical modules went the other way. Beijing's suspension of part of its US dual-use export controls pulled money into the export chain, leaving Eoptolink up 0.72% and Zhongji Innolight down 1.92%."
 tickers: ["688256", "688041", "300308", "300502", "688981", "600183", "688072", "603986", "688008", "688521", "688825"]
 market:
   indices:

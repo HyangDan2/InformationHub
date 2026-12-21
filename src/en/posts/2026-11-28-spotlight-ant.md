@@ -4,7 +4,7 @@ date: 2026-11-28T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Four sessions into its life as a public company, Anthropic fell below its offer price. On Friday it rose 10.98% to $91.88 and closed above $83 for the first time since Monday. Third-quarter revenue was $16.96 billion, up 47% on the prior quarter and 1,127% from a year earlier, and the October run rate was $81 billion. The same quarter returned an operating loss of $567 million as compute costs climbed back to 58% of revenue. Committed compute spend is $900.9 billion, of which $70.7 billion is due within twelve months. Market capitalisation is about $1.2 trillion on outstanding shares and about $1.7 trillion fully diluted."
+summary: "Six sessions after listing, Anthropic was below its offer price; on Friday it rose 10.98% to $91.88 and closed above $83. Third-quarter revenue was $16.96 billion, up 47% on the prior quarter, and the October run rate was $81 billion. Operating loss was $567 million as compute costs rose to 58% of revenue; committed compute spend is $900.9 billion."
 tickers: ["ANT", "GOOGL", "AMZN", "MSFT", "NVDA", "META", "SPCX"]
 spotlight:
   snapshot:
@@ -18,7 +18,7 @@ spotlight:
     - { label: "Committed compute", value: "$900.9B", note: "$70.7B due within 12 months", tone: "down" }
     - { label: "Customers over $100k", value: "11,900", note: "From the 1,500s at the end of 2025" }
     - { label: "Net revenue retention", value: "About 900%", note: "As of September 30" }
-    - { label: "Analyst targets", value: "$105-155", note: "All five new initiations at buy" }
+    - { label: "Analyst price views", value: "$105-155", note: "All five new initiations positive" }
   charts:
     - title: "Quarterly revenue"
       unit: "$bn"
@@ -155,7 +155,7 @@ There was no company-specific news behind Friday's move. It was a risk-on day: t
 
 Three things drove the first week's fall. Bloomberg reported that Apple is building its own AI agent. A broad selloff in AI shares followed reporting around Nvidia's accounting and export issues. And rate expectations kept rising. Positioning did the rest: the greenshoe was used in full, leaving no underwriter support, and a Monday filing showed the chief executive had sold 3.37 million shares, worth $280 million, the day after listing.
 
-Wall Street is still constructive. All five new initiations are buy-rated: Melius at $155, Needham at $150, Wolfe at $135, Citizens at $125 and New Street at $105. Citizens models 2026 revenue of $52.5 billion, $137.0 billion in 2027 and $417.8 billion in 2029; Melius and Citizens both see revenue above $400 billion by 2029. The stock trades 12% below even the lowest of those targets.
+Wall Street is still constructive. All five new initiations carry a positive view: Melius at $155, Needham at $150, Wolfe at $135, Citizens at $125 and New Street at $105. Citizens models 2026 revenue of $52.5 billion, $137.0 billion in 2027 and $417.8 billion in 2029; Melius and Citizens both see revenue above $400 billion by 2029. The stock trades 12% below even the lowest of those price views.
 
 ## Checkpoints and risks
 

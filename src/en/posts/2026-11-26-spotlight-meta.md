@@ -4,7 +4,7 @@ date: 2026-11-26T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Third-quarter revenue of $64.6 billion (+26%), average price per ad up 14% and 3.64 billion daily users — by the numbers, a record quarter. The same quarter produced negative free cash flow of $2.12 billion, the first in more than a decade, and operating margin fell from 41% to 20%. Capital spending for 2026 is guided to $135-145 billion, roughly double 2025. On the 25th the stock reversed from -3.7% to +3.4% on Amazon talks over its Muse shopping agent and a $4.5 billion Meta-backed data centre loan, while JPMorgan cut its target to $775 from $940."
+summary: "Third-quarter revenue of $64.6 billion (+26%), average price per ad up 14% and 3.64 billion daily users — by the numbers, a record quarter. The same quarter produced negative free cash flow of $2.12 billion, the first in more than a decade, and operating margin fell from 41% to 20%. Capital spending for 2026 is guided to $135-145 billion, about double 2025."
 tickers: ["META", "AMZN", "GOOGL", "NVDA", "AVGO", "CRWV", "ANT"]
 spotlight:
   snapshot:
@@ -17,7 +17,7 @@ spotlight:
     - { label: "Q3 free cash flow", value: "-$2.12B", note: "First negative quarter in a decade", tone: "down" }
     - { label: "2026 capex guide", value: "$135-145B", note: "Double 2025's $72.2B" }
     - { label: "Q4 revenue guide", value: "$73-76B", note: "2027 cost guide comes in January" }
-    - { label: "Average analyst target", value: "$842.54", note: "62 analysts · Strong Buy" }
+    - { label: "Average analyst price view", value: "$842.54", note: "62 analysts · mostly positive" }
     - { label: "From 52-week high", value: "-21.8%", note: "$779.82 → $609.89", tone: "down" }
   charts:
     - title: "Quarterly revenue"
@@ -126,13 +126,13 @@ sources:
     url: "https://www.streetinsider.com/Investing/Meta+stock+slides+as+AI+spending+worries+and+Muse+deal+talks+weigh/27400169.html"
   - label: "StockAnalysis — Meta Platforms quote and statistics"
     url: "https://stockanalysis.com/stocks/meta/"
-  - label: "StockAnalysis — Meta Platforms analyst ratings"
+  - label: "StockAnalysis — Meta Platforms analyst views"
     url: "https://stockanalysis.com/stocks/meta/ratings/"
   - label: "SEC — Meta 8-K, October 19, 2026"
     url: "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-20261019.htm"
 ---
 
-Meta moved more than 7% within a single session on the 25th. It opened at $575.34, down 2.5%, traded as low as $567.75 (-3.75%), and closed at <strong>$609.89 (+3.40%)</strong>. On a day the Nasdaq fell 0.62% and Nvidia 3.91%, it was one of two M7 names to finish higher and the largest single-stock contributor to the S&P 500. JPMorgan cut its target to $775 from $940 the same day. The catalysts and the ratings pointed in opposite directions.
+Meta moved more than 7% within a single session on the 25th. It opened at $575.34, down 2.5%, traded as low as $567.75 (-3.75%), and closed at <strong>$609.89 (+3.40%)</strong>. On a day the Nasdaq fell 0.62% and Nvidia 3.91%, it was one of two M7 names to finish higher and the largest single-stock contributor to the S&P 500. JPMorgan cut its price view to $775 from $940 the same day. The catalysts and the views pointed in opposite directions.
 
 The company in one sentence: it earns record cash from advertising and spends more than that on AI infrastructure. Third-quarter revenue rose 26% to $64.6 billion while free cash flow came in at -$2.12 billion, the first negative quarter in more than a decade, and the stock sits 22% below its September 24 high of $777.59. The market's question is narrow. How much more advertising revenue can this spending buy?
 
@@ -156,7 +156,7 @@ Cash flow is where the change in character shows. Third-quarter operating cash f
 
 Guidance is more aggressive still. Fourth-quarter revenue is guided to <strong>$73-76 billion</strong>, 2026 total expenses to $175-179 billion, and capital spending to <strong>$135-145 billion</strong>. That range started the year at $115-135 billion, was raised to $125-145 billion in the first quarter and narrowed to $130-145 billion in the second. It is double 2025's $72.2 billion. With $85.8 billion spent in the first three quarters, the fourth quarter alone must carry $49-59 billion. Reality Labs losses are guided to $18-19 billion for 2026 and around $15 billion in 2027.
 
-Valuation is low by this company's standards. At a market cap of about $1.56 trillion against trailing EPS of $29.33, the stock trades at 20.6 times earnings and 18.6 times forward. Of 62 analysts, 55 rate it buy or better and the average target is $842.54, 38% above the price. Yet targets have been coming down: JPMorgan to $775 from $940, Morgan Stanley to $720 from $820. Cutting the target while keeping the buy rating is a fair summary of where this stock stands.
+Valuation is low by this company's standards. At a market cap of about $1.56 trillion against trailing EPS of $29.33, the stock trades at 20.6 times earnings and 18.6 times forward. Of 62 analysts, 55 are positive and the average price view is $842.54, 38% above the price. Yet price views have been coming down: JPMorgan to $775 from $940, Morgan Stanley to $720 from $820. Cutting the price view while keeping a positive view is a fair summary of where this stock stands.
 
 ## What happened overnight, and the competitive picture
 
@@ -192,5 +192,5 @@ The competitive picture does not help. Google attacks with TPUs and Gemini, Open
 - [Yahoo Finance — Meta says Muse raises conversions for advertisers](https://finance.yahoo.com/media-advertising/articles/meta-says-muse-raises-conversions-192033134.html)
 - [StreetInsider — Meta stock slides as AI spending worries and Muse deal talks weigh](https://www.streetinsider.com/Investing/Meta+stock+slides+as+AI+spending+worries+and+Muse+deal+talks+weigh/27400169.html)
 - [StockAnalysis — Meta Platforms quote and statistics](https://stockanalysis.com/stocks/meta/)
-- [StockAnalysis — Meta Platforms analyst ratings](https://stockanalysis.com/stocks/meta/ratings/)
+- [StockAnalysis — Meta Platforms analyst views](https://stockanalysis.com/stocks/meta/ratings/)
 - [SEC — Meta 8-K, October 19, 2026](https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-20261019.htm)

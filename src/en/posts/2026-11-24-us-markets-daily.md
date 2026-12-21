@@ -4,7 +4,7 @@ date: 2026-11-24T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Jensen Huang is back at Nvidia, and the AI trade came back with him. The board reinstated him 12 days after his resignation, Nvidia jumped 31.48%, and the Nasdaq rose 6.51% for its best day since April 2025. The S&P 500 gained 4.73% to 7,237.17 to end a seven-session slide, the Dow added 1,447.98 points (3.01%), the SOX climbed 13.98% and the VIX fell 26.04% to 26.54. The indexes are still below their highs, and Anthropic was the one AI name that fell."
+summary: "Jensen Huang is back at Nvidia, and the AI trade came back with him. The board reinstated him 12 days after his resignation, Nvidia jumped 31.48%, and the Nasdaq rose 6.51% for its best day since April 2025. The S&P 500 gained 4.73% to 7,237.17 to end a seven-session slide, the SOX climbed 13.98% and the VIX fell 26.04% to 26.54."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "INTC", "CRWV", "ANT", "UNH", "DIS"]
 market:
   indices:
@@ -201,7 +201,7 @@ sources:
     url: "https://www.investing.com/news/stock-market-news/key-fed-events-and-economic-data-to-watch-this-week-93CH-5046211"
   - label: "Gist 7 — PCE Inflation Report, BOK Decision: Thanksgiving Week Ahead"
     url: "https://gist7.com/en/blog/economic-calendar-week-2026-11-23"
-  - label: "TipRanks — Tesla Stock Surges 13% as JPMorgan Praises Major Self-Driving Upgrade"
+  - label: "TipRanks — Tesla Stock Surges 13% as JPMorgan Praises Major Self-Driving Improvement"
     url: "https://www.tipranks.com/news/tesla-stock-surges-13-as-jpmorgan-praises-major-self-driving-upgrade"
   - label: "The Verge — Tesla's FSD v15 turns driving visuals into Grand Theft Auto"
     url: "https://www.theverge.com/transportation/1039919/tesla-fsd-v15-reality-view-gta-nhtsa-safety-rollout"
@@ -235,7 +235,7 @@ Korea closed on Friday's US session, before New York turned. The KOSPI fell <str
 
 ### NVDA · Nvidia
 
-<strong>$165.05 (+31.48%)</strong>, with a range of $156.97 to $170.55. Ratings followed the announcement. Melius Research upgraded to buy with a $220 target, Bernstein to outperform with $200, and StoneX to buy with $270, implying 59% to 115% upside from Friday's close of $125.53. Two investigations remain: the board's independent committee, advised by Wachtell Lipton, and the SEC's look at its accounting. This was a reflex rebound; the next checkpoints are the hearings now being prepared on Capitol Hill and whatever the committee reports.
+<strong>$165.05 (+31.48%)</strong>, with a range of $156.97 to $170.55. Views followed the announcement. Melius Research raised its view to positive with a $220 price view, Bernstein to positive with $200, and StoneX to positive with $270, implying 59% to 115% upside from Friday's close of $125.53. Two investigations remain: the board's independent committee, advised by Wachtell Lipton, and the SEC's look at its accounting. This was a reflex rebound; the next checkpoints are the hearings now being prepared on Capitol Hill and whatever the committee reports.
 
 ### MSFT · Microsoft
 
@@ -259,7 +259,7 @@ Korea closed on Friday's US session, before New York turned. The KOSPI fell <str
 
 ### TSLA · Tesla
 
-<strong>$385.46 (+11.46%)</strong>, after trading up to $393.34. Two catalysts landed together: the weekend rollout of Full Self-Driving v15 and renewed speculation that SpaceX could acquire Tesla in an all-stock deal. Tesla says v15 handles safety-critical cases 25 times better and replaces the old wireframe display with a live camera rendering. JPMorgan's Rajat Gupta called it further evidence of Tesla's lead in consumer autonomy, and HSBC raised its rating and more than doubled its target. Against that, NHTSA is investigating about 2.9 million FSD-equipped vehicles, and the stock trades near 175 times forward earnings.
+<strong>$385.46 (+11.46%)</strong>, after trading up to $393.34. Two catalysts landed together: the weekend rollout of Full Self-Driving v15 and renewed speculation that SpaceX could acquire Tesla in an all-stock deal. Tesla says v15 handles safety-critical cases 25 times better and replaces the old wireframe display with a live camera rendering. JPMorgan's Rajat Gupta called it further evidence of Tesla's lead in consumer autonomy, and HSBC raised its view and more than doubled its price view. Against that, NHTSA is investigating about 2.9 million FSD-equipped vehicles, and the stock trades near 175 times forward earnings.
 
 ### AVGO · Broadcom
 
@@ -328,7 +328,7 @@ UnitedHealth fell <strong>1.17% to $335.87</strong> and Disney rose <strong>2.00
 - [Rallies — Shorter-dated Treasury yields rise as Nvidia brings back CEO Huang](https://rallies.ai/news/shorter-dated-treasury-yields-rise-as-nvidia-brings-back-ceo-huang-c63813370dc8da50)
 - [Investing.com — Key Fed events and economic data to watch this week](https://www.investing.com/news/stock-market-news/key-fed-events-and-economic-data-to-watch-this-week-93CH-5046211)
 - [Gist 7 — PCE Inflation Report, BOK Decision: Thanksgiving Week Ahead](https://gist7.com/en/blog/economic-calendar-week-2026-11-23)
-- [TipRanks — Tesla Stock Surges 13% as JPMorgan Praises Major Self-Driving Upgrade](https://www.tipranks.com/news/tesla-stock-surges-13-as-jpmorgan-praises-major-self-driving-upgrade)
+- [TipRanks — Tesla Stock Surges 13% as JPMorgan Praises Major Self-Driving Improvement](https://www.tipranks.com/news/tesla-stock-surges-13-as-jpmorgan-praises-major-self-driving-upgrade)
 - [The Verge — Tesla's FSD v15 turns driving visuals into Grand Theft Auto](https://www.theverge.com/transportation/1039919/tesla-fsd-v15-reality-view-gta-nhtsa-safety-rollout)
 - [Maeil Business — KOSPI closes at 4,708.54, second straight sell-side sidecar](https://www.mk.co.kr/news/stock/12216188)
 - [Yonhap — Dollar quoted at 1,345.9 won, as of 3:30 p.m. (KST)](https://en.yna.co.kr/view/AEN20261123006900320)

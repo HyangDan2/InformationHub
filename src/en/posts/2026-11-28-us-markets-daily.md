@@ -4,7 +4,7 @@ date: 2026-11-28T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Back from Thanksgiving, the market bought beaten-down AI shares and sent the shortened session sharply higher. The S&P 500 rose 1.60% to 7,297.49, the Nasdaq 2.31% to 24,129.50 and the Dow 1.18% to 50,774.94, while the SOX jumped 4.69% to 9,186.71. For the week the S&P gained 5.6% and the Nasdaq 6.68%, their best weeks since April 2025, and the Dow 5.46%, its best since October 2022. Micron rose 7.60%, Sandisk 15.96%, Anthropic 10.98% and Tesla 5.22%, while Nvidia managed 0.80%. The 10-year yield rose 8.8bp to 4.936% and the VIX fell to 23.81."
+summary: "Back from Thanksgiving, the market bought beaten-down AI shares and sent the shortened session sharply higher. The S&P 500 rose 1.60% to 7,297.49, the Nasdaq 2.31% to 24,129.50 and the Dow 1.18%. For the week the S&P gained 5.6% and the Nasdaq 6.68%, their best weeks since April 2025. Micron rose 7.60%, Sandisk 15.96%, Anthropic 10.98% and Tesla 5.22%."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "ANT", "SNDK", "DELL", "ORCL", "PLTR"]
 market:
   indices:
@@ -259,7 +259,7 @@ Storage was the strongest group. Sandisk closed at <strong>$85.36 (+15.96%)</str
 
 ### DELL · Dell / ORCL · Oracle / CRWV · CoreWeave
 
-Dell rose <strong>6.70%</strong>, recovering most of the 11.83% drop that followed its November 25 report of $54.94 billion in revenue, $9.45 in EPS and a $202 billion annual outlook. Oracle rose <strong>3.13%</strong>, bouncing off the 52-week low of $99.34 it set two days earlier, helped by its statement that a $20 billion raise split evenly between equity and senior notes fully funds its OpenAI data centre contract and by an upgrade the previous day. CoreWeave was up more than 4% early. The pattern repeats: the names where AI infrastructure debt worries were priced first are the ones that rally first when those worries ease.
+Dell rose <strong>6.70%</strong>, recovering most of the 11.83% drop that followed its November 25 report of $54.94 billion in revenue, $9.45 in EPS and a $202 billion annual outlook. Oracle rose <strong>3.13%</strong>, bouncing off the 52-week low of $99.34 it set two days earlier, helped by its statement that a $20 billion raise split evenly between equity and senior notes fully funds its OpenAI data centre contract and by a raised view the previous day. CoreWeave was up more than 4% early. The pattern repeats: the names where AI infrastructure debt worries were priced first are the ones that rally first when those worries ease.
 
 ### PLTR · Palantir / ALAB · Astera Labs / LITE · Lumentum
 
@@ -267,7 +267,7 @@ Palantir rose <strong>5.24% to $172.17</strong>, the standout in software. Aster
 
 ### VRTX · Vertex / AMBA · Ambarella
 
-Vertex Pharmaceuticals fell <strong>5.24% to $534.57</strong>, the worst in the S&P 500, after the FDA extended its review of the kidney drug povetacicept by up to three months to consider newly requested information. The target action date is now no later than February 28, 2027. Ambarella slipped again, failing to bounce from a 20% drop after third-quarter results and guidance both missed.
+Vertex Pharmaceuticals fell <strong>5.24% to $534.57</strong>, the worst in the S&P 500, after the FDA extended its review of the kidney drug povetacicept by up to three months to consider newly requested information. The action date is now no later than February 28, 2027. Ambarella slipped again, failing to bounce from a 20% drop after third-quarter results and guidance both missed.
 
 ### Materials and energy — Newmont, Freeport-McMoRan
 

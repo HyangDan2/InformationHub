@@ -177,7 +177,7 @@ In short, this was less an index decline than **a reversal in crowded AI and sem
 
 ### 688256 · Cambricon
 
-It rose to **CNY 940.00** early, above the previous close, as Jon Peddie Research's Nov 19 note on third-quarter results and the supply chain was read as a buy case. In the afternoon, as semis sold off across the board, it fell to <strong>CNY 893.01</strong> before closing at <strong>CNY 920.00 (−1.50%)</strong> — a loss in the low single digits on a day the STAR Composite fell 5.23%. Its **CNY 9.472bn** of turnover ranked seventh in the A-share market. The business, the numbers and the supply bottleneck are covered in depth in a separate spotlight → [Cambricon spotlight]({{ '/en/posts/2026-11-20-spotlight-cambricon/' | url }}).
+It rose to **CNY 940.00** early, above the previous close, as Jon Peddie Research's Nov 19 note on third-quarter results and the supply chain was read as a positive case. In the afternoon, as semis sold off across the board, it fell to <strong>CNY 893.01</strong> before closing at <strong>CNY 920.00 (−1.50%)</strong> — a loss in the low single digits on a day the STAR Composite fell 5.23%. Its **CNY 9.472bn** of turnover ranked seventh in the A-share market. The business, the numbers and the supply bottleneck are covered in depth in a separate spotlight → [Cambricon spotlight]({{ '/en/posts/2026-11-20-spotlight-cambricon/' | url }}).
 
 ### 688041 · Hygon
 

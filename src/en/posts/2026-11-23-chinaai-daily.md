@@ -2,7 +2,7 @@
 title: "China AI Daily Report · November 23"
 date: 2026-11-23T19:00:00+09:00
 reportKind: "daily"
-summary: "A trio of support measures over the weekend and a rebound in US semis during Asian hours turned the A-share session into a V. Shanghai rose 0.15%, ChiNext 3.08%, and more than 4,600 names advanced, ending a seven-day run of mass declines. The two optical-module names each traded over CNY 20bn, while the STAR 50 slipped 0.26% as SMIC, Cambricon and Hygon stayed under pressure."
+summary: "A trio of support measures over the weekend and a rebound in US semis during Asian hours turned the A-share session into a V. Shanghai rose 0.15% and ChiNext 3.08%, with more than 4,600 names advancing to end a seven-day run of mass declines. The two optical-module names each traded over CNY 20bn, while the STAR 50 slipped 0.26%."
 tickers: ["688256", "688041", "300308", "300502", "688981", "600183", "688072", "603986", "688008", "688521", "688825"]
 market:
   indices:

@@ -2,7 +2,7 @@
 title: "China AI Daily Report · November 27"
 date: 2026-11-27T19:00:00+09:00
 reportKind: "daily"
-summary: "A State Council executive meeting at midday, with its reference to a 'stabilisation fund' role for Central Huijin, turned the whole A-share market around. Shanghai rose 3.73% to 3,606.49 and reclaimed 3,600; ChiNext jumped 11.61% and the STAR 50 15.07%, the largest ChiNext day since 8 October 2024 and the STAR 50's third-best on record. Turnover rose CNY 682bn to CNY 1.9998tn, with 5,382 stocks up against 181 down. All eleven of our names rose: Zhongji Innolight +19.98%, limit-ups for Eoptolink, Piotech, VeriSilicon, Shengyi and GigaDevice, Cambricon +18.68%, Hygon +18.05%, Montage +15.69%, SMIC +15.38% and CXMT +12.97%. Zhongji Innolight led the market on both turnover (CNY 33.397bn) and main-fund inflow (CNY 3.769bn)."
+summary: "A State Council executive meeting at midday, with its reference to a 'stabilisation fund' role for Central Huijin, turned the A-share market around. Shanghai rose 3.73% to 3,606.49; ChiNext jumped 11.61% and the STAR 50 15.07%, with 5,382 stocks up against 181 down. All eleven of our names rose, five at the limit; Zhongji Innolight +19.98% led."
 tickers: ["688256", "688041", "300308", "300502", "688981", "600183", "688072", "603986", "688008", "688521", "688825"]
 market:
   indices:

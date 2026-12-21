@@ -66,7 +66,7 @@ watchItems:
   - tag: "Price"
     tone: "flat"
     title: "The $291.53 low and the $481.57 high"
-    detail: "Friday's intraday low was $301.72. The November 5 close of $291.53 is the lowest of the past year, and a break opens the gap below. Goldman Sachs ($460 target) and Redburn ($398) both sit 30–50% above the current price, even after cutting their numbers."
+    detail: "Friday's intraday low was $301.72. The November 5 close of $291.53 is the lowest of the past year, and a break opens the gap below. Goldman Sachs ($460 price view) and Redburn ($398) both sit 30–50% above the current price, even after cutting their numbers."
     when: "This week"
   - tag: "Supply"
     tone: "event"
@@ -78,7 +78,7 @@ sources:
     url: "https://stockanalysis.com/news/broadcom-falls-google-tpu-cut-mediatek/"
   - label: "24/7 Wall St. — Broadcom stock plunges 12% and loses $191 billion"
     url: "https://247wallst.com/investing/2026/11/20/broadcom-stock-plunges-12-and-loses-191-billion-after-a-report-that-google-cut-its-plans-for-broadcom-ai-chips/"
-  - label: "Investing.com — Why is Broadcom stock sliding today (Goldman target cut)"
+  - label: "Investing.com — Why is Broadcom stock sliding today (Goldman view cut)"
     url: "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-sliding-today-93CH-5042272"
   - label: "TipRanks — Google cuts Broadcom AI chip orders by 20%, AVGO stock sinks"
     url: "https://www.tipranks.com/news/google-cuts-broadcom-ai-chip-orders-by-20-avgo-stock-sinks"
@@ -124,7 +124,7 @@ Profit scaled with it. Non-GAAP operating income was $20.1bn, 67.9% of revenue, 
 
 Guidance for the fiscal fourth quarter is <strong>$34.8bn</strong> of revenue (+93%), <strong>$21.7bn</strong> of AI semiconductors (+236%) and a 66% non-GAAP operating margin. In the quarter, Ironwood shipments to Anthropic accelerate, TPU 8i ramps at Google, and both Jalapeño for OpenAI and MTIA for Meta ship. For the full year the company sees $58bn of AI revenue, then $115bn in fiscal 2027 and $230bn in fiscal 2028 — doubling twice — with more than $30 of EPS in 2028.
 
-Two caveats. The outlook was given in September, before the report on Google's orders, and December 9 is the first scheduled chance to change it. And if you take the $30 of 2028 EPS at face value, the stock trades at about 10 times that number today. Goldman Sachs kept its earnings estimates and cut only the multiple, from 30 times to 25, taking its target to $460.
+Two caveats. The outlook was given in September, before the report on Google's orders, and December 9 is the first scheduled chance to change it. And if you take the $30 of 2028 EPS at face value, the stock trades at about 10 times that number today. Goldman Sachs kept its earnings estimates and cut only the multiple, from 30 times to 25, taking its price view to $460.
 
 ## What happened overnight, and the competitive picture
 
@@ -138,7 +138,7 @@ Anthropic points the other way. The 8i in Kuo's report is the chip Broadcom is b
 
 The competitive picture compressed into one session: Nvidia -14.01%, AMD -13.25%, Micron -13.89%, Broadcom -12.19%, TSMC -9.30%, with Marvell, Arm and Arista down about 10% at their lows. In Taipei, MediaTek fell 10% — the supposed winner of the order shift was sold with the rest of the market, which fell more than 6% on the day.
 
-Analysts had been trimming targets before Friday. Goldman Sachs cut Broadcom to $460 from $540 on Wednesday while keeping a buy rating; Rothschild & Co Redburn downgraded to neutral last week and cut its target to $398 from $595. Both sit 30–50% above Friday's close. Wedbush's Dan Ives called the selling "a panic-driven sell-off" and said Big Tech's capex next year, in the $1.5 trillion range, is not changing.
+Analysts had been trimming targets before Friday. Goldman Sachs cut Broadcom to $460 from $540 on Wednesday while keeping a positive view; Rothschild & Co Redburn moved to neutral last week and cut its price view to $398 from $595. Both sit 30–50% above Friday's close. Wedbush's Dan Ives called the selling "a panic-driven sell-off" and said Big Tech's capex next year, in the $1.5 trillion range, is not changing.
 
 ## Checkpoints and risks
 
