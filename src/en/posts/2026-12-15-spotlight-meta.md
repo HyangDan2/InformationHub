@@ -4,7 +4,7 @@ date: 2026-12-15T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Meta fell 4.03% to $659.14 on December 14, giving back two thirds of Friday's 5.85% gain in one session. The trigger was Google, which redesigned its Gemini agent for consumer tasks — shopping, calling people, logging into websites — putting it directly against Meta's Muse, released in the European Union on December 7. Meta's numbers remain strong: third-quarter revenue rose 26% to $64.6 billion, family daily active people reached 3.64 billion and the average price per ad rose 14%. But a $9.89 billion charge from the agreement with 52 state attorneys general pulled operating income down to $12.99 billion, capital expenditure ran at $34.9 billion in the quarter against full-year guidance of $135-145 billion, and trailing twelve-month free cash flow has narrowed to $28.65 billion, or 12% of revenue. Guidance for 2027 spending arrives with fourth-quarter results on January 27, 2027. The stock is up 2.30% over 52 weeks and sits above its 50-day average of $653.12 and 200-day of $627.49, at 22.5 times trailing and 20.3 times forward earnings."
+summary: "Meta fell 4.03% to $659.14 on December 14 after Google redesigned its Gemini agent for consumer tasks, putting it against Meta's Muse. Third-quarter revenue rose 26% to $64.6 billion, but a $9.89 billion legal charge cut operating income to $12.99 billion. Fourth-quarter results and 2027 spending guidance arrive January 27, 2027."
 tickers: ["META", "GOOGL", "NVDA", "MSFT", "AMZN", "AAPL"]
 spotlight:
   snapshot:
