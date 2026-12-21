@@ -17,7 +17,7 @@ spotlight:
   charts:
     - title: "Shenshan 4 versus Shenshan 3"
       unit: "x"
-      caption: "Source: December 15 HAIC 2026 presentation, Caixin and Sina Finance. Ratios against Shenshan 3; the top SKU puts four compute chiplets, four I/O chiplets and eight HBM3E stacks on 2.5D packaging for 290bn transistors and 1.6 PFLOPS of dense FP16."
+      caption: "Source: December 15 HAIC 2026 presentation and Caixin. Ratios versus Shenshan 3; the top SKU uses four compute and four I/O chiplets with eight HBM3E stacks."
       rows:
         - { label: "FP16 dense", value: 4.57, digits: 2, note: "1.6 PFLOPS" }
         - { label: "FP8", value: 4.44, digits: 2, note: "3.15 PFLOPS" }
@@ -26,7 +26,7 @@ spotlight:
         - { label: "Transistors", value: 3.87, digits: 2, note: "290bn" }
     - title: "Shenshan 4 versus Nvidia B300 (company comparison)"
       unit: "%"
-      caption: "Source: Caixin report on December 15 citing the on-site presentation. B300 is set at 100. TDP is 3,000W, 3.75 times Shenshan 3's 800W and above the 1,100W of B300 HGX and 1,400W of GB300 NVL72 (Nvidia figures cited by Caixin)."
+      caption: "Source: Caixin, December 15. B300=100; TDP is 3,000W, above 1,100W for B300 HGX and 1,400W for GB300 NVL72."
       rows:
         - { label: "FP16 compute", value: 64, digits: 0, note: "B300=100" }
         - { label: "FP8 compute", value: 63, digits: 0 }
@@ -36,7 +36,7 @@ spotlight:
         - { label: "Memory bandwidth", value: 90, digits: 0, subject: true }
     - title: "Quarterly revenue"
       unit: "CNY 100m"
-      caption: "Source: company first- and third-quarter 2026 reports and 2025 annual report. Revenue rose for a third quarter to CNY 4.034bn, CNY 5.065bn and CNY 5.856bn; 2025 quarters are derived from disclosed figures. Third-quarter growth was +45.46% year on year and +15.60% quarter on quarter."
+      caption: "Source: company 2026 and 2025 reports. 2026 revenue rose to CNY 4.034bn, 5.065bn and 5.856bn; 2025 quarters are derived."
       rows:
         - { label: "2025 1Q", value: 24.00, digits: 2, note: "reported" }
         - { label: "2025 2Q", value: 30.64, digits: 2, note: "derived" }
@@ -47,7 +47,7 @@ spotlight:
         - { label: "2026 3Q", value: 58.56, digits: 2, note: "+15.60% QoQ", subject: true }
     - title: "Close before and after the launch"
       unit: "yuan"
-      caption: "Source: Laocaifu daily quotes for 688041. After the December 9 peak of 216.17 yuan the stock fell 2.07% on launch day and 3.95% on December 21 to 189.22. It is 12.47% below the December 9 high and 3.23% below the launch-day close."
+      caption: "Source: Laocaifu daily quotes. After the December 9 peak of 216.17 yuan, the stock fell 2.07% on launch day and 3.95% on December 21 to 189.22."
       rows:
         - { label: "12/8", value: 204.48, digits: 2, note: "+5.95%" }
         - { label: "12/9", value: 216.17, digits: 2, note: "peak" }
