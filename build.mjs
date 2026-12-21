@@ -92,6 +92,11 @@ if (!gitignore.includes("src/_site/")) {
   process.exit(1);
 }
 
+/* Warn (never fail) when today's posts break the quality rules — summary too
+   long or Hanzi left in a Korean edition. Legacy reports are left untouched. */
+console.log("• checking today's post quality (warnings only)…");
+tryRun(process.execPath, [join(root, "scripts/check-post-quality.mjs"), "--today"]);
+
 const posts = (await readdir(join(root, "posts"), { withFileTypes: true })).filter((d) => d.isDirectory()).length;
 console.log(`\n✔ done — ${posts} reports published at the repo root`);
 console.log("  https://hyangdan2.github.io/InformationHub/");
