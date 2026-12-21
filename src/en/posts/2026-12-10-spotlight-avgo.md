@@ -4,7 +4,7 @@ date: 2026-12-10T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Broadcom reported fiscal fourth-quarter results after the close on December 9 for the period ended November 1. Revenue was $35.44 billion, up 97% from a year earlier, and AI semiconductor revenue was $22.3 billion, up 245%. Adjusted earnings per share of $3.91 beat the $3.81 consensus, and free cash flow was $13.34 billion, or 38% of revenue. The company guided the first quarter to $38.7 billion in revenue, up 100%, with $26.0 billion from AI semiconductors. The stock closed up 1.39% at $316.37 and added about 1.6% after hours. It sits 36% below its 52-week high of $495 and is down 23% over twelve months. The numbers now show that 63% of semiconductor revenue comes from AI, which is why the market watches the quarterly pace toward the $115 billion fiscal 2027 target rather than the quarter itself."
+summary: "Broadcom reported fiscal fourth-quarter revenue of $35.44 billion (+97%), AI semiconductor revenue of $22.3 billion (+245%) and adjusted EPS of $3.91. First-quarter guidance is $38.7 billion in revenue with $26.0 billion from AI semiconductors. The stock closed at $316.37 (+1.39%) and added about 1.6% after hours."
 tickers: ["AVGO", "NVDA", "AMD", "MU", "TSM", "GOOGL", "META", "AMZN", "MSFT", "ORCL", "MRVL", "ARM", "ASML", "INTC"]
 spotlight:
   snapshot:

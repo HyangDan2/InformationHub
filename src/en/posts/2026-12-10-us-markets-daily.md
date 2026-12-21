@@ -4,7 +4,7 @@ date: 2026-12-10T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "The Federal Reserve raised its policy rate by a quarter point to 4.00-4.25% on December 9 in a unanimous 12-0 vote, and its dot plot mapped two more hikes in 2027. The S&P 500 fell as much as 1.4% after the decision, then clawed all of it back to close at 7,258.07 (+0.01%). The Nasdaq added 0.16% to 24,063.38 and the Dow slipped 0.01% to 50,735.17. The reversal came from chips: the PHLX semiconductor index rose 3.29% to 9,228.14, its first gain in four sessions, with 29 of 30 members higher. Micron jumped 11.11% to $739.08 as a CHIPS Act buyback restriction expired, and Nvidia rose 2.28% to $132.82 to end a five-day slide. The software that led Tuesday gave it back: Microsoft fell 3.98% to $457.89 and Tesla 4.30% to $349.02. The 10-year yield fell 6.9bp to 4.94% while the 2-year rose 2bp to 4.84%, flattening the curve. The VIX closed at 20.77, WTI at $82.01 and the dollar-won rate at 1,319.90. After the close, Broadcom reported fourth-quarter revenue of $35.44 billion (+97%) and AI semiconductor revenue of $22.3 billion (+245%), and guided the first quarter to $38.7 billion."
+summary: "The Fed raised rates 25bp on December 9 to 4.00-4.25%, and the S&P 500 recovered all its losses to close at 7,258.07 (+0.01%). The PHLX semiconductor index rose 3.29% to 9,228.14 as Micron jumped 11.11% on the expiration of its CHIPS Act buyback restriction. Microsoft fell 3.98%."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "SNDK", "WDC", "STX", "MRVL", "INTC", "ARM", "ASML", "SPCX", "ADBE", "CRM", "OKTA", "NOW", "BTC-USD"]
 market:
   indices:
@@ -86,7 +86,7 @@ watchlistStatus:
     tone: "down"
     pct: -4.30
     close: 349.02
-    note: "Rating downgrade, SpaceX merger collapse"
+    note: "View cut, SpaceX merger collapse"
   - code: "AVGO"
     status: "Up"
     tone: "up"
@@ -257,7 +257,7 @@ In one line: the market did not settle the rate question on December 9. The inde
 
 ### TSLA · Tesla
 
-<strong>$349.02 (-4.30%)</strong>. The weakest of the M7. BNP Paribas cut its rating, and the fallout from the collapsed merger talks with SpaceX carried into a second day. SpaceX rose 2.11% to $137.98, so the two went in opposite directions. The company is refocusing on the Cybercab robotaxi and Optimus. The next check is fourth-quarter deliveries and the robotaxi commercial timeline.
+<strong>$349.02 (-4.30%)</strong>. The weakest of the M7. BNP Paribas cut its view, and the fallout from the collapsed merger talks with SpaceX carried into a second day. SpaceX rose 2.11% to $137.98, so the two went in opposite directions. The company is refocusing on the Cybercab robotaxi and Optimus. The next check is fourth-quarter deliveries and the robotaxi commercial timeline.
 
 ### AVGO · Broadcom
 

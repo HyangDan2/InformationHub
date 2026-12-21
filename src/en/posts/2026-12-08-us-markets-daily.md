@@ -4,7 +4,7 @@ date: 2026-12-08T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Monday's session in New York was a second straight day of technology dragging the index down. The S&P 500 fell 1.02% to 7,222.54, the Nasdaq 1.49% to 23,826.04 and the Dow 0.67% to 50,420.61, while the PHLX semiconductor index dropped 3.96% to 8,991.85, giving up 9,000. Two stocks did the damage. Nvidia fell 5.72% to $130.87 after delaying its 10-Q over material weaknesses in internal controls, with a deadline of December 9. Tesla tumbled 10.36% to $368.12 after disclosing that merger talks with SpaceX ended over valuation. Against that, the other five members of the Magnificent Seven all gained, Meta by 3.98%. Only 135 of the S&P 500's 503 members rose and communication services was the only sector in the green. The 10-year yield held at 5.00% and the VIX rose 7.84% to 23.37. The dollar-won rate fell 8.30 won to 1,314.40, its lowest in two years and two months."
+summary: "New York closed lower with the S&P 500 down 1.02%, the Nasdaq 1.49% and the Dow 0.67%, and the PHLX semiconductor index fell 3.96% below 9,000. Nvidia dropped 5.72% to $130.87 after delaying its 10-Q to December 9, and Tesla tumbled 10.36% on the end of SpaceX merger talks. The other five of the Magnificent Seven rose."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "SNDK", "CRWV", "NBIS", "VRT", "BE", "COHR", "MRVL", "SPCX", "COIN", "CHTR", "DASH", "GEV", "CRWD", "ZS", "SHOP", "RBLX", "LLY", "MOD", "BHF"]
 market:
   indices:
@@ -74,7 +74,7 @@ watchlistStatus:
     tone: "up"
     pct: 3.98
     close: 650.60
-    note: "Rating held, Muse expectations; sector's best"
+    note: "View held, Muse expectations; sector's best"
   - code: "AMZN"
     status: "Flat"
     tone: "flat"
@@ -104,7 +104,7 @@ watchlistStatus:
     tone: "down"
     pct: -6.73
     close: 678.12
-    note: "Bernstein downgrade, memory peak debate"
+    note: "Bernstein view cut, memory peak debate"
   - code: "TSM"
     status: "Lower"
     tone: "down"
@@ -135,8 +135,8 @@ watchItems:
     when: "Company filings · next six months"
   - tag: "Semis"
     tone: "down"
-    title: "A Micron downgrade and an 11.5% Sandisk drop — the memory peak debate is on"
-    detail: "The PHLX semiconductor index fell 3.96% to 8,991.85, losing 9,000. Memory led the decline. Micron fell 6.73% to $678.12 and Sandisk 11.5% to $90.76 for the index's worst losses, with Western Digital down 7.7%, Seagate 8.6%, Coherent 10.1% and Lumentum 9.0%. The trigger was Bernstein cutting its rating on Micron and arguing memory pricing could peak and soften next year. Micron has said 75% of its 2027 high-bandwidth memory capacity is sold on fixed-price, binding contracts, but contract and spot prices can diverge. Micron's fiscal first-quarter report on December 17 is the first number in that argument."
+    title: "A Micron view cut and an 11.5% Sandisk drop — the memory peak debate is on"
+    detail: "The PHLX semiconductor index fell 3.96% to 8,991.85, losing 9,000. Memory led the decline. Micron fell 6.73% to $678.12 and Sandisk 11.5% to $90.76 for the index's worst losses, with Western Digital down 7.7%, Seagate 8.6%, Coherent 10.1% and Lumentum 9.0%. The trigger was Bernstein cutting its view on Micron and arguing memory pricing could peak and soften next year. Micron has said 75% of its 2027 high-bandwidth memory capacity is sold on fixed-price, binding contracts, but contract and spot prices can diverge. Micron's fiscal first-quarter report on December 17 is the first number in that argument."
     when: "December 17 Micron results"
   - tag: "Crypto"
     tone: "up"
@@ -173,9 +173,9 @@ sources:
     url: "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
   - label: "CNBC — Stocks making the biggest moves Monday: Sandisk, CrowdStrike, CoreWeave, Shopify & more"
     url: "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html"
-  - label: "CNBC — Micron downgraded by Bernstein on expected DRAM price peak"
+  - label: "CNBC — Bernstein cuts Micron view on expected DRAM price peak"
     url: "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
-  - label: "CNBC — JPMorgan downgrades GE Vernova citing expected peak in AI capex"
+  - label: "CNBC — JPMorgan cuts GE Vernova view citing expected peak in AI capex"
     url: "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html"
   - label: "CNBC — Eli Lilly next-generation obesity drug beats Zepbound in late-stage trial"
     url: "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
@@ -219,9 +219,9 @@ Nvidia was the first weight. It closed <strong>5.72% lower at $130.87</strong> a
 
 Tesla was the second. It closed <strong>10.36% lower at $368.12</strong>, below a level it first traded at in November 2021. The trigger was the joint disclosure that talks on a combination with SpaceX ended over valuation. The stock traded as low as $357.70 and volume of 72.4 million shares was more than double Friday's 31.4 million. About $169 billion of market value disappeared, leaving Tesla at roughly $1.46 trillion, below SpaceX's $1.74 trillion. SpaceX fell 2.89% to $128.20. The combination, discussed as SpaceX absorbing Tesla, would have been the largest corporate merger in history; at Friday's close the two were worth $1.79 trillion and $1.62 trillion.
 
-The rest of big tech went the other way. Every member of the Magnificent Seven except Nvidia and Tesla gained: <strong>Meta rose 3.98% to $650.60</strong>, Microsoft 1.90%, Apple 1.04%, Alphabet 0.90% and Amazon 0.29%. Meta's move followed Morgan Stanley reiterating its overweight view and restating the case for its AI agent business and advertising growth, and it led communication services. Charter gained 6.29%, Disney 1.56% and Netflix 1.24%. Five of the seven finishing higher on a day the index fell 1% says this sell-off is about specific stories rather than technology as a whole.
+The rest of big tech went the other way. Every member of the Magnificent Seven except Nvidia and Tesla gained: <strong>Meta rose 3.98% to $650.60</strong>, Microsoft 1.90%, Apple 1.04%, Alphabet 0.90% and Amazon 0.29%. Meta's move followed Morgan Stanley reiterating its positive view and restating the case for its AI agent business and advertising growth, and it led communication services. Charter gained 6.29%, Disney 1.56% and Netflix 1.24%. Five of the seven finishing higher on a day the index fell 1% says this sell-off is about specific stories rather than technology as a whole.
 
-Semiconductors were a different temperature. The PHLX semiconductor index fell <strong>3.96%, or 369.53 points, to 8,991.85</strong>, giving up 9,000 after trading as low as 8,841, down 5.57%, before recovering into the close. Memory led the decline. <strong>Micron fell 6.73% to $678.12</strong> and <strong>Sandisk 11.5% to $90.76</strong> for the index's worst losses. Bernstein cut its rating on Micron and argued DRAM pricing could peak and soften next year, and the same reasoning hit Western Digital (-7.7%), Seagate (-8.6%), Coherent (-10.1%) and Lumentum (-9.0%). AMD fell 4.98%, TSMC 4.91% and Broadcom 2.19%.
+Semiconductors were a different temperature. The PHLX semiconductor index fell <strong>3.96%, or 369.53 points, to 8,991.85</strong>, giving up 9,000 after trading as low as 8,841, down 5.57%, before recovering into the close. Memory led the decline. <strong>Micron fell 6.73% to $678.12</strong> and <strong>Sandisk 11.5% to $90.76</strong> for the index's worst losses. Bernstein cut its view on Micron and argued DRAM pricing could peak and soften next year, and the same reasoning hit Western Digital (-7.7%), Seagate (-8.6%), Coherent (-10.1%) and Lumentum (-9.0%). AMD fell 4.98%, TSMC 4.91% and Broadcom 2.19%.
 
 Macro was quiet. The <strong>10-year yield held at 5.00%</strong>, essentially unchanged (-2bp), with the 2-year at 4.80% and the 30-year at 5.37%. The dollar index slipped 0.22% to 104.67, staying below 105. Gold rose 0.54% to $3,803.9 an ounce and West Texas Intermediate fell 2.21% to <strong>$81.31</strong> a barrel. The VIX rose 7.84% to <strong>23.37</strong>, its highest since late November. The bond market's verdict is that this sell-off came from positioning, not from rates.
 
@@ -255,7 +255,7 @@ Here is the week's price board. Wednesday stacks the Fed decision, Nvidia's 10-Q
 
 ### META · Meta Platforms
 
-<strong>$650.60 (+3.98%)</strong>. It opened at $638.06, traded between $637.32 and $659.18 on volume of 15.5 million shares. Morgan Stanley reiterated its overweight view and its case for the AI agent business and advertising growth, and Meta led the sector higher. The argument is that the market is charging the stock for operating expenses and capacity without crediting core revenue growth. The shares are still down about 1% year to date.
+<strong>$650.60 (+3.98%)</strong>. It opened at $638.06, traded between $637.32 and $659.18 on volume of 15.5 million shares. Morgan Stanley reiterated its positive view and its case for the AI agent business and advertising growth, and Meta led the sector higher. The argument is that the market is charging the stock for operating expenses and capacity without crediting core revenue growth. The shares are still down about 1% year to date.
 
 ### AMZN · Amazon
 
@@ -275,7 +275,7 @@ Here is the week's price board. Wednesday stacks the Fed decision, Nvidia's 10-Q
 
 ### MU · Micron
 
-<strong>$678.12 (-6.73%)</strong>. It opened at $682.13 and fell to $653.88 on 29.5 million shares after Bernstein cut its rating and argued DRAM pricing could peak and soften next year. The company has said 75% of its 2027 high-bandwidth memory capacity is sold under fixed-price, binding contracts, and its $35.2 billion buyback starts December 9. The December 17 fiscal first-quarter report, against a $61.5 billion guide, will give the first answer in the pricing debate.
+<strong>$678.12 (-6.73%)</strong>. It opened at $682.13 and fell to $653.88 on 29.5 million shares after Bernstein cut its view and argued DRAM pricing could peak and soften next year. The company has said 75% of its 2027 high-bandwidth memory capacity is sold under fixed-price, binding contracts, and its $35.2 billion buyback starts December 9. The December 17 fiscal first-quarter report, against a $61.5 billion guide, will give the first answer in the pricing debate.
 
 ### TSM · TSMC
 
@@ -283,11 +283,11 @@ Here is the week's price board. Wednesday stacks the Fed decision, Nvidia's 10-Q
 
 ### Monday's movers — memory and power, and the two that went the other way
 
-Both ends of the AI infrastructure chain fell together. <strong>Sandisk -11.5%</strong>, Micron -6.73%, Western Digital -7.7% and Seagate -8.6% made memory and storage the weakest group, while optics fell too: Coherent -10.1%, Lumentum -9.0% and Marvell -8.4%. On the power and cooling side, Bloom Energy lost 9.3%, Vertiv 8% and GE Vernova 5% after JPMorgan downgraded GE Vernova on peaking power orders and free cash flow. CoreWeave dropped more than 5%, not on results but on a mixed shelf registration covering stock and debt, putting neocloud financing back under scrutiny.
+Both ends of the AI infrastructure chain fell together. <strong>Sandisk -11.5%</strong>, Micron -6.73%, Western Digital -7.7% and Seagate -8.6% made memory and storage the weakest group, while optics fell too: Coherent -10.1%, Lumentum -9.0% and Marvell -8.4%. On the power and cooling side, Bloom Energy lost 9.3%, Vertiv 8% and GE Vernova 5% after JPMorgan cut its view on GE Vernova on peaking power orders and free cash flow. CoreWeave dropped more than 5%, not on results but on a mixed shelf registration covering stock and debt, putting neocloud financing back under scrutiny.
 
 Cybersecurity gave back recent gains. CrowdStrike and Zscaler each fell about 8% and Okta more than 7%, with the Global X Cybersecurity ETF down more than 3%, as names that had rallied on the post-quantum transition took profits.
 
-The gainers were equally clear. <strong>Coinbase rose 7.98%</strong> for the index's best performance, with Charter up 6.29% and DoorDash 5.37%. Shopify gained 6% after Adobe put Cyber Monday online spending at $15.6 billion, up 9.5%, and Roblox 6% on an upgrade. Eli Lilly rose about 2% after its next-generation obesity drug beat its existing injection on weight loss in a late-stage trial. Verizon's acquisition lifted Array Digital 9%, and Modexus Solutions jumped 53% on a Bloomberg report that Samsung is near a $15 billion deal. On the downside, Bath & Body Works slid nearly 6% on a downgrade, Brighthouse Financial fell more than 13% after terminating a merger, and Vestas dropped more than 15% after a turbine blade broke.
+The gainers were equally clear. <strong>Coinbase rose 7.98%</strong> for the index's best performance, with Charter up 6.29% and DoorDash 5.37%. Shopify gained 6% after Adobe put Cyber Monday online spending at $15.6 billion, up 9.5%, and Roblox 6% on a positive note. Eli Lilly rose about 2% after its next-generation obesity drug beat its existing injection on weight loss in a late-stage trial. Verizon's acquisition lifted Array Digital 9%, and Modexus Solutions jumped 53% on a Bloomberg report that Samsung is near a $15 billion deal. On the downside, Bath & Body Works slid nearly 6% on a lowered view, Brighthouse Financial fell more than 13% after terminating a merger, and Vestas dropped more than 15% after a turbine blade broke.
 
 ## What to watch
 
@@ -307,8 +307,8 @@ The gainers were equally clear. <strong>Coinbase rose 7.98%</strong> for the ind
 - [CNBC — Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html)
 - [CNBC — JD Vance says Jensen Huang's testimony shows Congress should bolster export controls](https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html)
 - [CNBC — Stocks making the biggest moves Monday: Sandisk, CrowdStrike, CoreWeave, Shopify & more](https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html)
-- [CNBC — Micron downgraded by Bernstein on expected DRAM price peak](https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html)
-- [CNBC — JPMorgan downgrades GE Vernova citing expected peak in AI capex](https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html)
+- [CNBC — Bernstein cuts Micron view on expected DRAM price peak](https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html)
+- [CNBC — JPMorgan cuts GE Vernova view citing expected peak in AI capex](https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html)
 - [CNBC — Eli Lilly next-generation obesity drug beats Zepbound in late-stage trial](https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html)
 - [CNBC — Nasdaq, NYSE Arca: 23/5 trading begins](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html)
 - [MarketWatch — U.S. Treasury Yields Steady -- 3rd Update](https://www.marketwatch.com/story/u-s-treasury-yields-steady-3rd-update-53609bdd)

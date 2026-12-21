@@ -4,7 +4,7 @@ date: 2026-12-09T06:50:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "spotlight"
-summary: "Microsoft rose 3.99% to $476.88 on December 8, its second straight gain and the largest single contribution to the S&P 500. The move came about 15% below its November 4 record of $559.15. Three things drove it: President Brad Smith published a white paper with five legislative proposals on AI safety and called for federal law by the first half of 2027; a December 6 filing showed Moore Capital had raised its stake by 710.9%; and on December 7 the company signed a joint statement with Nvidia, OpenAI and Notion on agent data portability. The same day the European Union designated Azure a gatekeeper under the Digital Markets Act. Fiscal first-quarter revenue, for the quarter ended September 30, was $92.28 billion, up 19%, with Azure up 48% to $33.17 billion and Microsoft Cloud up 30% to $63.9 billion. Commercial remaining performance obligation rose 73% to $677 billion, and capital expenditure including finance leases rose 30% to $45.2 billion. Market value is about $3.5 trillion."
+summary: "Microsoft rose 3.99% to $476.88 on December 8 after fiscal first-quarter revenue of $92.28 billion (+19%) and Azure of $33.17 billion (+48%). The same day the European Union designated Azure a gatekeeper under the Digital Markets Act."
 tickers: ["MSFT", "NVDA", "AMD", "AAPL", "GOOGL", "AMZN", "ORCL", "CRM", "NOW", "IBM", "CRWD", "PANW", "OKTA", "DDOG", "SNDK", "AVGO"]
 spotlight:
   snapshot:
@@ -94,7 +94,7 @@ sources:
     url: "https://www.benzinga.com/trading-ideas/movers/26/12/63961342/microsoft-stock-jumps-whats-happening"
   - label: "Investing.com — Why is Microsoft stock rallying today?"
     url: "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-rallying-today-93CH-5074032"
-  - label: "Investing.com — Microsoft price target raised by Tigress Financial on AI growth"
+  - label: "Investing.com — Tigress Financial lifts Microsoft view on AI growth"
     url: "https://www.investing.com/news/analyst-ratings/microsoft-stock-price-target-raised-to-710-by-tigress-financial-on-ai-growth-93CH-5074174"
   - label: "TipRanks — Microsoft Stock Ticks Up as MSFT President Pitches AI Safety Law"
     url: "https://www.tipranks.com/news/microsoft-stock-ticks-up-as-msft-president-pitches-ai-safety-law-that-turns-cloud-giants-into-gatekeepers"
@@ -140,7 +140,7 @@ The stock closed <strong>$476.88, up 3.99%</strong>. It opened at $461.89, trade
 
 The first catalyst was a document the company wrote itself. President Brad Smith used a December 8 white paper and a Washington event to lay out five proposals on AI safety and demand that Congress pass bipartisan federal law by the first half of 2027: legal limits on dangerous AI, government evaluation of frontier models with the power to stop a release, know-your-customer checks for cloud providers, resilience to AI incidents and international cooperation. Smith said AI "is evading human control". The market read the proposal as a positive because the direction of regulation lowers costs for large providers. Put customer verification on the cloud operator and the provider that already runs a screening organisation gains an advantage, while smaller providers have to borrow the tools.
 
-The second was positioning. A December 6 filing showed Louis Bacon's Moore Capital Management had increased its Microsoft stake by 710.9%. The third was the December 7 joint statement: Microsoft, Nvidia, OpenAI and Notion signed on to shared technical standards, such as the Model Context Protocol, that let AI agents move data between platforms. For enterprises it signals no lock-in; for buyers of Copilot it lowers the barrier to adoption. Tigress Financial keeping its rating and raising its target added to the bid.
+The second was positioning. A December 6 filing showed Louis Bacon's Moore Capital Management had increased its Microsoft stake by 710.9%. The third was the December 7 joint statement: Microsoft, Nvidia, OpenAI and Notion signed on to shared technical standards, such as the Model Context Protocol, that let AI agents move data between platforms. For enterprises it signals no lock-in; for buyers of Copilot it lowers the barrier to adoption. Tigress Financial keeping its positive view and raising its target added to the bid.
 
 There was a counterweight. The European Commission designated Azure a gatekeeper under the Digital Markets Act the same day, requiring interoperability and data portability within six months and disclosure of terms. That is new regulatory cost for Microsoft, but also official confirmation of Azure's position in Europe. Stifel separately estimated that slower OpenAI growth could trim about $500 million, or up to 2 percentage points, from Azure growth in the December quarter. The stock ignored both the regulatory and customer-concentration burdens on Tuesday.
 
@@ -170,7 +170,7 @@ The last is rates. A 25bp Fed hike on December 9 would take the policy rate to 4
 - [Microsoft — FY27 Q1 earnings presentation highlights](https://2slides.com/gallery/microsoft-fy27-q1-earnings-presentation)
 - [Benzinga — Microsoft Stock Jumps: What's Happening?](https://www.benzinga.com/trading-ideas/movers/26/12/63961342/microsoft-stock-jumps-whats-happening)
 - [Investing.com — Why is Microsoft stock rallying today?](https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-rallying-today-93CH-5074032)
-- [Investing.com — Microsoft price target raised by Tigress Financial on AI growth](https://www.investing.com/news/analyst-ratings/microsoft-stock-price-target-raised-to-710-by-tigress-financial-on-ai-growth-93CH-5074174)
+- [Investing.com — Tigress Financial lifts Microsoft view on AI growth](https://www.investing.com/news/analyst-ratings/microsoft-stock-price-target-raised-to-710-by-tigress-financial-on-ai-growth-93CH-5074174)
 - [TipRanks — Microsoft Stock Ticks Up as MSFT President Pitches AI Safety Law](https://www.tipranks.com/news/microsoft-stock-ticks-up-as-msft-president-pitches-ai-safety-law-that-turns-cloud-giants-into-gatekeepers)
 - [GuruFocus — Why Microsoft (MSFT) Stock Is Up Today](https://www.gurufocus.com/news/9245527/why-microsoft-msft-stock-is-up-today-ai-safety-push-price-target-raise)
 - [CNBC — Stock market today: Dow gains 300 points to end three-day slide](https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html)

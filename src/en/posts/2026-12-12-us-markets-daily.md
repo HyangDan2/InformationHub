@@ -4,7 +4,7 @@ date: 2026-12-12T06:35:00+09:00
 channel: "us-markets"
 navSection: "us-markets"
 reportKind: "daily"
-summary: "Wall Street split on December 11: the index level barely moved while the sectors inside it went opposite ways. The Nasdaq rose 1.09% to 23,587.96 and the S&P 500 added 0.28% to 7,066.17, but the Dow fell 154.71 points, or 0.31%, to 48,993.88. The PHLX semiconductor index jumped 4.24% to 9,167.84 with all 30 members higher, Broadcom rose 8.72% to $350.80 for a fourth straight gain, Micron climbed 6.62% to $756.75 and Meta added 5.85% to $687.34, its highest close since October 21. Energy went the other way, down 4.3%: the House passed a war powers resolution on Iran and Israel's parliament approved an Eisenkot-led government, sending WTI down 5.8% to $77.20 and Brent down 6% to $84.77, with Chevron and ExxonMobil each off more than 5%. Treasury yields fell with the 10-year at 4.895%, about 3 basis points lower, and the VIX dropped 10.18% to 23.56. For the week the Dow lost 3.5%, the S&P 500 3.2% and the Nasdaq 2.5%, a second straight losing week. Korea's Kospi fell 5.36% to 5,064.32 and the Kosdaq 3.53% to 707.88, with the won at 1,327.70 per dollar, up 6.5."
+summary: "New York rebounded with the Nasdaq up 1.09% to 23,587.96 and the S&P 500 up 0.28%, while the Dow slipped 0.31%. The PHLX semiconductor index rose 4.24% with all 30 members higher; Broadcom gained 8.72%, Micron 6.62% and Meta 5.85%. Crude fell nearly 6%, pulling energy down 4.3%."
 tickers: ["NVDA", "MSFT", "AAPL", "GOOGL", "META", "AMZN", "TSLA", "AVGO", "AMD", "MU", "TSM", "UNH", "DIS", "INTC", "CVX", "XOM", "CRWV", "NBIS", "UAL", "BTC-USD"]
 market:
   indices:
