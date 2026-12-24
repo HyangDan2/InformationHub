@@ -45,7 +45,7 @@ watchlistStatus:
     tone: "down"
     pct: -0.69
     close: 888.82
-    note: "High 900.99 → low 865.00 · 7th straight decline (cumulative -8.72%) · turnover CNY 7.287bn (No.1 on STAR) · main funds +CNY 17.24m · below 20-day 996.41 and 60-day 949.54 · -44.29% from year high · market value CNY 558.938bn"
+    note: "High 900.99 → low 865.00 · 7th straight decline (cumulative -9.86%) · turnover CNY 7.287bn (No.1 on STAR) · main funds +CNY 17.24m · below 20-day 996.41 and 60-day 949.54 · -44.29% from year high · market value CNY 558.938bn"
   - code: "688041"
     status: "Up"
     tone: "up"
@@ -63,7 +63,7 @@ watchlistStatus:
     tone: "down"
     pct: -1.01
     close: 161.80
-    note: "High 164.88 → low 158.60 · 5th straight decline (cumulative -18.75%) · turnover CNY 9.56bn (No.2) · main funds -CNY 555m (No.2 outflow) · below 20-day 194.69 and 60-day 232.12 · -73.50% from year high"
+    note: "High 164.88 → low 158.60 · 5th straight decline (cumulative -19.92%) · turnover CNY 9.56bn (No.2) · main funds -CNY 555m (No.2 outflow) · below 20-day 194.69 and 60-day 232.12 · -73.50% from year high"
   - code: "688981"
     status: "Up"
     tone: "up"
@@ -81,13 +81,13 @@ watchlistStatus:
     tone: "down"
     pct: -0.05
     close: 545.43
-    note: "High 556.80 → low 531.00 · 4th straight decline (cumulative -9.22%) · turnover CNY 2.89bn · main funds +CNY 34.8m · below 20-day 602.19 and 60-day 557.10 · -35.81% from year high"
+    note: "High 556.80 → low 531.00 · 4th straight decline (cumulative -9.49%) · turnover CNY 2.89bn · main funds +CNY 34.8m · below 20-day 602.19 and 60-day 557.10 · -35.81% from year high"
   - code: "603986"
     status: "Down"
     tone: "down"
     pct: -0.19
     close: 206.50
-    note: "High 209.66 → low 204.61 · 3rd straight decline (cumulative -8.27%) · turnover CNY 3.154bn · main funds -CNY 14.64m · H-share HK$228.20 (-0.35%, half day) · controlling shareholder Zhu Yiming completed a CNY 1.011bn purchase of 4.5648m shares on December 14-24 · below 20-day 224.78 and 60-day 255.38"
+    note: "High 209.66 → low 204.61 · 3rd straight decline (cumulative -8.52%) · turnover CNY 3.154bn · main funds -CNY 14.64m · H-share HK$228.20 (-0.35%, half day) · controlling shareholder Zhu Yiming completed a CNY 1.011bn purchase of 4.5648m shares on December 14-24 · below 20-day 224.78 and 60-day 255.38"
   - code: "688008"
     status: "Up"
     tone: "up"
@@ -251,7 +251,7 @@ The indices rose for the first time in three sessions. The Shanghai Composite he
 
 ### 688256 · Cambricon
 
-<strong>CNY 888.82 (-0.69%)</strong>. It traded between 900.99 and 865.00 and fell for a <strong>seventh straight session</strong> (cumulative -8.72%). Turnover was CNY 7.287bn (No.1 on the STAR market) and main funds bought a net CNY 17.24m. The close is below the 20-day at 996.41 and the 60-day at 949.54, 44.29% below the year high, and the market value is CNY 558.938bn. It failed to bounce after six days of declines. [Cambricon spotlight]({{ '/en/posts/2026-12-09-spotlight-cambricon/' | url }})
+<strong>CNY 888.82 (-0.69%)</strong>. It traded between 900.99 and 865.00 and fell for a <strong>seventh straight session</strong> (cumulative -9.86%). Turnover was CNY 7.287bn (No.1 on the STAR market) and main funds bought a net CNY 17.24m. The close is below the 20-day at 996.41 and the 60-day at 949.54, 44.29% below the year high, and the market value is CNY 558.938bn. Its drop was the third smallest of the eleven. [Cambricon spotlight]({{ '/en/posts/2026-12-09-spotlight-cambricon/' | url }})
 
 ### 688041 · Hygon
 
@@ -263,7 +263,7 @@ The indices rose for the first time in three sessions. The Shanghai Composite he
 
 ### 300502 · Eoptolink
 
-<strong>CNY 161.80 (-1.01%)</strong>. It traded between 164.88 and 158.60 for a <strong>fifth straight decline</strong> (cumulative -18.75%). Turnover of CNY 9.56bn ranked No.2 in A-shares, with a CNY 555m main-fund outflow, also No.2. The close is below the 20-day at 194.69 and the 60-day at 232.12 and 73.50% below the year high. [Eoptolink spotlight]({{ '/en/posts/2026-12-15-spotlight-eoptolink/' | url }})
+<strong>CNY 161.80 (-1.01%)</strong>. It traded between 164.88 and 158.60 for a <strong>fifth straight decline</strong> (cumulative -19.92%). Turnover of CNY 9.56bn ranked No.2 in A-shares, with a CNY 555m main-fund outflow, also No.2. The close is below the 20-day at 194.69 and the 60-day at 232.12 and 73.50% below the year high. [Eoptolink spotlight]({{ '/en/posts/2026-12-15-spotlight-eoptolink/' | url }})
 
 ### 688981 · SMIC
 
@@ -275,11 +275,11 @@ The indices rose for the first time in three sessions. The Shanghai Composite he
 
 ### 688072 · Piotech
 
-<strong>CNY 545.43 (-0.05%)</strong>. It rose as far as 556.80 and slid to 531.00 for a <strong>fourth straight decline</strong> (cumulative -9.22%). Turnover was CNY 2.89bn with CNY 34.8m of main-fund inflows. The close is below the 20-day at 602.19 and the 60-day at 557.10 and 35.81% below the year high. [Piotech spotlight]({{ '/en/posts/2026-12-10-spotlight-piotech/' | url }})
+<strong>CNY 545.43 (-0.05%)</strong>. It rose as far as 556.80 and slid to 531.00 for a <strong>fourth straight decline</strong> (cumulative -9.49%). Turnover was CNY 2.89bn with CNY 34.8m of main-fund inflows. The close is below the 20-day at 602.19 and the 60-day at 557.10 and 35.81% below the year high. [Piotech spotlight]({{ '/en/posts/2026-12-10-spotlight-piotech/' | url }})
 
 ### 603986 · GigaDevice
 
-<strong>CNY 206.50 (-0.19%)</strong>. It fell for a third straight session (cumulative -8.27%) on turnover of CNY 3.154bn with a CNY 14.64m main-fund outflow. Controlling shareholder Zhu Yiming disclosed buying 4.5648m shares (0.65%) for CNY 1.011bn between December 14 and 24, completing his purchase plan. The close is below the 20-day at 224.78 and the 60-day at 255.38, and the Hong Kong H-share closed at HK$228.20 (-0.35%). [GigaDevice spotlight]({{ '/en/posts/2026-12-18-spotlight-gigadevice/' | url }})
+<strong>CNY 206.50 (-0.19%)</strong>. It fell for a third straight session (cumulative -8.52%) on turnover of CNY 3.154bn with a CNY 14.64m main-fund outflow. Controlling shareholder Zhu Yiming disclosed buying 4.5648m shares (0.65%) for CNY 1.011bn between December 14 and 24, completing his purchase plan. The close is below the 20-day at 224.78 and the 60-day at 255.38, and the Hong Kong H-share closed at HK$228.20 (-0.35%). [GigaDevice spotlight]({{ '/en/posts/2026-12-18-spotlight-gigadevice/' | url }})
 
 ### 688008 · Montage Technology
 
