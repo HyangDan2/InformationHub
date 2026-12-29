@@ -75,7 +75,7 @@ spotlight:
         - { label: "3Q26", value: 544.35, digits: 2, note: "+3.01% QoQ · minority 34.548bn", subject: true }
     - title: "Main-fund flows, last 10 sessions"
       unit: "CNY bn"
-      caption: "Source: Eastmoney. From December 16 to 29 only three of ten sessions saw net inflows and the total is a net outflow of CNY 2.539bn. December 22 (-CNY 1.938bn) and 23 (-CNY 712m) were the heaviest outflows; December 18 (+CNY 909m) was the largest inflow."
+      caption: "Source: Eastmoney. From December 16 to 29 only four of ten sessions saw net inflows and the total is a net outflow of CNY 2.539bn. December 22 (-CNY 1.938bn) and 23 (-CNY 712m) were the heaviest outflows; December 18 (+CNY 909m) was the largest inflow."
       rows:
         - { label: "Dec 16", value: 1.94, digits: 2 }
         - { label: "Dec 17", value: 2.61, digits: 2 }
@@ -104,7 +104,7 @@ watchItems:
   - tag: "Flows"
     tone: "down"
     title: "Main funds -CNY 2.539bn over 10 sessions — one day of rebound, still below the 20-day"
-    detail: "Main funds returned to a net CNY 22.29m inflow on December 29 (+0.58%), but the 5-day total is -CNY 1.208bn and the 10-day total -CNY 2.539bn. After +CNY 909m on December 18 came -CNY 1.938bn on the 22nd, -CNY 712m on the 23rd and -CNY 394m on the 28th. Turnover fell 18.5% to CNY 3.842bn from CNY 4.716bn and the turnover rate was 2.32%. The close is below the 5-day at 36.94, the 20-day at 39.25 and the 60-day at 40.68, and 40.66% below the year-high close of CNY 61.80 just after the July listing. Market value is CNY 248.931bn with a free float of only CNY 165.126bn (6.6%)."
+    detail: "Main funds returned to a net CNY 22.29m inflow on December 29 (+0.58%), but the 5-day total is -CNY 1.208bn and the 10-day total -CNY 2.539bn. After +CNY 909m on December 18 came -CNY 1.938bn on the 22nd, -CNY 712m on the 23rd and -CNY 394m on the 28th. Turnover fell 18.5% to CNY 3.842bn from CNY 4.716bn and the turnover rate was 2.32%. The close is below the 5-day at 36.94, the 20-day at 39.25 and the 60-day at 40.68, and 40.66% below the year-high close of CNY 61.80 set on August 17. Market value is CNY 248.931bn with a free float of only CNY 165.126bn (6.6%)."
     when: "Fifth week of December 2026"
   - tag: "Results"
     tone: "up"
