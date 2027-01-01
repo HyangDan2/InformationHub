@@ -265,3 +265,5 @@ Palantir Technologies Inc. is a U.S. data and artificial intelligence software c
 - [The Register — NHS spending on Palantir project will be three times more than planned](https://www.theregister.com/public-sector/2026/12/11/nhs-spending-on-palantir-project-will-be-three-times-more-than-planned/5316071)
 - [Morfit — Palantir Technologies stock price, chart and numbers](https://morfit.com/stocks/pltr/)
 - [InsiderFinance — Palantir Closes at Record $212.92 on Dec. 30](https://www.insiderfinance.io/news/palantir-closes-at-record-212-92-on-dec-30)
+
+*This report is for information only and does not recommend buying or selling any security or replace investment judgment.*

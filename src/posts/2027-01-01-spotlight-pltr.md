@@ -265,3 +265,5 @@ sources:
 - [The Register — NHS spending on Palantir project will be three times more than planned](https://www.theregister.com/public-sector/2026/12/11/nhs-spending-on-palantir-project-will-be-three-times-more-than-planned/5316071)
 - [Morfit — Palantir Technologies stock price, chart and numbers](https://morfit.com/stocks/pltr/)
 - [InsiderFinance — Palantir Closes at Record $212.92 on Dec. 30](https://www.insiderfinance.io/news/palantir-closes-at-record-212-92-on-dec-30)
+
+*본 리포트는 정보 제공을 목적으로 작성됐으며, 특정 종목의 매매를 권유하거나 투자 판단을 대신하지 않습니다.*
