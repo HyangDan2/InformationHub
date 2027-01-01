@@ -678,3 +678,5 @@ U.S. stocks fell on December 31, the final session of 2026 and the fifth day of 
 - [stockanalysis.com — Strategy (MSTR) stock price history](https://stockanalysis.com/stocks/mstr/history/)
 - [stockanalysis.com — Xcel Energy (XEL) stock price history](https://stockanalysis.com/stocks/xel/history/)
 - [stockanalysis.com — Southern Copper (SCCO) stock price history](https://stockanalysis.com/stocks/scco/history/)
+
+*This report is for information only and does not recommend buying or selling any security or replace investment judgment.*

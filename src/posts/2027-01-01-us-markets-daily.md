@@ -678,3 +678,5 @@ sources:
 - [stockanalysis.com — Strategy (MSTR) stock price history](https://stockanalysis.com/stocks/mstr/history/)
 - [stockanalysis.com — Xcel Energy (XEL) stock price history](https://stockanalysis.com/stocks/xel/history/)
 - [stockanalysis.com — Southern Copper (SCCO) stock price history](https://stockanalysis.com/stocks/scco/history/)
+
+*본 리포트는 정보 제공을 목적으로 작성됐으며, 특정 종목의 매매를 권유하거나 투자 판단을 대신하지 않습니다.*
